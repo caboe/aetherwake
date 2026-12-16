@@ -1,0 +1,17 @@
+# Godot import cache and editor state (regenerated automatically)
+.godot/
+
+# Local user-data homes used by automated sandboxed runs
+.dsh_home*/
+
+# Ad hoc logs from capture/test wrappers (reports live in artifacts/reports)
+artifacts/*.log
+artifacts/*.out
+
+# Python byte code caches
+__pycache__/
+*.pyc
+
+# macOS / temporary files
+.DS_Store
+*.tmp

@@ -1,0 +1,19 @@
+Capturing suite=core at 1920x1080 -> artifacts/screenshots/
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Metal 4.0 - Forward+ - Using Device #0: Apple - Apple M5 (Apple9)
+
+[CAPTURE] saved title.png (1920, 1080) err=0
+[CAPTURE] saved race_start.png (1920, 1080) err=0
+[CAPTURE] saved knochenbogen.png (1920, 1080) err=0
+[CAPTURE] saved rosenstacheln.png (1920, 1080) err=0
+[CAPTURE] saved sprung_riffkamm.png (1920, 1080) err=0
+[CAPTURE] saved tauchschwelle_unterwasser.png (1920, 1080) err=0
+[CAPTURE] saved tauchschwelle.png (1920, 1080) err=0
+[CAPTURE] saved tiefenauge.png (1920, 1080) err=0
+[CAPTURE] saved hud_rennen.png (1920, 1080) err=0
+[CAPTURE] saved pause.png (1920, 1080) err=0
+[CAPTURE] saved einstellungen.png (1920, 1080) err=0
+[CAPTURE] saved ergebnis.png (1920, 1080) err=0
+[CAPTURE] done suite=core shots=["title.png", "race_start.png", "knochenbogen.png", "rosenstacheln.png", "sprung_riffkamm.png", "tauchschwelle_unterwasser.png", "tauchschwelle.png", "tiefenauge.png", "hud_rennen.png", "pause.png", "einstellungen.png", "ergebnis.png"]
+Screenshots written to /Users/caboe/project/future_boat/artifacts/screenshots/
+FINAL_CAPTURES_DONE

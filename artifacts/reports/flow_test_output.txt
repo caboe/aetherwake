@@ -1,0 +1,25 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Metal 4.0 - Forward+ - Using Device #0: Apple - Apple M5 (Apple9)
+
+[FLOW] ok   startup shows title
+[FLOW] ok   title button starts intro
+[CAPTURE] saved flow_intro.png (1920, 1080) err=0
+[FLOW] ok   intro can be skipped into countdown
+[CAPTURE] saved flow_countdown.png (1920, 1080) err=0
+[AETHERWAKE] race started (autopilot=false)
+[FLOW] ok   countdown starts the race
+[FLOW] ok   pause action opens pause
+[FLOW] ok   resume button returns to the race
+[FLOW] ok   settings opens from pause
+[FLOW] ok   closing settings returns to pause
+[FLOW] ok   pause action toggles back to racing
+[AETHERWAKE] title
+[FLOW] ok   pause button returns to title
+[FLOW] ok   title button starts free ride
+[FLOW] ok   free ride is in free mode with player input
+[AETHERWAKE] free ride started
+[AETHERWAKE] title
+[FLOW] ok   free ride returns to title
+[FLOW] ok   title settings opens
+[FLOW] ok   closing title settings restores title
+[CAPTURE] flow done failures=0 shots=["flow_intro.png", "flow_countdown.png"]

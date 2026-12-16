@@ -1,0 +1,20 @@
+Reimporting assets ...
+Running AETHERWAKE test suite ...
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+== Input & Settings setup
+== Course layout
+== Wave field and shader constants
+== Records and depth save
+== Quality presets
+== Boat: surface, steering, boost, drift
+== Boat: dive, depth hold, breach jump, air
+== Race logic: gate order, laps, finish, respawn
+== World assets and 100 m dive
+TESTS: 252 passed, 0 failed
+WARNING: 14 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2536)
+ERROR: 7 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)
+Test exit: 0
+EXIT=0

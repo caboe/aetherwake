@@ -1,0 +1,1653 @@
+{
+  "ok": true,
+  "passed": 197,
+  "failed": 0,
+  "assets": {
+    "seabed": {
+      "tris": 87416,
+      "verts": 44902,
+      "materials": {
+        "Seabed_Sand": 82356,
+        "Rock_Strata": 4706,
+        "Rock_Glow": 354
+      },
+      "bounds": {
+        "min": [
+          -520.0,
+          -130.58,
+          -470.0
+        ],
+        "max": [
+          520.0,
+          -6.4,
+          430.0
+        ]
+      },
+      "bytes": 1964508,
+      "nodes": [
+        "seabed"
+      ],
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    "seabed_col": {
+      "tris": 7434,
+      "verts": 3949,
+      "materials": {
+        "Seabed_Sand": 7434
+      },
+      "bounds": {
+        "min": [
+          -520.0,
+          -130.58,
+          -470.0
+        ],
+        "max": [
+          520.0,
+          -6.56,
+          430.0
+        ]
+      },
+      "bytes": 172156,
+      "nodes": [
+        "seabed_col"
+      ],
+      "extensions": []
+    },
+    "island_center": {
+      "tris": 11326,
+      "verts": 7454,
+      "materials": {
+        "Rock_Strata": 11018,
+        "Rock_Glow": 308
+      },
+      "bounds": {
+        "min": [
+          -124.63,
+          -17.56,
+          -84.89
+        ],
+        "max": [
+          139.88,
+          22.0,
+          86.8
+        ]
+      },
+      "bytes": 308792,
+      "nodes": [
+        "island_center"
+      ],
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    "island_center_col": {
+      "tris": 1496,
+      "verts": 815,
+      "materials": {
+        "Rock_Strata": 1496
+      },
+      "bounds": {
+        "min": [
+          -127.74,
+          -18.04,
+          -81.92
+        ],
+        "max": [
+          127.74,
+          16.25,
+          81.92
+        ]
+      },
+      "bytes": 36304,
+      "nodes": [
+        "island_center_col"
+      ],
+      "extensions": []
+    },
+    "island_a": {
+      "tris": 11396,
+      "verts": 7689,
+      "materials": {
+        "Rock_Strata": 11094,
+        "Rock_Glow": 302
+      },
+      "bounds": {
+        "min": [
+          -135.79,
+          -17.46,
+          -101.5
+        ],
+        "max": [
+          144.22,
+          28.0,
+          85.21
+        ]
+      },
+      "bytes": 316728,
+      "nodes": [
+        "island_a"
+      ],
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    "island_a_col": {
+      "tris": 1564,
+      "verts": 849,
+      "materials": {
+        "Rock_Strata": 1564
+      },
+      "bounds": {
+        "min": [
+          -126.14,
+          -18.09,
+          -85.53
+        ],
+        "max": [
+          126.14,
+          20.5,
+          85.53
+        ]
+      },
+      "bytes": 37792,
+      "nodes": [
+        "island_a_col"
+      ],
+      "extensions": []
+    },
+    "island_b": {
+      "tris": 9782,
+      "verts": 6453,
+      "materials": {
+        "Rock_Strata": 9534,
+        "Rock_Glow": 248
+      },
+      "bounds": {
+        "min": [
+          -112.72,
+          -16.94,
+          -71.02
+        ],
+        "max": [
+          90.13,
+          20.0,
+          68.63
+        ]
+      },
+      "bytes": 267484,
+      "nodes": [
+        "island_b"
+      ],
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    "island_b_col": {
+      "tris": 950,
+      "verts": 521,
+      "materials": {
+        "Rock_Strata": 950
+      },
+      "bounds": {
+        "min": [
+          -95.39,
+          -17.96,
+          -71.28
+        ],
+        "max": [
+          95.39,
+          13.89,
+          71.28
+        ]
+      },
+      "bytes": 23608,
+      "nodes": [
+        "island_b_col"
+      ],
+      "extensions": []
+    },
+    "island_c": {
+      "tris": 14672,
+      "verts": 10328,
+      "materials": {
+        "Rock_Strata": 14142,
+        "Rock_Glow": 530
+      },
+      "bounds": {
+        "min": [
+          -142.22,
+          -17.92,
+          -107.07
+        ],
+        "max": [
+          171.92,
+          42.0,
+          111.83
+        ]
+      },
+      "bytes": 420840,
+      "nodes": [
+        "island_c"
+      ],
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    "island_c_col": {
+      "tris": 2132,
+      "verts": 1152,
+      "materials": {
+        "Rock_Strata": 2132
+      },
+      "bounds": {
+        "min": [
+          -152.12,
+          -18.13,
+          -98.38
+        ],
+        "max": [
+          152.12,
+          33.52,
+          98.38
+        ]
+      },
+      "bytes": 50900,
+      "nodes": [
+        "island_c_col"
+      ],
+      "extensions": []
+    },
+    "spire_a": {
+      "tris": 7756,
+      "verts": 6011,
+      "materials": {
+        "Rock_Strata": 7402,
+        "Rock_Glow": 354
+      },
+      "bounds": {
+        "min": [
+          -10.85,
+          -16.35,
+          -9.78
+        ],
+        "max": [
+          12.12,
+          55.0,
+          12.13
+        ]
+      },
+      "bytes": 241184,
+      "nodes": [
+        "spire_a"
+      ],
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    "spire_b": {
+      "tris": 5554,
+      "verts": 4236,
+      "materials": {
+        "Rock_Strata": 5366,
+        "Rock_Glow": 188
+      },
+      "bounds": {
+        "min": [
+          -9.63,
+          -16.35,
+          -5.86
+        ],
+        "max": [
+          24.0,
+          38.0,
+          5.85
+        ]
+      },
+      "bytes": 171176,
+      "nodes": [
+        "spire_b"
+      ],
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    "spire_c": {
+      "tris": 6734,
+      "verts": 5216,
+      "materials": {
+        "Rock_Strata": 6516,
+        "Rock_Glow": 218
+      },
+      "bounds": {
+        "min": [
+          -16.12,
+          -16.35,
+          -9.88
+        ],
+        "max": [
+          14.29,
+          48.0,
+          8.42
+        ]
+      },
+      "bytes": 209616,
+      "nodes": [
+        "spire_c"
+      ],
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    "spire_d": {
+      "tris": 7868,
+      "verts": 6614,
+      "materials": {
+        "Rock_Strata": 7214,
+        "Rock_Glow": 654
+      },
+      "bounds": {
+        "min": [
+          -15.01,
+          -16.35,
+          -14.18
+        ],
+        "max": [
+          15.52,
+          75.0,
+          13.61
+        ]
+      },
+      "bytes": 261160,
+      "nodes": [
+        "spire_d"
+      ],
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    "seastack_a": {
+      "tris": 5742,
+      "verts": 4475,
+      "materials": {
+        "Rock_Strata": 5660,
+        "Rock_Glow": 82
+      },
+      "bounds": {
+        "min": [
+          -8.8,
+          -16.35,
+          -12.9
+        ],
+        "max": [
+          15.95,
+          28.72,
+          15.64
+        ]
+      },
+      "bytes": 179976,
+      "nodes": [
+        "seastack_a"
+      ],
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    "seastack_b": {
+      "tris": 7562,
+      "verts": 5578,
+      "materials": {
+        "Rock_Strata": 7508,
+        "Rock_Glow": 54
+      },
+      "bounds": {
+        "min": [
+          -11.91,
+          -16.35,
+          -11.81
+        ],
+        "max": [
+          11.96,
+          18.2,
+          11.8
+        ]
+      },
+      "bytes": 226192,
+      "nodes": [
+        "seastack_b"
+      ],
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    "sunken_rib": {
+      "tris": 11590,
+      "verts": 8209,
+      "materials": {
+        "Rock_Strata": 10910,
+        "Rock_Glow": 680
+      },
+      "bounds": {
+        "min": [
+          -29.99,
+          -5.98,
+          -11.34
+        ],
+        "max": [
+          29.02,
+          39.98,
+          11.33
+        ]
+      },
+      "bytes": 334548,
+      "nodes": [
+        "sunken_rib"
+      ],
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    "coral_fan_a": {
+      "tris": 603,
+      "verts": 610,
+      "materials": {
+        "Coral_Body": 483,
+        "Coral_Emit": 120
+      },
+      "bounds": {
+        "min": [
+          -0.88,
+          -0.18,
+          -0.24
+        ],
+        "max": [
+          0.88,
+          1.6,
+          0.24
+        ]
+      },
+      "bytes": 25468,
+      "nodes": [
+        "coral_fan_a"
+      ],
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    "coral_fan_b": {
+      "tris": 1386,
+      "verts": 1295,
+      "materials": {
+        "Coral_Body": 1098,
+        "Coral_Emit": 288
+      },
+      "bounds": {
+        "min": [
+          -1.45,
+          -0.23,
+          -0.28
+        ],
+        "max": [
+          1.45,
+          2.4,
+          0.28
+        ]
+      },
+      "bytes": 52112,
+      "nodes": [
+        "coral_fan_b"
+      ],
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    "coral_tube_a": {
+      "tris": 972,
+      "verts": 710,
+      "materials": {
+        "Coral_Body": 772,
+        "Coral_Emit": 200
+      },
+      "bounds": {
+        "min": [
+          -0.9,
+          -0.29,
+          -0.86
+        ],
+        "max": [
+          0.64,
+          1.2,
+          0.82
+        ]
+      },
+      "bytes": 30900,
+      "nodes": [
+        "coral_tube_a"
+      ],
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    "coral_tube_b": {
+      "tris": 1920,
+      "verts": 1324,
+      "materials": {
+        "Coral_Body": 1584,
+        "Coral_Emit": 336
+      },
+      "bounds": {
+        "min": [
+          -1.84,
+          -0.56,
+          -2.06
+        ],
+        "max": [
+          1.46,
+          2.21,
+          1.6
+        ]
+      },
+      "bytes": 56244,
+      "nodes": [
+        "coral_tube_b"
+      ],
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    "coral_rock_a": {
+      "tris": 1004,
+      "verts": 794,
+      "materials": {
+        "Rock_Strata": 336,
+        "Rock_Glow": 18,
+        "Coral_Body": 475,
+        "Coral_Emit": 175
+      },
+      "bounds": {
+        "min": [
+          -0.85,
+          -0.35,
+          -0.74
+        ],
+        "max": [
+          0.72,
+          1.0,
+          0.71
+        ]
+      },
+      "bytes": 35716,
+      "nodes": [
+        "coral_rock_a"
+      ],
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    "coral_rock_b": {
+      "tris": 1586,
+      "verts": 1227,
+      "materials": {
+        "Rock_Strata": 552,
+        "Rock_Glow": 18,
+        "Coral_Body": 740,
+        "Coral_Emit": 276
+      },
+      "bounds": {
+        "min": [
+          -1.68,
+          -0.35,
+          -1.68
+        ],
+        "max": [
+          1.89,
+          2.2,
+          1.5
+        ]
+      },
+      "bytes": 53072,
+      "nodes": [
+        "coral_rock_b"
+      ],
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    "kelp_a": {
+      "tris": 720,
+      "verts": 586,
+      "materials": {
+        "Kelp": 720
+      },
+      "bounds": {
+        "min": [
+          -0.62,
+          -0.24,
+          -0.61
+        ],
+        "max": [
+          0.62,
+          8.09,
+          0.64
+        ]
+      },
+      "bytes": 24280,
+      "nodes": [
+        "kelp_a"
+      ],
+      "extensions": []
+    },
+    "kelp_b": {
+      "tris": 1136,
+      "verts": 914,
+      "materials": {
+        "Kelp": 1136
+      },
+      "bounds": {
+        "min": [
+          -0.37,
+          -0.24,
+          -0.95
+        ],
+        "max": [
+          0.65,
+          14.1,
+          0.5
+        ]
+      },
+      "bytes": 37276,
+      "nodes": [
+        "kelp_b"
+      ],
+      "extensions": []
+    }
+  },
+  "checks": [
+    {
+      "check": "seabed:materialien",
+      "ok": true,
+      "detail": "{'Seabed_Sand': 82356, 'Rock_Strata': 4706, 'Rock_Glow': 354}"
+    },
+    {
+      "check": "seabed:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "seabed:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "seabed:ein_knoten",
+      "ok": true,
+      "detail": "['seabed']"
+    },
+    {
+      "check": "seabed_col:materialien",
+      "ok": true,
+      "detail": "{'Seabed_Sand': 7434}"
+    },
+    {
+      "check": "seabed_col:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "seabed_col:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "seabed_col:ein_knoten",
+      "ok": true,
+      "detail": "['seabed_col']"
+    },
+    {
+      "check": "island_center:materialien",
+      "ok": true,
+      "detail": "{'Rock_Strata': 11018, 'Rock_Glow': 308}"
+    },
+    {
+      "check": "island_center:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "island_center:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "island_center:ein_knoten",
+      "ok": true,
+      "detail": "['island_center']"
+    },
+    {
+      "check": "island_center_col:materialien",
+      "ok": true,
+      "detail": "{'Rock_Strata': 1496}"
+    },
+    {
+      "check": "island_center_col:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "island_center_col:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "island_center_col:ein_knoten",
+      "ok": true,
+      "detail": "['island_center_col']"
+    },
+    {
+      "check": "island_a:materialien",
+      "ok": true,
+      "detail": "{'Rock_Strata': 11094, 'Rock_Glow': 302}"
+    },
+    {
+      "check": "island_a:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "island_a:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "island_a:ein_knoten",
+      "ok": true,
+      "detail": "['island_a']"
+    },
+    {
+      "check": "island_a_col:materialien",
+      "ok": true,
+      "detail": "{'Rock_Strata': 1564}"
+    },
+    {
+      "check": "island_a_col:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "island_a_col:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "island_a_col:ein_knoten",
+      "ok": true,
+      "detail": "['island_a_col']"
+    },
+    {
+      "check": "island_b:materialien",
+      "ok": true,
+      "detail": "{'Rock_Strata': 9534, 'Rock_Glow': 248}"
+    },
+    {
+      "check": "island_b:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "island_b:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "island_b:ein_knoten",
+      "ok": true,
+      "detail": "['island_b']"
+    },
+    {
+      "check": "island_b_col:materialien",
+      "ok": true,
+      "detail": "{'Rock_Strata': 950}"
+    },
+    {
+      "check": "island_b_col:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "island_b_col:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "island_b_col:ein_knoten",
+      "ok": true,
+      "detail": "['island_b_col']"
+    },
+    {
+      "check": "island_c:materialien",
+      "ok": true,
+      "detail": "{'Rock_Strata': 14142, 'Rock_Glow': 530}"
+    },
+    {
+      "check": "island_c:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "island_c:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "island_c:ein_knoten",
+      "ok": true,
+      "detail": "['island_c']"
+    },
+    {
+      "check": "island_c_col:materialien",
+      "ok": true,
+      "detail": "{'Rock_Strata': 2132}"
+    },
+    {
+      "check": "island_c_col:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "island_c_col:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "island_c_col:ein_knoten",
+      "ok": true,
+      "detail": "['island_c_col']"
+    },
+    {
+      "check": "spire_a:materialien",
+      "ok": true,
+      "detail": "{'Rock_Strata': 7402, 'Rock_Glow': 354}"
+    },
+    {
+      "check": "spire_a:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "spire_a:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "spire_a:ein_knoten",
+      "ok": true,
+      "detail": "['spire_a']"
+    },
+    {
+      "check": "spire_b:materialien",
+      "ok": true,
+      "detail": "{'Rock_Strata': 5366, 'Rock_Glow': 188}"
+    },
+    {
+      "check": "spire_b:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "spire_b:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "spire_b:ein_knoten",
+      "ok": true,
+      "detail": "['spire_b']"
+    },
+    {
+      "check": "spire_c:materialien",
+      "ok": true,
+      "detail": "{'Rock_Strata': 6516, 'Rock_Glow': 218}"
+    },
+    {
+      "check": "spire_c:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "spire_c:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "spire_c:ein_knoten",
+      "ok": true,
+      "detail": "['spire_c']"
+    },
+    {
+      "check": "spire_d:materialien",
+      "ok": true,
+      "detail": "{'Rock_Strata': 7214, 'Rock_Glow': 654}"
+    },
+    {
+      "check": "spire_d:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "spire_d:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "spire_d:ein_knoten",
+      "ok": true,
+      "detail": "['spire_d']"
+    },
+    {
+      "check": "seastack_a:materialien",
+      "ok": true,
+      "detail": "{'Rock_Strata': 5660, 'Rock_Glow': 82}"
+    },
+    {
+      "check": "seastack_a:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "seastack_a:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "seastack_a:ein_knoten",
+      "ok": true,
+      "detail": "['seastack_a']"
+    },
+    {
+      "check": "seastack_b:materialien",
+      "ok": true,
+      "detail": "{'Rock_Strata': 7508, 'Rock_Glow': 54}"
+    },
+    {
+      "check": "seastack_b:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "seastack_b:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "seastack_b:ein_knoten",
+      "ok": true,
+      "detail": "['seastack_b']"
+    },
+    {
+      "check": "sunken_rib:materialien",
+      "ok": true,
+      "detail": "{'Rock_Strata': 10910, 'Rock_Glow': 680}"
+    },
+    {
+      "check": "sunken_rib:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "sunken_rib:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "sunken_rib:ein_knoten",
+      "ok": true,
+      "detail": "['sunken_rib']"
+    },
+    {
+      "check": "coral_fan_a:materialien",
+      "ok": true,
+      "detail": "{'Coral_Body': 483, 'Coral_Emit': 120}"
+    },
+    {
+      "check": "coral_fan_a:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "coral_fan_a:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "coral_fan_a:ein_knoten",
+      "ok": true,
+      "detail": "['coral_fan_a']"
+    },
+    {
+      "check": "coral_fan_b:materialien",
+      "ok": true,
+      "detail": "{'Coral_Body': 1098, 'Coral_Emit': 288}"
+    },
+    {
+      "check": "coral_fan_b:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "coral_fan_b:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "coral_fan_b:ein_knoten",
+      "ok": true,
+      "detail": "['coral_fan_b']"
+    },
+    {
+      "check": "coral_tube_a:materialien",
+      "ok": true,
+      "detail": "{'Coral_Body': 772, 'Coral_Emit': 200}"
+    },
+    {
+      "check": "coral_tube_a:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "coral_tube_a:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "coral_tube_a:ein_knoten",
+      "ok": true,
+      "detail": "['coral_tube_a']"
+    },
+    {
+      "check": "coral_tube_b:materialien",
+      "ok": true,
+      "detail": "{'Coral_Body': 1584, 'Coral_Emit': 336}"
+    },
+    {
+      "check": "coral_tube_b:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "coral_tube_b:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "coral_tube_b:ein_knoten",
+      "ok": true,
+      "detail": "['coral_tube_b']"
+    },
+    {
+      "check": "coral_rock_a:materialien",
+      "ok": true,
+      "detail": "{'Rock_Strata': 336, 'Rock_Glow': 18, 'Coral_Body': 475, 'Coral_Emit': 175}"
+    },
+    {
+      "check": "coral_rock_a:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "coral_rock_a:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "coral_rock_a:ein_knoten",
+      "ok": true,
+      "detail": "['coral_rock_a']"
+    },
+    {
+      "check": "coral_rock_b:materialien",
+      "ok": true,
+      "detail": "{'Rock_Strata': 552, 'Rock_Glow': 18, 'Coral_Body': 740, 'Coral_Emit': 276}"
+    },
+    {
+      "check": "coral_rock_b:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "coral_rock_b:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "coral_rock_b:ein_knoten",
+      "ok": true,
+      "detail": "['coral_rock_b']"
+    },
+    {
+      "check": "kelp_a:materialien",
+      "ok": true,
+      "detail": "{'Kelp': 720}"
+    },
+    {
+      "check": "kelp_a:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "kelp_a:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "kelp_a:ein_knoten",
+      "ok": true,
+      "detail": "['kelp_a']"
+    },
+    {
+      "check": "kelp_b:materialien",
+      "ok": true,
+      "detail": "{'Kelp': 1136}"
+    },
+    {
+      "check": "kelp_b:keine_kamera_licht_anim",
+      "ok": true,
+      "detail": "cam=0 lights=0 anim=0"
+    },
+    {
+      "check": "kelp_b:uv_normals",
+      "ok": true,
+      "detail": "uv=True normals=True"
+    },
+    {
+      "check": "kelp_b:ein_knoten",
+      "ok": true,
+      "detail": "['kelp_b']"
+    },
+    {
+      "check": "seabed:budget",
+      "ok": true,
+      "detail": "tris=87416 (erlaubt None..90000)"
+    },
+    {
+      "check": "seabed_col:budget",
+      "ok": true,
+      "detail": "tris=7434 (erlaubt None..8000)"
+    },
+    {
+      "check": "island_center:budget",
+      "ok": true,
+      "detail": "tris=11326 (erlaubt 6000..15000)"
+    },
+    {
+      "check": "island_a:budget",
+      "ok": true,
+      "detail": "tris=11396 (erlaubt 6000..15000)"
+    },
+    {
+      "check": "island_b:budget",
+      "ok": true,
+      "detail": "tris=9782 (erlaubt 6000..15000)"
+    },
+    {
+      "check": "island_c:budget",
+      "ok": true,
+      "detail": "tris=14672 (erlaubt 6000..15000)"
+    },
+    {
+      "check": "island_center_col:budget",
+      "ok": true,
+      "detail": "tris=1496 (erlaubt None..5000)"
+    },
+    {
+      "check": "island_a_col:budget",
+      "ok": true,
+      "detail": "tris=1564 (erlaubt None..5000)"
+    },
+    {
+      "check": "island_b_col:budget",
+      "ok": true,
+      "detail": "tris=950 (erlaubt None..5000)"
+    },
+    {
+      "check": "island_c_col:budget",
+      "ok": true,
+      "detail": "tris=2132 (erlaubt None..5000)"
+    },
+    {
+      "check": "sunken_rib:budget",
+      "ok": true,
+      "detail": "tris=11590 (erlaubt 2000..16000)"
+    },
+    {
+      "check": "spire_a:budget",
+      "ok": true,
+      "detail": "tris=7756 (erlaubt 2000..8000)"
+    },
+    {
+      "check": "spire_b:budget",
+      "ok": true,
+      "detail": "tris=5554 (erlaubt 2000..8000)"
+    },
+    {
+      "check": "spire_c:budget",
+      "ok": true,
+      "detail": "tris=6734 (erlaubt 2000..8000)"
+    },
+    {
+      "check": "spire_d:budget",
+      "ok": true,
+      "detail": "tris=7868 (erlaubt 2000..8000)"
+    },
+    {
+      "check": "seastack_a:budget",
+      "ok": true,
+      "detail": "tris=5742 (erlaubt 2000..8000)"
+    },
+    {
+      "check": "seastack_b:budget",
+      "ok": true,
+      "detail": "tris=7562 (erlaubt 2000..8000)"
+    },
+    {
+      "check": "coral_fan_a:budget",
+      "ok": true,
+      "detail": "tris=603 (erlaubt 300..2500)"
+    },
+    {
+      "check": "coral_fan_b:budget",
+      "ok": true,
+      "detail": "tris=1386 (erlaubt 300..2500)"
+    },
+    {
+      "check": "coral_tube_a:budget",
+      "ok": true,
+      "detail": "tris=972 (erlaubt 300..2500)"
+    },
+    {
+      "check": "coral_tube_b:budget",
+      "ok": true,
+      "detail": "tris=1920 (erlaubt 300..2500)"
+    },
+    {
+      "check": "coral_rock_a:budget",
+      "ok": true,
+      "detail": "tris=1004 (erlaubt 300..2500)"
+    },
+    {
+      "check": "coral_rock_b:budget",
+      "ok": true,
+      "detail": "tris=1586 (erlaubt 300..2500)"
+    },
+    {
+      "check": "kelp_a:budget",
+      "ok": true,
+      "detail": "tris=720 (erlaubt 300..2500)"
+    },
+    {
+      "check": "kelp_b:budget",
+      "ok": true,
+      "detail": "tris=1136 (erlaubt 300..2500)"
+    },
+    {
+      "check": "seabed:ausdehnung",
+      "ok": true,
+      "detail": "x[-520.0,520.0] z[-470.0,430.0]"
+    },
+    {
+      "check": "seabed:alles_unter_wasser",
+      "ok": true,
+      "detail": "max y=-6.40 (<= -5.5)"
+    },
+    {
+      "check": "seabed:schachtboden_-130",
+      "ok": true,
+      "detail": "r<=27.6: n=478 y[-130.58,-129.32] mean -129.99"
+    },
+    {
+      "check": "seabed:schacht_tief_genug_fuer_-100m",
+      "ok": true,
+      "detail": "global min y=-130.58 bei r=0.0"
+    },
+    {
+      "check": "seabed:schacht_kranz_-14",
+      "ok": true,
+      "detail": "r 60..70: y[-15.35,-6.66] mean -12.66"
+    },
+    {
+      "check": "seabed:schacht_radius_ca_55",
+      "ok": true,
+      "detail": "Funnel-Rand max r=57.0 m (Ziel ~55 +-4)"
+    },
+    {
+      "check": "seabed:graben_kern_-40",
+      "ok": true,
+      "detail": "r<=50: n=292 y[-40.52,-39.46] mean -39.99"
+    },
+    {
+      "check": "seabed:graben_radius_ca_100",
+      "ok": true,
+      "detail": "r=85: S -21.89 E -19.41 N -24.68 | r=105: S -14.18 W -16.11 N -15.32 (y)"
+    },
+    {
+      "check": "seabed:tauchkorridor_G3_G4_G5",
+      "ok": true,
+      "detail": "Korridor d<=28 m, s 120..280: n=388 y max -22.51 (Boot faehrt -18 m)"
+    },
+    {
+      "check": "seabed:korridor_auslauf_G5",
+      "ok": true,
+      "detail": "s 280..305: y max -18.49"
+    },
+    {
+      "check": "seabed:korallenzone_-6_bis_-8",
+      "ok": true,
+      "detail": "r<=28: y[-7.95,-6.45] mean -6.86"
+    },
+    {
+      "check": "seabed:basis_-14_plusminus_2",
+      "ok": true,
+      "detail": "aussen: mean -14.00 y[-15.58,-12.11]"
+    },
+    {
+      "check": "seabed_col:schacht_tief",
+      "ok": true,
+      "detail": "min y=-130.58"
+    },
+    {
+      "check": "seabed_col:graben_kern_-40",
+      "ok": true,
+      "detail": "r<=50: n=55 y[-40.46,-39.44] mean -39.97"
+    },
+    {
+      "check": "seabed_col:tauchkorridor",
+      "ok": true,
+      "detail": "Korridor d<=26 m, s 120..280: n=63 y max -22.64 (Boot auf -18 m)"
+    },
+    {
+      "check": "seabed_col:graben_radius",
+      "ok": true,
+      "detail": "max y r<=85: -20.52 | Rand r 98..120 (abseits Korridor): mean y -14.33, max -13.19"
+    },
+    {
+      "check": "seabed_col:korridor_anstieg",
+      "ok": true,
+      "detail": "s 100..120: y max -22.56"
+    },
+    {
+      "check": "seabed_col:schacht_frei_bis_-100",
+      "ok": true,
+      "detail": "max y r<=26.5: -129.40 (Boot bis -100 m)"
+    },
+    {
+      "check": "island_center:landflaeche",
+      "ok": true,
+      "detail": "land 169x112 m (Ziel 170x110)"
+    },
+    {
+      "check": "island_center:max_hoehe",
+      "ok": true,
+      "detail": "max y=22.00 (Ziel 22.0)"
+    },
+    {
+      "check": "island_center:sockel_unter_wasser",
+      "ok": true,
+      "detail": "min y=-17.6"
+    },
+    {
+      "check": "island_center_col:max_hoehe_nah",
+      "ok": true,
+      "detail": "max y=16.2 (Heightfield-Ziel 17.0, visuelles Maximum 22.0 inkl. Gipfelfelsen)"
+    },
+    {
+      "check": "island_a:landflaeche",
+      "ok": true,
+      "detail": "land 179x119 m (Ziel 180x120)"
+    },
+    {
+      "check": "island_a:max_hoehe",
+      "ok": true,
+      "detail": "max y=28.00 (Ziel 28.0)"
+    },
+    {
+      "check": "island_a:sockel_unter_wasser",
+      "ok": true,
+      "detail": "min y=-17.5"
+    },
+    {
+      "check": "island_a_col:max_hoehe_nah",
+      "ok": true,
+      "detail": "max y=20.5 (Heightfield-Ziel 22.4, visuelles Maximum 28.0 inkl. Gipfelfelsen)"
+    },
+    {
+      "check": "island_b:landflaeche",
+      "ok": true,
+      "detail": "land 129x90 m (Ziel 130x90)"
+    },
+    {
+      "check": "island_b:max_hoehe",
+      "ok": true,
+      "detail": "max y=20.00 (Ziel 20.0)"
+    },
+    {
+      "check": "island_b:sockel_unter_wasser",
+      "ok": true,
+      "detail": "min y=-16.9"
+    },
+    {
+      "check": "island_b_col:max_hoehe_nah",
+      "ok": true,
+      "detail": "max y=13.9 (Heightfield-Ziel 15.4, visuelles Maximum 20.0 inkl. Gipfelfelsen)"
+    },
+    {
+      "check": "island_c:landflaeche",
+      "ok": true,
+      "detail": "land 201x141 m (Ziel 200x140)"
+    },
+    {
+      "check": "island_c:max_hoehe",
+      "ok": true,
+      "detail": "max y=42.00 (Ziel 42.0)"
+    },
+    {
+      "check": "island_c:sockel_unter_wasser",
+      "ok": true,
+      "detail": "min y=-17.9"
+    },
+    {
+      "check": "island_c_col:max_hoehe_nah",
+      "ok": true,
+      "detail": "max y=33.5 (Heightfield-Ziel 35.2, visuelles Maximum 42.0 inkl. Gipfelfelsen)"
+    },
+    {
+      "check": "spire_a:hoehe",
+      "ok": true,
+      "detail": "max y=55.00 (Ziel 55.0)"
+    },
+    {
+      "check": "spire_a:fuss_unter_wasser",
+      "ok": true,
+      "detail": "min y=-16.35"
+    },
+    {
+      "check": "spire_a:wasserlinien_radius",
+      "ok": true,
+      "detail": "r wasserlinie mean 6.1 max 10.4"
+    },
+    {
+      "check": "spire_b:hoehe",
+      "ok": true,
+      "detail": "max y=38.00 (Ziel 38.0)"
+    },
+    {
+      "check": "spire_b:fuss_unter_wasser",
+      "ok": true,
+      "detail": "min y=-16.35"
+    },
+    {
+      "check": "spire_b:wasserlinien_radius",
+      "ok": true,
+      "detail": "r wasserlinie mean 4.9 max 8.7"
+    },
+    {
+      "check": "spire_c:hoehe",
+      "ok": true,
+      "detail": "max y=48.00 (Ziel 48.0)"
+    },
+    {
+      "check": "spire_c:fuss_unter_wasser",
+      "ok": true,
+      "detail": "min y=-16.35"
+    },
+    {
+      "check": "spire_c:wasserlinien_radius",
+      "ok": true,
+      "detail": "r wasserlinie mean 7.9 max 13.8"
+    },
+    {
+      "check": "spire_d:hoehe",
+      "ok": true,
+      "detail": "max y=75.00 (Ziel 75.0)"
+    },
+    {
+      "check": "spire_d:fuss_unter_wasser",
+      "ok": true,
+      "detail": "min y=-16.35"
+    },
+    {
+      "check": "spire_d:wasserlinien_radius",
+      "ok": true,
+      "detail": "r wasserlinie mean 7.8 max 12.7"
+    },
+    {
+      "check": "seastack_a:hoehe",
+      "ok": true,
+      "detail": "max y=28.72 (Ziel 28.0)"
+    },
+    {
+      "check": "seastack_a:fuss_unter_wasser",
+      "ok": true,
+      "detail": "min y=-16.35"
+    },
+    {
+      "check": "seastack_a:wasserlinien_radius",
+      "ok": true,
+      "detail": "r wasserlinie mean 8.9 max 13.1"
+    },
+    {
+      "check": "seastack_b:hoehe",
+      "ok": true,
+      "detail": "max y=18.20 (Ziel 18.0)"
+    },
+    {
+      "check": "seastack_b:fuss_unter_wasser",
+      "ok": true,
+      "detail": "min y=-16.35"
+    },
+    {
+      "check": "seastack_b:wasserlinien_radius",
+      "ok": true,
+      "detail": "r wasserlinie mean 6.6 max 12.5"
+    },
+    {
+      "check": "sunken_rib:hoehe_40",
+      "ok": true,
+      "detail": "max y=39.98"
+    },
+    {
+      "check": "sunken_rib:spannweite",
+      "ok": true,
+      "detail": "Breite 59.0 m; Fussmitten ~49 m"
+    },
+    {
+      "check": "sunken_rib:tiefe_20",
+      "ok": true,
+      "detail": "Tiefe 22.7 m"
+    },
+    {
+      "check": "sunken_rib:ursprung_boden",
+      "ok": true,
+      "detail": "y[-6.0,40.0]"
+    },
+    {
+      "check": "coral_fan_a:hoehe",
+      "ok": true,
+      "detail": "max y=1.60 (Ziel 1.6)"
+    },
+    {
+      "check": "coral_fan_a:basis",
+      "ok": true,
+      "detail": "min y=-0.18"
+    },
+    {
+      "check": "coral_fan_b:hoehe",
+      "ok": true,
+      "detail": "max y=2.40 (Ziel 2.4)"
+    },
+    {
+      "check": "coral_fan_b:basis",
+      "ok": true,
+      "detail": "min y=-0.23"
+    },
+    {
+      "check": "coral_tube_a:hoehe",
+      "ok": true,
+      "detail": "max y=1.20 (Ziel 1.2)"
+    },
+    {
+      "check": "coral_tube_a:basis",
+      "ok": true,
+      "detail": "min y=-0.29"
+    },
+    {
+      "check": "coral_tube_b:hoehe",
+      "ok": true,
+      "detail": "max y=2.21 (Ziel 2.2)"
+    },
+    {
+      "check": "coral_tube_b:basis",
+      "ok": true,
+      "detail": "min y=-0.56"
+    },
+    {
+      "check": "coral_rock_a:hoehe",
+      "ok": true,
+      "detail": "max y=1.00 (Ziel 1.0)"
+    },
+    {
+      "check": "coral_rock_a:basis",
+      "ok": true,
+      "detail": "min y=-0.35"
+    },
+    {
+      "check": "coral_rock_b:hoehe",
+      "ok": true,
+      "detail": "max y=2.20 (Ziel 2.2)"
+    },
+    {
+      "check": "coral_rock_b:basis",
+      "ok": true,
+      "detail": "min y=-0.35"
+    },
+    {
+      "check": "kelp_a:hoehe",
+      "ok": true,
+      "detail": "max y=8.09 (Ziel 8.0)"
+    },
+    {
+      "check": "kelp_a:basis",
+      "ok": true,
+      "detail": "min y=-0.24"
+    },
+    {
+      "check": "kelp_b:hoehe",
+      "ok": true,
+      "detail": "max y=14.10 (Ziel 14.0)"
+    },
+    {
+      "check": "kelp_b:basis",
+      "ok": true,
+      "detail": "min y=-0.24"
+    }
+  ]
+}

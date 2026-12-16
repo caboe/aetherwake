@@ -1,0 +1,267 @@
+{
+  "asset": "lir_sky.hdr",
+  "generator": "tools/blender/build_sky.py (Blender 5.2.2 LTS, Cycles CPU + OSL world shader)",
+  "projection": "equirectangular 2:1, full sphere",
+  "resolution": [
+    4096,
+    2048
+  ],
+  "format": "Radiance RGBE (.hdr), linear scene-referred, 32-bit RLE",
+  "render": {
+    "samples": 4,
+    "render_seconds": 13.47
+  },
+  "coordinate_frame": {
+    "godot": "+X east, +Y up, -Z north; 1 unit = 1 m",
+    "blender": "+X east, +Z up, +Y north (Godot -Z); direction_godot = (x_b, z_b, -y_b)",
+    "sun_and_moon_vectors": "from origin toward the body"
+  },
+  "mapping": {
+    "godot_panorama_sky_material": "u = atan2(dir.x, -dir.z) / (2*pi) (mod 1); v = acos(clamp(dir.y,-1,1)) / pi. Row 0 (top) = zenith; v=0.5 = horizon; u=0 = north (-Z), u=0.25 = east (+X), u=0.5 = south (+Z), u=0.75 = west (-X). Matches Godot's PanoramaSkyMaterial / SKY_COORDS (godotengine/godot sky.glsl).",
+    "blender_cycles_equirect_camera": "render camera rotation_euler = (pi/2, 0, pi) at origin reproduces the same layout; conversion Godot direction (x, y, z) <-> Blender direction (x, -z, y).",
+    "preview_tonemap": "ACES filmic + sRGB, exposure 0.88, light bloom; previews are SDR only, the HDR itself is linear."
+  },
+  "sun_dir_godot": [
+    -0.58,
+    0.3,
+    0.42
+  ],
+  "sun_dir_blender": [
+    -0.58,
+    -0.42,
+    0.3
+  ],
+  "sun_dir_godot_normalized": [
+    -0.747036,
+    0.386398,
+    0.540957
+  ],
+  "sun_dir_blender_normalized": [
+    -0.747036,
+    -0.540957,
+    0.386398
+  ],
+  "sun_azimuth_deg": 234.09,
+  "sun_elevation_deg": 22.731,
+  "sun_angular_radius_deg": 0.85,
+  "sun_color_srgb": "#FFF0D2",
+  "sun_color_linear": [
+    1.0,
+    0.8714,
+    0.6445
+  ],
+  "sun_glow_color_srgb": "#FFC078",
+  "moon_large_dir_godot": [
+    -0.59303,
+    0.544639,
+    -0.59303
+  ],
+  "moon_large_dir_blender": [
+    -0.59303,
+    0.59303,
+    0.544639
+  ],
+  "moon_large_azimuth_deg": 315.0,
+  "moon_large_elevation_deg": 33.0,
+  "moon_large_angular_radius_deg": 5.0,
+  "moon_small_dir_godot": [
+    -0.529991,
+    0.45399,
+    -0.716242
+  ],
+  "moon_small_dir_blender": [
+    -0.529991,
+    0.716242,
+    0.45399
+  ],
+  "moon_small_azimuth_deg": 323.5,
+  "moon_small_elevation_deg": 27.0,
+  "moon_small_angular_radius_deg": 1.85,
+  "palette": {
+    "horizon_warm": "#FFD08F",
+    "horizon_cool": "#B7DDD6",
+    "horizon_rose": "#D6B9C4",
+    "mid_cool": "#3C9FBB",
+    "mid_warm": "#72B9B8",
+    "zenith_cool": "#164C6B",
+    "zenith_warm": "#1F5470",
+    "sun_glow": "#FFC078",
+    "sun_core": "#FFF0D2",
+    "cirrus_cool": "#D8CFD8",
+    "cirrus_warm": "#FFD4A0",
+    "cloud_lit_cool": "#E9DFD2",
+    "cloud_lit_warm": "#FFC97F",
+    "cloud_shadow_cool": "#46527A",
+    "cloud_shadow_warm": "#6E5168",
+    "sea_near": "#225C6B",
+    "sea_deep": "#072733",
+    "moon_large": "#DCE8EC",
+    "moon_small": "#E8F1F3",
+    "sky_horizon": "#FFD08F",
+    "sky_zenith": "#164C6B"
+  },
+  "palette_linear": {
+    "horizon_warm": [
+      1.0,
+      0.63076,
+      0.27468
+    ],
+    "horizon_cool": [
+      0.47353,
+      0.72306,
+      0.67244
+    ],
+    "horizon_rose": [
+      0.67244,
+      0.48515,
+      0.55201
+    ],
+    "mid_cool": [
+      0.04519,
+      0.3467,
+      0.49693
+    ],
+    "mid_warm": [
+      0.16827,
+      0.48515,
+      0.47932
+    ],
+    "zenith_cool": [
+      0.00802,
+      0.07227,
+      0.14703
+    ],
+    "zenith_warm": [
+      0.0137,
+      0.08866,
+      0.16203
+    ],
+    "sun_glow": [
+      1.0,
+      0.52712,
+      0.18782
+    ],
+    "sun_core": [
+      1.0,
+      0.87137,
+      0.64448
+    ],
+    "cirrus_cool": [
+      0.68669,
+      0.62396,
+      0.68669
+    ],
+    "cirrus_warm": [
+      1.0,
+      0.65837,
+      0.35153
+    ],
+    "cloud_lit_cool": [
+      0.81485,
+      0.73791,
+      0.64448
+    ],
+    "cloud_lit_warm": [
+      1.0,
+      0.58408,
+      0.21223
+    ],
+    "cloud_shadow_cool": [
+      0.06125,
+      0.08438,
+      0.19462
+    ],
+    "cloud_shadow_warm": [
+      0.15593,
+      0.08228,
+      0.13843
+    ],
+    "sea_near": [
+      0.016,
+      0.10702,
+      0.14703
+    ],
+    "sea_deep": [
+      0.00212,
+      0.02029,
+      0.0331
+    ],
+    "moon_large": [
+      0.71569,
+      0.80695,
+      0.8388
+    ],
+    "moon_small": [
+      0.80695,
+      0.87962,
+      0.89627
+    ],
+    "sky_horizon": [
+      1.0,
+      0.63076,
+      0.27468
+    ],
+    "sky_zenith": [
+      0.00802,
+      0.07227,
+      0.14703
+    ]
+  },
+  "palette_roles": {
+    "horizon": "horizon_warm / horizon_cool (blended by azimuth relative to sun); sky_horizon aliases horizon_warm",
+    "zenith": "zenith_cool; sky_zenith aliases zenith_cool"
+  },
+  "suggested_godot_usage": {
+    "sky_material": "PanoramaSkyMaterial(panorama = lir_sky.hdr); Godot 4.7.2 properties are filter = true and energy_multiplier = 1.0 (older 4.x builds call the filter toggle filtering_enabled). No sky rotation needed: the panorama is baked in Godot's SKY_COORDS layout.",
+    "sun_light": "DirectionalLight3D: sun_dir_godot_normalized points from the world toward the sun; the light must shine from the sun toward the world, so its -Z must point along -sun_dir (e.g. light.look_at(light.global_position - sun_dir, Vector3.UP) or Basis.looking_at(-sun_dir, Vector3.UP)). Warm golden colour (e.g. #FFE0B5, energy 1.6-2.4), shadows on. Then the DirectionalLight agrees with the baked sun/halo.",
+    "tonemap": "ACES or AgX, exposure 0.85-1.1; light bloom recommended (the baked sun disk peaks around 100 linear so bloom makes it glow)",
+    "ambient": "sky contributes IBL; values are calibrated so horizon is ~0.8-1.4 linear and zenith ~0.1-0.3 linear (luminance median ~0.3)",
+    "moon_discs": "baked into the HDR (do not add separate moon meshes; optional soft bloom)",
+    "fog": "horizon haze colour: use horizon_warm (#FFD08F) sunward or horizon_cool (#B7DDD6) otherwise",
+    "render_note": "the panorama uses Godot's native SKY_COORDS layout; no rotation is needed for PanoramaSkyMaterial. When reusing via a custom sky shader, sample with the mapping above.",
+    "texture_import_note": "The PNGs are authored correctly (basecolor sRGB; normal/roughness/foam/caustics/panel data = Non-Color; normal maps OpenGL +Y up). Auto-generated .import files currently use Godot defaults (sRGB, normal_map=0, mipmaps off): set grayscale/normal maps to Non-Color (or Normal Map import for built-in normal handling) and enable mipmaps for 2-20 m viewing distances; otherwise sRGB decoding would distort normal/roughness/caustics values."
+  },
+  "previews": {
+    "panorama": "artifacts/asset_previews/sky_preview_panorama.png",
+    "hero_moons": "artifacts/asset_previews/sky_hero_moons.png",
+    "hero_sun": "artifacts/asset_previews/sky_hero_sun.png",
+    "hero_north": "artifacts/asset_previews/sky_hero_north.png",
+    "views_4up": "artifacts/asset_previews/sky_preview_views_4up.png",
+    "seam_wrap": "artifacts/asset_previews/sky_preview_seam_wrap.png"
+  },
+  "validation_summary": {
+    "pass": true,
+    "sun_peak_angular_error_deg": 0.0773,
+    "moon_large_centroid_error_deg": 0.2612,
+    "moon_small_centroid_error_deg": 0.1487,
+    "u_wrap_ratio": 0.9539,
+    "horizon_band_u_wrap_ratio": 0.9564,
+    "validation_file": "assets/sky/sky_validation.json"
+  },
+  "godot_runtime_check": {
+    "engine": "Godot 4.7.2.stable headless",
+    "hdr_load": "OK - Image.load() -> 4096x2048, format RGBE9995 (16)",
+    "sun_pixel_rgb_linear_at_u0.650_v0.374": [
+      104.0,
+      91.0,
+      69.5
+    ],
+    "moon_large_pixel_rgb_linear": [
+      0.648,
+      0.73,
+      0.813
+    ],
+    "moon_small_pixel_rgb_linear": [
+      0.785,
+      0.879,
+      0.973
+    ],
+    "panorama_sky_material_properties": [
+      "panorama",
+      "filter",
+      "energy_multiplier"
+    ],
+    "sky_material_resource": "Sky + PanoramaSkyMaterial + Environment(BG_SKY) instantiated without errors",
+    "textures_load": "all 11 PNGs load in Godot 4.7.2 (normal/basecolor RGB8, lens_drops RGBA8, gray maps L8)"
+  }
+}

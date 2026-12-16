@@ -1,0 +1,2233 @@
+{
+  "generated": "2026-12-16 12:43:48",
+  "hero": {
+    "asset": "boat.glb (hero)",
+    "objects": [
+      {
+        "name": "Aero_Blade",
+        "tris": 924,
+        "verts": 468,
+        "faces": 504,
+        "materials": [
+          "Boat_Dark",
+          "Boat_Emit",
+          "Boat_Foil"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 3,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.001647931,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -0.98,
+          -4.2761,
+          0.8313,
+          0.98,
+          -3.915,
+          1.0685
+        ]
+      },
+      {
+        "name": "Canopy_Frame",
+        "tris": 2608,
+        "verts": 1314,
+        "faces": 1348,
+        "materials": [
+          "Boat_Dark"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 5,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.0021648,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -0.7779,
+          -1.84,
+          0.7628,
+          0.7779,
+          1.66,
+          1.165
+        ]
+      },
+      {
+        "name": "Canopy_Glass",
+        "tris": 1904,
+        "verts": 954,
+        "faces": 980,
+        "materials": [
+          "Boat_Glass"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 1,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 1.178316482,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -0.72,
+          -1.885,
+          0.7154,
+          0.72,
+          1.725,
+          1.155
+        ]
+      },
+      {
+        "name": "Cockpit_Console",
+        "tris": 3276,
+        "verts": 1680,
+        "faces": 1944,
+        "materials": [
+          "Boat_Hull",
+          "Boat_Dark",
+          "Boat_Emit",
+          "Boat_Interior"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 21,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 1.3055e-05,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -0.445,
+          -0.0352,
+          0.475,
+          0.445,
+          1.1235,
+          0.8817
+        ]
+      },
+      {
+        "name": "Cockpit_Seats",
+        "tris": 6188,
+        "verts": 3168,
+        "faces": 3648,
+        "materials": [
+          "Boat_Hull",
+          "Boat_Dark",
+          "Boat_Emit",
+          "Boat_Interior"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 37,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 3.4393e-05,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -0.47,
+          -1.5011,
+          0.34,
+          0.47,
+          0.0952,
+          1.0736
+        ]
+      },
+      {
+        "name": "Energy_Port_L",
+        "tris": 1424,
+        "verts": 726,
+        "faces": 800,
+        "materials": [
+          "Boat_Dark",
+          "Boat_Emit",
+          "Boat_Thruster"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 7,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 1.555e-05,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -1.3472,
+          -2.5399,
+          0.4001,
+          -1.2764,
+          -2.3001,
+          0.6427
+        ]
+      },
+      {
+        "name": "Energy_Port_R",
+        "tris": 1424,
+        "verts": 726,
+        "faces": 800,
+        "materials": [
+          "Boat_Dark",
+          "Boat_Emit",
+          "Boat_Thruster"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 7,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 1.555e-05,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          1.2764,
+          -2.5399,
+          0.4001,
+          1.3472,
+          -2.3001,
+          0.6427
+        ]
+      },
+      {
+        "name": "Engine_Cover",
+        "tris": 1640,
+        "verts": 836,
+        "faces": 875,
+        "materials": [
+          "Boat_Hull",
+          "Boat_Dark",
+          "Boat_Emit"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 8,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.000391888,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -0.47,
+          -4.085,
+          0.7578,
+          0.47,
+          -1.56,
+          1.0224
+        ]
+      },
+      {
+        "name": "Flank_Blade",
+        "tris": 1840,
+        "verts": 924,
+        "faces": 940,
+        "materials": [
+          "Boat_Hull"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 2,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.004941155,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -1.3303,
+          -3.2509,
+          0.5583,
+          1.3303,
+          3.2548,
+          0.7408
+        ]
+      },
+      {
+        "name": "Floodlight_Pods",
+        "tris": 1360,
+        "verts": 696,
+        "faces": 804,
+        "materials": [
+          "Boat_Hull",
+          "Boat_Dark",
+          "Boat_Emit"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 8,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.000116341,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -0.44,
+          2.235,
+          0.7244,
+          0.44,
+          2.9076,
+          0.8438
+        ]
+      },
+      {
+        "name": "Foil_Front_L",
+        "tris": 448,
+        "verts": 226,
+        "faces": 238,
+        "materials": [
+          "Boat_Emit",
+          "Boat_Foil"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 1,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.016563812,
+        "location_blender": [
+          -0.62,
+          1.1,
+          -0.475
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -1.265,
+          0.4,
+          -0.8346,
+          -0.6085,
+          1.32,
+          -0.4194
+        ]
+      },
+      {
+        "name": "Foil_Front_R",
+        "tris": 448,
+        "verts": 226,
+        "faces": 238,
+        "materials": [
+          "Boat_Emit",
+          "Boat_Foil"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 1,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.016563812,
+        "location_blender": [
+          0.62,
+          1.1,
+          -0.475
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          0.6085,
+          0.4,
+          -0.8346,
+          1.265,
+          1.32,
+          -0.4194
+        ]
+      },
+      {
+        "name": "Foil_Mounts",
+        "tris": 1384,
+        "verts": 704,
+        "faces": 774,
+        "materials": [
+          "Boat_Dark",
+          "Boat_Emit"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 6,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 8.2743e-05,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -0.835,
+          -4.105,
+          -0.553,
+          0.835,
+          1.22,
+          -0.363
+        ]
+      },
+      {
+        "name": "Foil_Rear",
+        "tris": 1024,
+        "verts": 520,
+        "faces": 556,
+        "materials": [
+          "Boat_Emit",
+          "Boat_Foil"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 4,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 2.6782e-05,
+        "location_blender": [
+          0.0,
+          -3.8,
+          -0.48
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -1.0435,
+          -4.17,
+          -0.9596,
+          1.0435,
+          -3.52,
+          -0.4
+        ]
+      },
+      {
+        "name": "Foredeck_Trim",
+        "tris": 2160,
+        "verts": 1088,
+        "faces": 1115,
+        "materials": [
+          "Boat_Hull",
+          "Boat_Dark"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 5,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 4.1216e-05,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -0.5734,
+          1.7998,
+          0.6522,
+          0.5734,
+          4.063,
+          0.8407
+        ]
+      },
+      {
+        "name": "Hull",
+        "tris": 11520,
+        "verts": 5762,
+        "faces": 5850,
+        "materials": [
+          "Boat_Hull",
+          "Boat_Dark",
+          "Boat_Interior"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 1,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 18.930008517,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -1.3134,
+          -4.08,
+          -0.7,
+          1.3134,
+          4.3,
+          0.91
+        ]
+      },
+      {
+        "name": "Light_Seam",
+        "tris": 2944,
+        "verts": 1484,
+        "faces": 1524,
+        "materials": [
+          "Boat_Emit"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 6,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 9.813e-06,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -1.134,
+          -0.5805,
+          0.0395,
+          1.134,
+          4.202,
+          0.4922
+        ]
+      },
+      {
+        "name": "Rear_Fin_L",
+        "tris": 392,
+        "verts": 198,
+        "faces": 210,
+        "materials": [
+          "Boat_Hull",
+          "Boat_Dark",
+          "Boat_Emit"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 1,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.005911499,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -0.7325,
+          -3.42,
+          0.8,
+          -0.6039,
+          -2.46,
+          1.094
+        ]
+      },
+      {
+        "name": "Rear_Fin_R",
+        "tris": 392,
+        "verts": 198,
+        "faces": 210,
+        "materials": [
+          "Boat_Hull",
+          "Boat_Dark",
+          "Boat_Emit"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 1,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.005911499,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          0.6039,
+          -3.42,
+          0.8,
+          0.7325,
+          -2.46,
+          1.094
+        ]
+      },
+      {
+        "name": "Side_Intake_L",
+        "tris": 1400,
+        "verts": 710,
+        "faces": 746,
+        "materials": [
+          "Boat_Hull",
+          "Boat_Dark",
+          "Boat_Emit",
+          "Boat_Foil"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 5,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.000249269,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -1.3095,
+          -2.6202,
+          0.1512,
+          -1.1879,
+          -0.9483,
+          0.3599
+        ]
+      },
+      {
+        "name": "Side_Intake_R",
+        "tris": 1400,
+        "verts": 710,
+        "faces": 746,
+        "materials": [
+          "Boat_Hull",
+          "Boat_Dark",
+          "Boat_Emit",
+          "Boat_Foil"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 5,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.000249269,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          1.1879,
+          -2.6202,
+          0.1512,
+          1.3095,
+          -0.9483,
+          0.3599
+        ]
+      },
+      {
+        "name": "Thruster_L",
+        "tris": 2736,
+        "verts": 1388,
+        "faces": 1476,
+        "materials": [
+          "Boat_Dark",
+          "Boat_Emit",
+          "Boat_Thruster"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 11,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 9.9949e-05,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -0.878,
+          -4.298,
+          -0.083,
+          -0.242,
+          -3.978,
+          0.553
+        ]
+      },
+      {
+        "name": "Thruster_R",
+        "tris": 2736,
+        "verts": 1388,
+        "faces": 1476,
+        "materials": [
+          "Boat_Dark",
+          "Boat_Emit",
+          "Boat_Thruster"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 11,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 9.9969e-05,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          0.242,
+          -4.298,
+          -0.083,
+          0.878,
+          -3.978,
+          0.553
+        ]
+      },
+      {
+        "name": "Transom_Trim",
+        "tris": 1428,
+        "verts": 726,
+        "faces": 778,
+        "materials": [
+          "Boat_Hull",
+          "Boat_Dark",
+          "Boat_Emit"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 6,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 4.3775e-05,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -0.92,
+          -4.1636,
+          -0.35,
+          0.92,
+          -3.9736,
+          0.9189
+        ]
+      }
+    ],
+    "totals": {
+      "objects": 24,
+      "triangles": 53000,
+      "vertices": 26820,
+      "faces": 28580,
+      "shells": 163,
+      "triangle_budget": [
+        50000,
+        70000
+      ],
+      "materials_used": [
+        "Boat_Dark",
+        "Boat_Emit",
+        "Boat_Foil",
+        "Boat_Glass",
+        "Boat_Hull",
+        "Boat_Interior",
+        "Boat_Thruster"
+      ],
+      "bbox_min": [
+        -1.3472,
+        -4.298,
+        -0.9596
+      ],
+      "bbox_max": [
+        1.3472,
+        4.3,
+        1.165
+      ],
+      "dimensions_xyz": [
+        2.6944,
+        8.598,
+        2.1246
+      ]
+    },
+    "issues": []
+  },
+  "lod1": {
+    "asset": "boat_lod1.glb (LOD1)",
+    "objects": [
+      {
+        "name": "Aero_Blade",
+        "tris": 380,
+        "verts": 196,
+        "faces": 220,
+        "materials": [
+          "Boat_Dark",
+          "Boat_Emit",
+          "Boat_Foil"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 3,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.001454962,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -0.98,
+          -4.275,
+          0.8319,
+          0.98,
+          -3.915,
+          1.0685
+        ]
+      },
+      {
+        "name": "Canopy_Frame",
+        "tris": 1088,
+        "verts": 554,
+        "faces": 584,
+        "materials": [
+          "Boat_Dark"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 5,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.002164799,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -0.7778,
+          -1.84,
+          0.7652,
+          0.7778,
+          1.66,
+          1.1649
+        ]
+      },
+      {
+        "name": "Canopy_Glass",
+        "tris": 576,
+        "verts": 290,
+        "faces": 304,
+        "materials": [
+          "Boat_Glass"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 1,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 1.160230504,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -0.7194,
+          -1.885,
+          0.716,
+          0.7194,
+          1.725,
+          1.1548
+        ]
+      },
+      {
+        "name": "Cockpit_Console",
+        "tris": 864,
+        "verts": 464,
+        "faces": 566,
+        "materials": [
+          "Boat_Dark",
+          "Boat_Emit",
+          "Boat_Interior"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 16,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 1.1022e-05,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -0.4335,
+          -0.0321,
+          0.475,
+          0.4335,
+          1.1159,
+          0.8805
+        ]
+      },
+      {
+        "name": "Cockpit_Seats",
+        "tris": 1968,
+        "verts": 1054,
+        "faces": 1282,
+        "materials": [
+          "Boat_Hull",
+          "Boat_Dark",
+          "Boat_Emit",
+          "Boat_Interior"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 35,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.000159943,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -0.47,
+          -1.502,
+          0.34,
+          0.47,
+          0.0708,
+          1.0726
+        ]
+      },
+      {
+        "name": "Energy_Port_L",
+        "tris": 416,
+        "verts": 210,
+        "faces": 224,
+        "materials": [
+          "Boat_Dark",
+          "Boat_Emit",
+          "Boat_Thruster"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 1,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.001942722,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -1.3426,
+          -2.5399,
+          0.4035,
+          -1.2764,
+          -2.3001,
+          0.6427
+        ]
+      },
+      {
+        "name": "Energy_Port_R",
+        "tris": 416,
+        "verts": 210,
+        "faces": 224,
+        "materials": [
+          "Boat_Dark",
+          "Boat_Emit",
+          "Boat_Thruster"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 1,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.001942722,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          1.2764,
+          -2.5399,
+          0.4035,
+          1.3426,
+          -2.3001,
+          0.6427
+        ]
+      },
+      {
+        "name": "Engine_Cover",
+        "tris": 500,
+        "verts": 266,
+        "faces": 295,
+        "materials": [
+          "Boat_Hull",
+          "Boat_Dark",
+          "Boat_Emit"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 8,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.000368652,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -0.47,
+          -4.085,
+          0.7578,
+          0.47,
+          -1.56,
+          1.0223
+        ]
+      },
+      {
+        "name": "Flank_Blade",
+        "tris": 640,
+        "verts": 324,
+        "faces": 340,
+        "materials": [
+          "Boat_Hull"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 2,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.004998899,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -1.3301,
+          -3.2509,
+          0.5586,
+          1.3301,
+          3.2548,
+          0.7403
+        ]
+      },
+      {
+        "name": "Floodlight_Pods",
+        "tris": 384,
+        "verts": 204,
+        "faces": 240,
+        "materials": [
+          "Boat_Dark",
+          "Boat_Emit"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 6,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.00010136,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -0.44,
+          2.235,
+          0.7263,
+          0.44,
+          2.908,
+          0.8338
+        ]
+      },
+      {
+        "name": "Foil_Front_L",
+        "tris": 140,
+        "verts": 72,
+        "faces": 77,
+        "materials": [
+          "Boat_Emit",
+          "Boat_Foil"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 1,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.012916237,
+        "location_blender": [
+          -0.62,
+          1.1,
+          -0.475
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -1.2645,
+          0.4,
+          -0.8337,
+          -0.6097,
+          1.32,
+          -0.4209
+        ]
+      },
+      {
+        "name": "Foil_Front_R",
+        "tris": 140,
+        "verts": 72,
+        "faces": 77,
+        "materials": [
+          "Boat_Emit",
+          "Boat_Foil"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 1,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.012916237,
+        "location_blender": [
+          0.62,
+          1.1,
+          -0.475
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          0.6097,
+          0.4,
+          -0.8337,
+          1.2645,
+          1.32,
+          -0.4209
+        ]
+      },
+      {
+        "name": "Foil_Mounts",
+        "tris": 312,
+        "verts": 162,
+        "faces": 184,
+        "materials": [
+          "Boat_Dark"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 3,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.008012163,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -0.835,
+          -4.105,
+          -0.547,
+          0.835,
+          1.2186,
+          -0.363
+        ]
+      },
+      {
+        "name": "Foil_Rear",
+        "tris": 294,
+        "verts": 151,
+        "faces": 161,
+        "materials": [
+          "Boat_Emit",
+          "Boat_Foil"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 2,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.006146471,
+        "location_blender": [
+          0.0,
+          -3.8,
+          -0.48
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -1.0332,
+          -4.17,
+          -0.9591,
+          1.0332,
+          -3.52,
+          -0.4
+        ]
+      },
+      {
+        "name": "Foredeck_Trim",
+        "tris": 500,
+        "verts": 258,
+        "faces": 285,
+        "materials": [
+          "Boat_Hull",
+          "Boat_Dark"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 4,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 4.0893e-05,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -0.5734,
+          1.7998,
+          0.6522,
+          0.5734,
+          4.063,
+          0.8407
+        ]
+      },
+      {
+        "name": "Hull",
+        "tris": 3496,
+        "verts": 1750,
+        "faces": 1794,
+        "materials": [
+          "Boat_Hull",
+          "Boat_Dark",
+          "Boat_Interior"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 1,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 18.917735147,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -1.3125,
+          -4.08,
+          -0.7,
+          1.3125,
+          4.3,
+          0.91
+        ]
+      },
+      {
+        "name": "Light_Seam",
+        "tris": 432,
+        "verts": 220,
+        "faces": 228,
+        "materials": [
+          "Boat_Emit"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 2,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 9.1226e-05,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -1.0894,
+          -0.5805,
+          0.0395,
+          1.0894,
+          4.2015,
+          0.4737
+        ]
+      },
+      {
+        "name": "Rear_Fin_L",
+        "tris": 224,
+        "verts": 114,
+        "faces": 126,
+        "materials": [
+          "Boat_Hull",
+          "Boat_Dark",
+          "Boat_Emit"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 1,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.005913948,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -0.7325,
+          -3.42,
+          0.8,
+          -0.6039,
+          -2.46,
+          1.094
+        ]
+      },
+      {
+        "name": "Rear_Fin_R",
+        "tris": 224,
+        "verts": 114,
+        "faces": 126,
+        "materials": [
+          "Boat_Hull",
+          "Boat_Dark",
+          "Boat_Emit"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 1,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.005913948,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          0.6039,
+          -3.42,
+          0.8,
+          0.7325,
+          -2.46,
+          1.094
+        ]
+      },
+      {
+        "name": "Side_Intake_L",
+        "tris": 560,
+        "verts": 290,
+        "faces": 326,
+        "materials": [
+          "Boat_Hull",
+          "Boat_Dark",
+          "Boat_Emit",
+          "Boat_Foil"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 5,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.000242581,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -1.3095,
+          -2.6202,
+          0.1512,
+          -1.1879,
+          -0.9483,
+          0.3599
+        ]
+      },
+      {
+        "name": "Side_Intake_R",
+        "tris": 560,
+        "verts": 290,
+        "faces": 326,
+        "materials": [
+          "Boat_Hull",
+          "Boat_Dark",
+          "Boat_Emit",
+          "Boat_Foil"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 5,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 0.000242581,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          1.1879,
+          -2.6202,
+          0.1512,
+          1.3095,
+          -0.9483,
+          0.3599
+        ]
+      },
+      {
+        "name": "Thruster_L",
+        "tris": 1072,
+        "verts": 550,
+        "faces": 598,
+        "materials": [
+          "Boat_Dark",
+          "Boat_Emit",
+          "Boat_Thruster"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 8,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 9.5806e-05,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -0.878,
+          -4.298,
+          -0.075,
+          -0.242,
+          -3.978,
+          0.545
+        ]
+      },
+      {
+        "name": "Thruster_R",
+        "tris": 1072,
+        "verts": 550,
+        "faces": 598,
+        "materials": [
+          "Boat_Dark",
+          "Boat_Emit",
+          "Boat_Thruster"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 8,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 9.5839e-05,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          0.242,
+          -4.298,
+          -0.075,
+          0.878,
+          -3.978,
+          0.545
+        ]
+      },
+      {
+        "name": "Transom_Trim",
+        "tris": 428,
+        "verts": 226,
+        "faces": 256,
+        "materials": [
+          "Boat_Hull",
+          "Boat_Dark",
+          "Boat_Emit"
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "zero_area_faces": 0,
+        "duplicate_faces": 0,
+        "loose_verts": 0,
+        "shells": 6,
+        "inverted_shells": 0,
+        "negligible_volume_shells": 0,
+        "min_shell_volume": 1.459e-05,
+        "location_blender": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bbox_blender": [
+          -0.92,
+          -4.1636,
+          -0.35,
+          0.92,
+          -3.9764,
+          0.9182
+        ]
+      }
+    ],
+    "totals": {
+      "objects": 24,
+      "triangles": 16686,
+      "vertices": 8591,
+      "faces": 9441,
+      "shells": 126,
+      "triangle_budget": [
+        15000,
+        20000
+      ],
+      "materials_used": [
+        "Boat_Dark",
+        "Boat_Emit",
+        "Boat_Foil",
+        "Boat_Glass",
+        "Boat_Hull",
+        "Boat_Interior",
+        "Boat_Thruster"
+      ],
+      "bbox_min": [
+        -1.3426,
+        -4.298,
+        -0.9591
+      ],
+      "bbox_max": [
+        1.3426,
+        4.3,
+        1.1649
+      ],
+      "dimensions_xyz": [
+        2.6852,
+        8.598,
+        2.124
+      ]
+    },
+    "issues": []
+  },
+  "foil_nodes": {
+    "Foil_Front_L": {
+      "pivot_blender_xyz": [
+        -0.62,
+        1.1,
+        -0.475
+      ],
+      "pivot_godot_xyz": [
+        -0.62,
+        -0.475,
+        -1.1
+      ],
+      "local_axes": "identity in rest pose; rotate around local X (positive = trailing edge down)",
+      "parent": "scene root (direct child of imported boat root)"
+    },
+    "Foil_Front_R": {
+      "pivot_blender_xyz": [
+        0.62,
+        1.1,
+        -0.475
+      ],
+      "pivot_godot_xyz": [
+        0.62,
+        -0.475,
+        -1.1
+      ],
+      "local_axes": "identity in rest pose; rotate around local X (positive = trailing edge down)",
+      "parent": "scene root (direct child of imported boat root)"
+    },
+    "Foil_Rear": {
+      "pivot_blender_xyz": [
+        0.0,
+        -3.8,
+        -0.48
+      ],
+      "pivot_godot_xyz": [
+        0.0,
+        -0.48,
+        3.8
+      ],
+      "local_axes": "identity in rest pose; rotate around local X (positive = trailing edge down)",
+      "parent": "scene root (direct child of imported boat root)"
+    }
+  },
+  "material_interface": [
+    "Boat_Hull",
+    "Boat_Dark",
+    "Boat_Glass",
+    "Boat_Emit",
+    "Boat_Interior",
+    "Boat_Foil",
+    "Boat_Thruster"
+  ],
+  "coordinates": {
+    "blender": "+Y bow, +X starboard, +Z up; origin waterline amidships",
+    "godot": "+Z aft, +X starboard, +Y up; bow = -Z; origin waterline amidships"
+  }
+}

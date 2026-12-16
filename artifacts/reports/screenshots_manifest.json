@@ -1,0 +1,132 @@
+{
+  "generated": "2026-12-16T13:13:37+01:00",
+  "count": 18,
+  "screenshots": [
+    {
+      "file": "aspect_1440x900_race_start.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1470743,
+      "sha256": "95de4347c6573d029676583856fcffb53c462821316f88aa7c4ce18f425f826c"
+    },
+    {
+      "file": "aspect_1440x900_title.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 981244,
+      "sha256": "261727c0d041482f17c78b020fe47f60ca06044ec0c1c1792b93925986919b52"
+    },
+    {
+      "file": "aspect_2560x1080_race_start.png",
+      "width": 2560,
+      "height": 1080,
+      "bytes": 2880066,
+      "sha256": "5f00f982c74c9736e225d5affba9e7045ba6a4b326facc3001fdf3e62223637f"
+    },
+    {
+      "file": "aspect_2560x1080_title.png",
+      "width": 2560,
+      "height": 1080,
+      "bytes": 1866703,
+      "sha256": "e6df9fae4bd304c5864fc9ef653166ec407328aeed281a04298069574d76eb03"
+    },
+    {
+      "file": "einstellungen.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 752506,
+      "sha256": "04113c02ce223864ba3b8ab810c836a1c030b3bb173539a3fca934f8cc263b01"
+    },
+    {
+      "file": "ergebnis.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 1193076,
+      "sha256": "29c01c8be11e2469f38a125a145fe6cdd6ce7ba5e243150490267041ff569b6a"
+    },
+    {
+      "file": "flow_countdown.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 2030957,
+      "sha256": "9e29c22c4f2b280770a0a39a77ccc4ac159fe06361f85952d8f658543b2d725c"
+    },
+    {
+      "file": "flow_intro.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 1799030,
+      "sha256": "77765fbb20fe5678d297d3b6ce88e1fa9db7b4ad907200024b869c375ee09860"
+    },
+    {
+      "file": "hud_rennen.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 2111088,
+      "sha256": "04bab47f9ec4c73e2b84dec6bd25f7574f685bd3b2cc1c740a97992f1212ca11"
+    },
+    {
+      "file": "knochenbogen.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 2142000,
+      "sha256": "7ba103bd1a62e0b550b548453a4713832d9a75ac64bf155259bb93dc5cd8565e"
+    },
+    {
+      "file": "pause.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 1172428,
+      "sha256": "4a5542c37105aa57766b2fd7070418507e5abfbc565ecc3bcee4c54945f73d72"
+    },
+    {
+      "file": "race_start.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 2226334,
+      "sha256": "02bda3e1dee738ffe5bdedcd9b0c5f8ebb55eec9e9f052f1f63ae1251cc1a1db"
+    },
+    {
+      "file": "rosenstacheln.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 2569189,
+      "sha256": "3245dd3771f9186b37216352c580ccfdc6ad83cb734c1aacf3ac6340ed78addf"
+    },
+    {
+      "file": "sprung_riffkamm.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 2004572,
+      "sha256": "89db07da38df742babe5b3c6e83a8903a2a7fc1887e0d0337f058ef2726093a9"
+    },
+    {
+      "file": "tauchschwelle.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 1844105,
+      "sha256": "bd139937c3b4b7b3a5a2fcaf1b4bef398242a1c2cee3c1fa7c50e65384dd8ce6"
+    },
+    {
+      "file": "tauchschwelle_unterwasser.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 1508848,
+      "sha256": "bed877b5ee4a07a6a0aabe89b5c7cd2e0f914d7dafb0fecf0101e9d3c6ea88fc"
+    },
+    {
+      "file": "tiefenauge.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 1477866,
+      "sha256": "7f99982e22ed8b47fdeec373c25c3ce6cf821eb9d5318f68c8862798af42e1c6"
+    },
+    {
+      "file": "title.png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 1438665,
+      "sha256": "b884a4043919d26299acf633bdd0b9dc5c323624d4ba9df2d8e54867365fdff5"
+    }
+  ]
+}

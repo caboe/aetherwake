@@ -1,0 +1,97 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+[AETHERWAKE] race started (autopilot=true)
+[PROGRESS] t=2.0 s=16 pos=(16.2,-0.21,250.3) mode=OBERFLÄCHE speed=30.2 lap=1 next=1 depth=0.0 alt=0.1 ap=NONE
+[PROGRESS] t=4.0 s=84 pos=(83.7,-0.13,248.3) mode=OBERFLÄCHE speed=34.0 lap=1 next=1 depth=0.0 alt=0.1 ap=NONE
+[PROGRESS] t=6.0 s=152 pos=(151.2,0.01,240.2) mode=OBERFLÄCHE speed=34.0 lap=1 next=1 depth=0.0 alt=0.3 ap=NONE
+[PROGRESS] t=8.0 s=219 pos=(216.7,0.18,222.3) mode=OBERFLÄCHE speed=34.0 lap=1 next=2 depth=0.0 alt=0.1 ap=NONE
+[PROGRESS] t=10.0 s=288 pos=(276.8,-0.30,189.8) mode=OBERFLÄCHE speed=34.0 lap=1 next=2 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=12.0 s=356 pos=(321.3,-0.25,139.2) mode=OBERFLÄCHE speed=34.0 lap=1 next=3 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=14.0 s=424 pos=(335.7,-0.10,72.6) mode=OBERFLÄCHE speed=34.0 lap=1 next=3 depth=0.0 alt=0.2 ap=NONE
+[PROGRESS] t=16.0 s=492 pos=(331.1,-0.15,4.9) mode=OBERFLÄCHE speed=34.0 lap=1 next=3 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=18.0 s=561 pos=(322.7,0.24,-62.6) mode=OBERFLÄCHE speed=34.0 lap=1 next=4 depth=0.1 alt=0.0 ap=NONE
+[PROGRESS] t=20.1 s=628 pos=(301.1,-1.80,-126.6) mode=UNTERWASSER speed=32.2 lap=1 next=4 depth=1.6 alt=0.0 ap=GATE_DIVE
+[PROGRESS] t=22.1 s=684 pos=(266.4,-20.89,-169.5) mode=UNTERWASSER speed=27.0 lap=1 next=5 depth=21.0 alt=0.0 ap=GATE_CLIMB
+[PROGRESS] t=24.1 s=736 pos=(221.3,3.60,-198.9) mode=LUFT speed=26.8 lap=1 next=5 depth=0.0 alt=3.4 ap=GATE_RECOVER_AIR
+[PROGRESS] t=26.1 s=789 pos=(174.8,3.30,-223.8) mode=LUFT speed=25.5 lap=1 next=5 depth=0.0 alt=3.6 ap=GATE_RECOVER_AIR
+[PROGRESS] t=28.1 s=850 pos=(111.9,-0.12,-229.2) mode=OBERFLÄCHE speed=37.6 lap=1 next=5 depth=0.0 alt=0.2 ap=NONE
+[PROGRESS] t=30.1 s=920 pos=(44.0,0.06,-237.5) mode=OBERFLÄCHE speed=34.0 lap=1 next=6 depth=0.0 alt=0.1 ap=NONE
+[PROGRESS] t=32.1 s=987 pos=(-23.7,0.11,-244.1) mode=OBERFLÄCHE speed=34.0 lap=1 next=6 depth=0.1 alt=0.0 ap=NONE
+[PROGRESS] t=34.1 s=1056 pos=(-91.6,0.13,-245.5) mode=OBERFLÄCHE speed=34.0 lap=1 next=6 depth=0.1 alt=0.0 ap=NONE
+[PROGRESS] t=36.1 s=1114 pos=(-149.1,0.45,-233.3) mode=LUFT speed=27.0 lap=1 next=7 depth=0.0 alt=0.5 ap=JUMP_RECOVER_AIR
+[PROGRESS] t=38.1 s=1167 pos=(-199.1,5.96,-216.7) mode=LUFT speed=25.7 lap=1 next=7 depth=0.0 alt=6.4 ap=JUMP_RECOVER_AIR
+[PROGRESS] t=40.1 s=1224 pos=(-244.5,-0.10,-179.8) mode=OBERFLÄCHE speed=34.0 lap=1 next=7 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=42.1 s=1292 pos=(-282.1,0.16,-123.0) mode=OBERFLÄCHE speed=34.0 lap=1 next=8 depth=0.2 alt=0.0 ap=NONE
+[PROGRESS] t=44.1 s=1360 pos=(-307.1,0.27,-59.9) mode=OBERFLÄCHE speed=34.0 lap=1 next=8 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=46.1 s=1428 pos=(-320.5,0.21,6.5) mode=OBERFLÄCHE speed=34.0 lap=1 next=8 depth=0.1 alt=0.0 ap=NONE
+[PROGRESS] t=48.1 s=1498 pos=(-310.1,-0.16,75.9) mode=OBERFLÄCHE speed=38.8 lap=1 next=9 depth=0.1 alt=0.0 ap=NONE
+[PROGRESS] t=50.1 s=1575 pos=(-275.3,0.18,144.8) mode=OBERFLÄCHE speed=38.8 lap=1 next=9 depth=0.1 alt=0.0 ap=NONE
+[PROGRESS] t=52.1 s=1653 pos=(-219.9,0.11,199.8) mode=OBERFLÄCHE speed=38.8 lap=1 next=9 depth=0.0 alt=0.1 ap=NONE
+[PROGRESS] t=54.1 s=1720 pos=(-161.9,-6.59,232.4) mode=UNTERWASSER speed=27.0 lap=1 next=0 depth=6.5 alt=0.0 ap=JUMP_PULL
+[PROGRESS] t=56.1 s=1773 pos=(-109.3,8.87,242.0) mode=LUFT speed=26.2 lap=1 next=0 depth=0.0 alt=9.0 ap=JUMP_RECOVER_AIR
+[PROGRESS] t=58.2 s=1827 pos=(-55.9,0.29,248.6) mode=OBERFLÄCHE speed=33.5 lap=1 next=0 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=60.2 s=12 pos=(12.1,0.22,250.2) mode=OBERFLÄCHE speed=34.0 lap=2 next=1 depth=0.0 alt=0.1 ap=NONE
+[PROGRESS] t=62.2 s=81 pos=(80.6,0.04,248.5) mode=OBERFLÄCHE speed=34.0 lap=2 next=1 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=64.2 s=148 pos=(148.1,0.18,240.7) mode=OBERFLÄCHE speed=34.0 lap=2 next=1 depth=0.0 alt=0.1 ap=NONE
+[PROGRESS] t=66.2 s=216 pos=(213.8,0.08,223.4) mode=OBERFLÄCHE speed=34.0 lap=2 next=2 depth=0.1 alt=0.0 ap=NONE
+[PROGRESS] t=68.2 s=285 pos=(274.3,-0.14,191.7) mode=OBERFLÄCHE speed=34.0 lap=2 next=2 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=70.2 s=352 pos=(319.9,-0.04,142.0) mode=OBERFLÄCHE speed=34.0 lap=2 next=3 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=72.2 s=422 pos=(335.5,-0.18,75.7) mode=OBERFLÄCHE speed=34.0 lap=2 next=3 depth=0.0 alt=0.1 ap=NONE
+[PROGRESS] t=74.2 s=489 pos=(331.5,0.09,7.9) mode=OBERFLÄCHE speed=34.0 lap=2 next=3 depth=0.2 alt=0.0 ap=NONE
+[PROGRESS] t=76.2 s=558 pos=(323.2,0.13,-59.6) mode=OBERFLÄCHE speed=34.0 lap=2 next=4 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=78.2 s=626 pos=(302.6,-1.31,-123.9) mode=UNTERWASSER speed=32.8 lap=2 next=4 depth=1.3 alt=0.0 ap=GATE_DIVE
+[PROGRESS] t=80.2 s=681 pos=(268.5,-21.07,-167.6) mode=UNTERWASSER speed=27.0 lap=2 next=5 depth=20.9 alt=0.0 ap=GATE_CLIMB
+[PROGRESS] t=82.2 s=735 pos=(223.8,2.68,-197.5) mode=LUFT speed=26.9 lap=2 next=5 depth=0.0 alt=2.4 ap=GATE_RECOVER_AIR
+[PROGRESS] t=84.4 s=789 pos=(174.9,3.84,-223.6) mode=LUFT speed=25.5 lap=2 next=5 depth=0.0 alt=3.8 ap=GATE_RECOVER_AIR
+[PROGRESS] t=86.4 s=852 pos=(111.6,-0.24,-229.2) mode=OBERFLÄCHE speed=37.3 lap=2 next=5 depth=0.0 alt=0.1 ap=NONE
+[PROGRESS] t=88.4 s=921 pos=(43.2,-0.22,-237.6) mode=OBERFLÄCHE speed=34.0 lap=2 next=6 depth=0.0 alt=0.1 ap=NONE
+[PROGRESS] t=90.5 s=992 pos=(-27.9,-0.04,-244.5) mode=OBERFLÄCHE speed=34.0 lap=2 next=6 depth=0.0 alt=0.2 ap=NONE
+[PROGRESS] t=92.5 s=1060 pos=(-96.9,0.24,-245.0) mode=OBERFLÄCHE speed=34.0 lap=2 next=7 depth=0.0 alt=0.2 ap=JUMP_DIVE
+[PROGRESS] t=94.5 s=1119 pos=(-153.2,2.43,-232.0) mode=LUFT speed=26.9 lap=2 next=7 depth=0.0 alt=2.5 ap=JUMP_RECOVER_AIR
+[PROGRESS] t=96.5 s=1170 pos=(-203.0,4.44,-215.5) mode=LUFT speed=25.6 lap=2 next=7 depth=0.0 alt=4.4 ap=JUMP_RECOVER_AIR
+[PROGRESS] t=98.5 s=1228 pos=(-247.7,-0.04,-175.4) mode=OBERFLÄCHE speed=34.0 lap=2 next=7 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=100.5 s=1298 pos=(-284.5,0.24,-118.2) mode=OBERFLÄCHE speed=34.0 lap=2 next=8 depth=0.1 alt=0.0 ap=NONE
+[PROGRESS] t=102.6 s=1366 pos=(-308.9,0.06,-54.2) mode=OBERFLÄCHE speed=34.0 lap=2 next=8 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=104.6 s=1434 pos=(-320.6,0.23,13.1) mode=OBERFLÄCHE speed=34.0 lap=2 next=8 depth=0.1 alt=0.0 ap=NONE
+[PROGRESS] t=106.6 s=1504 pos=(-308.0,-0.18,82.4) mode=OBERFLÄCHE speed=38.8 lap=2 next=9 depth=0.1 alt=0.0 ap=NONE
+[PROGRESS] t=108.6 s=1582 pos=(-270.7,0.03,150.7) mode=OBERFLÄCHE speed=38.8 lap=2 next=9 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=110.6 s=1660 pos=(-214.5,0.17,204.0) mode=OBERFLÄCHE speed=38.8 lap=2 next=9 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=112.6 s=1725 pos=(-157.9,-6.10,233.6) mode=UNTERWASSER speed=27.0 lap=2 next=0 depth=5.9 alt=0.0 ap=JUMP_PULL
+[PROGRESS] t=114.6 s=1778 pos=(-105.1,8.29,243.5) mode=LUFT speed=26.0 lap=2 next=0 depth=0.0 alt=8.0 ap=JUMP_RECOVER_AIR
+[PROGRESS] t=116.6 s=1806 pos=(-77.0,-0.14,248.1) mode=OBERFLÄCHE speed=13.7 lap=2 next=0 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=118.6 s=1860 pos=(-23.0,0.28,248.6) mode=OBERFLÄCHE speed=34.0 lap=2 next=0 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=120.6 s=45 pos=(45.5,0.18,250.4) mode=OBERFLÄCHE speed=34.0 lap=3 next=1 depth=0.0 alt=0.1 ap=NONE
+[PROGRESS] t=122.6 s=114 pos=(113.3,0.12,245.4) mode=OBERFLÄCHE speed=34.0 lap=3 next=1 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=124.6 s=182 pos=(180.8,0.08,233.7) mode=OBERFLÄCHE speed=34.0 lap=3 next=2 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=126.6 s=250 pos=(244.5,-0.21,210.1) mode=OBERFLÄCHE speed=34.0 lap=3 next=2 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=128.6 s=318 pos=(299.2,0.25,170.3) mode=OBERFLÄCHE speed=34.0 lap=3 next=2 depth=0.0 alt=0.1 ap=NONE
+[PROGRESS] t=130.7 s=387 pos=(330.9,-0.14,110.5) mode=OBERFLÄCHE speed=34.0 lap=3 next=3 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=132.7 s=454 pos=(335.4,-0.15,42.8) mode=OBERFLÄCHE speed=34.0 lap=3 next=3 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=134.7 s=522 pos=(327.5,0.14,-24.7) mode=OBERFLÄCHE speed=34.0 lap=3 next=4 depth=0.2 alt=0.0 ap=NONE
+[PROGRESS] t=136.7 s=591 pos=(316.0,-0.08,-92.2) mode=OBERFLÄCHE speed=34.0 lap=3 next=4 depth=0.0 alt=0.3 ap=NONE
+[PROGRESS] t=138.7 s=652 pos=(287.3,-11.24,-147.6) mode=UNTERWASSER speed=27.0 lap=3 next=4 depth=11.2 alt=0.0 ap=GATE_DIVE
+[PROGRESS] t=140.7 s=706 pos=(247.5,-12.31,-183.7) mode=UNTERWASSER speed=27.0 lap=3 next=5 depth=12.2 alt=0.0 ap=GATE_CLIMB
+[PROGRESS] t=142.7 s=760 pos=(200.6,8.59,-209.7) mode=LUFT speed=26.3 lap=3 next=5 depth=0.0 alt=8.9 ap=GATE_RECOVER_AIR
+[PROGRESS] t=144.7 s=812 pos=(152.5,0.16,-231.3) mode=OBERFLÄCHE speed=31.3 lap=3 next=5 depth=0.1 alt=0.0 ap=NONE
+[PROGRESS] t=146.7 s=880 pos=(82.5,-0.07,-231.7) mode=OBERFLÄCHE speed=34.0 lap=3 next=6 depth=0.1 alt=0.0 ap=NONE
+[PROGRESS] t=148.7 s=950 pos=(14.5,-0.22,-240.9) mode=OBERFLÄCHE speed=34.0 lap=3 next=6 depth=0.2 alt=0.0 ap=NONE
+[PROGRESS] t=150.7 s=1017 pos=(-53.3,-0.28,-246.1) mode=OBERFLÄCHE speed=34.0 lap=3 next=6 depth=0.0 alt=0.1 ap=NONE
+[PROGRESS] t=152.7 s=1083 pos=(-118.9,-5.53,-241.5) mode=UNTERWASSER speed=27.0 lap=3 next=7 depth=5.6 alt=0.0 ap=JUMP_PULL
+[PROGRESS] t=154.7 s=1137 pos=(-170.8,8.65,-226.5) mode=LUFT speed=26.3 lap=3 next=7 depth=0.0 alt=8.9 ap=JUMP_RECOVER_AIR
+[PROGRESS] t=156.7 s=1188 pos=(-219.8,-0.24,-208.8) mode=OBERFLÄCHE speed=30.1 lap=3 next=7 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=158.7 s=1254 pos=(-261.9,-0.07,-155.6) mode=OBERFLÄCHE speed=34.0 lap=3 next=8 depth=0.0 alt=0.1 ap=NONE
+[PROGRESS] t=160.8 s=1324 pos=(-295.5,-0.16,-93.5) mode=OBERFLÄCHE speed=34.0 lap=3 next=8 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=162.9 s=1394 pos=(-316.1,-0.12,-26.9) mode=OBERFLÄCHE speed=34.0 lap=3 next=8 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=164.9 s=1464 pos=(-318.0,-0.24,42.9) mode=OBERFLÄCHE speed=34.0 lap=3 next=9 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=166.9 s=1539 pos=(-294.9,-0.15,113.9) mode=OBERFLÄCHE speed=38.8 lap=3 next=9 depth=0.0 alt=0.0 ap=NONE
+[PROGRESS] t=168.9 s=1617 pos=(-247.9,0.08,175.3) mode=OBERFLÄCHE speed=38.8 lap=3 next=9 depth=0.1 alt=0.0 ap=NONE
+[PROGRESS] t=170.9 s=1692 pos=(-188.3,-0.02,221.1) mode=OBERFLÄCHE speed=34.0 lap=3 next=0 depth=0.0 alt=0.1 ap=JUMP_DIVE
+[PROGRESS] t=172.9 s=1749 pos=(-133.9,2.84,238.3) mode=LUFT speed=26.9 lap=3 next=0 depth=0.0 alt=2.8 ap=JUMP_RECOVER_AIR
+[PROGRESS] t=174.9 s=1802 pos=(-82.0,4.50,245.9) mode=LUFT speed=25.6 lap=3 next=0 depth=0.0 alt=4.2 ap=JUMP_RECOVER_AIR
+[PROGRESS] t=177.0 s=1863 pos=(-19.9,0.19,249.3) mode=OBERFLÄCHE speed=34.0 lap=3 next=0 depth=0.1 alt=0.0 ap=NONE
+AETHERWAKE_RESULT {"autopilot":true,"autopilot_action_changes":39,"best_lap_ms":58283,"lap_times_ms":[59817,59467,58283],"medal":"silver","new_best_lap":true,"new_best_total":true,"state":"RESULTS","top_depth_m":21.3599132982361,"total_ms":177567}
+WARNING: 22 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2536)
+ERROR: 11 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)
+EXIT=0

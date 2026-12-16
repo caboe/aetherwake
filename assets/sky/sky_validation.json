@@ -1,0 +1,184 @@
+{
+  "file": "lir_sky.hdr",
+  "resolution": [
+    4096,
+    2048
+  ],
+  "expected_resolution": [
+    4096,
+    2048
+  ],
+  "format": "Radiance RGBE (.hdr), 32-bit RLE, linear scene-referred",
+  "decode": {
+    "all_finite": true,
+    "min_rgb": 0.001953125,
+    "max_rgb": 104.0,
+    "luminance_min": 0.017287451773881912,
+    "luminance_median": 0.10215586423873901,
+    "luminance_p99": 0.8564953207969666,
+    "luminance_max": 92.21149444580078,
+    "dynamic_range_stops": 9.818030728101517
+  },
+  "godot_mapping": "u = atan2(dir.x, -dir.z) / (2*pi) mod 1 ; v = acos(dir.y) / pi (row 0 = zenith)",
+  "sun": {
+    "dir_godot_raw": [
+      -0.58,
+      0.3,
+      0.42
+    ],
+    "dir_godot_normalized": [
+      -0.747036,
+      0.386398,
+      0.540957
+    ],
+    "expected_uv": [
+      0.65025,
+      0.37372
+    ],
+    "expected_pixel_xy": [
+      2662.93,
+      764.88
+    ],
+    "brightest_pixel_xy": [
+      2663,
+      764
+    ],
+    "brightest_pixel_uv": [
+      0.65027,
+      0.37329
+    ],
+    "brightest_dir_godot": [
+      -0.74667,
+      0.38764,
+      0.54057
+    ],
+    "peak_angular_error_deg": 0.0773,
+    "core_centroid_pixel_xy": [
+      2663.0,
+      764.85
+    ],
+    "core_centroid_angular_error_deg": 0.0063,
+    "peak_luminance": 92.21149444580078,
+    "peak_rgb": [
+      104.0,
+      91.0,
+      69.5
+    ],
+    "pass": true
+  },
+  "moons": {
+    "moon_large": {
+      "dir_godot_normalized": [
+        -0.59303,
+        0.544639,
+        -0.59303
+      ],
+      "dir_godot_from_az_el": {
+        "azimuth_deg": 315.0,
+        "elevation_deg": 33.0
+      },
+      "angular_radius_deg": 5.0,
+      "expected_uv": [
+        0.875,
+        0.31667
+      ],
+      "expected_pixel_xy": [
+        3583.5,
+        648.03
+      ],
+      "radius_px": 56.89,
+      "centroid_pixel_xy": [
+        3580.22,
+        646.9
+      ],
+      "centroid_angular_error_deg": 0.2612,
+      "inside_mean_luminance": 0.7764,
+      "ring_median_luminance": 0.3611,
+      "disk_to_ring_contrast": 2.15,
+      "inside_mean_rgb": [
+        0.7141,
+        0.7862,
+        0.8626
+      ],
+      "ring_mean_rgb": [
+        0.1532,
+        0.4082,
+        0.4939
+      ],
+      "pass": true
+    },
+    "moon_small": {
+      "dir_godot_normalized": [
+        -0.529991,
+        0.45399,
+        -0.716242
+      ],
+      "dir_godot_from_az_el": {
+        "azimuth_deg": 323.5,
+        "elevation_deg": 27.0
+      },
+      "angular_radius_deg": 1.85,
+      "expected_uv": [
+        0.89861,
+        0.35
+      ],
+      "expected_pixel_xy": [
+        3680.21,
+        716.3
+      ],
+      "radius_px": 21.05,
+      "centroid_pixel_xy": [
+        3678.39,
+        715.82
+      ],
+      "centroid_angular_error_deg": 0.1487,
+      "inside_mean_luminance": 0.9463,
+      "ring_median_luminance": 0.3689,
+      "disk_to_ring_contrast": 2.565,
+      "inside_mean_rgb": [
+        0.8612,
+        0.96,
+        1.0605
+      ],
+      "ring_mean_rgb": [
+        0.1412,
+        0.426,
+        0.5312
+      ],
+      "pass": true
+    }
+  },
+  "seams": {
+    "u_wrap_mean_abs_delta": 0.0010726451873779297,
+    "u_inner_ref_left": 0.0011356273898854852,
+    "u_inner_ref_right": 0.0011133750667795539,
+    "u_wrap_ratio_vs_inner": 0.9539,
+    "horizon_band_u_wrap_mean_abs_delta": 0.0016141652595251799,
+    "horizon_band_u_inner_ref": 0.0016878305468708277,
+    "horizon_band_u_wrap_ratio": 0.9564,
+    "v_edges_mean_abs_delta": 0.11246021836996078,
+    "v_inner_ref": 0.001265883445739746,
+    "v_edges_ratio": 88.8393,
+    "top_row_relative_std": 0.08021146059036255,
+    "pass": true,
+    "v_edges_note": "informational only - NOT a wrap seam: row 0 is the zenith and row H-1 is the nadir (bright sky vs deep sea fallback). The u seam is the only wrap seam of an equirect map; pole continuity is covered by top_row_relative_std.",
+    "pass_explanation": "u_wrap_ratio_vs_inner 0.954 and horizon_band_u_wrap_ratio 0.956 (< 2.0): the left/right edge is statistically as continuous as any interior pixel step. top_row_relative_std 0.08: zenith row is smooth."
+  },
+  "pass": true,
+  "hdr_header": [
+    "#?RADIANCE",
+    "FORMAT=32-bit_rle_rgbe",
+    ""
+  ],
+  "size_bytes": 7025796,
+  "render_seconds": 13.47,
+  "samples": 4,
+  "osl_source_lines": 237,
+  "hdr_readers": {
+    "custom_radiance_rgbe_decoder": "OK (used by build_sky.py, RLE scanlines)",
+    "opencv_4.10_imread_IMREAD_UNCHANGED": "OK, values bit-identical to custom decoder",
+    "godot_4.7.2_headless_Image.load": "OK, 4096x2048 RGBE9995; sun pixel [104.0, 91.0, 69.5] at expected (u=0.650, v=0.374)",
+    "blender_cycles_output": "Render Result saved directly as Radiance HDR (linear scene-referred); read back by build_sky.py",
+    "pillow_11.3": "does not decode Radiance .hdr natively; used to verify the tonemapped preview PNGs (all readable: RGB 2048x1024 / 1600x900 etc.)"
+  }
+}

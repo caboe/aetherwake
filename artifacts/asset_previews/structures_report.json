@@ -1,0 +1,1773 @@
+{
+  "generated_by": "tools/blender/build_structures.py",
+  "blender": "5.2.2 LTS",
+  "assets": {
+    "rib_arch": {
+      "asset": "rib_arch",
+      "ok": true,
+      "checks": [
+        {
+          "name": "file_exists:rib_arch.glb",
+          "ok": true,
+          "detail": "459440 bytes"
+        },
+        {
+          "name": "node_name:rib_arch.glb",
+          "ok": true,
+          "detail": "nodes=['rib_arch'] expected=[rib_arch]"
+        },
+        {
+          "name": "single_mesh:rib_arch.glb",
+          "ok": true,
+          "detail": "meshes=1 primitives=3"
+        },
+        {
+          "name": "canonical_materials:rib_arch.glb",
+          "ok": true,
+          "detail": "materials=['City_Ceramic', 'City_Glass', 'City_Emit']"
+        },
+        {
+          "name": "allowed_materials:rib_arch.glb",
+          "ok": true,
+          "detail": "disallowed=[]"
+        },
+        {
+          "name": "required_materials:rib_arch.glb",
+          "ok": true,
+          "detail": "required=['City_Ceramic', 'City_Glass', 'City_Emit'] missing=[]"
+        },
+        {
+          "name": "clean_export:rib_arch.glb",
+          "ok": true,
+          "detail": "cameras=0 lights=0 animations=0 skins=0 images=0 textures=0"
+        },
+        {
+          "name": "normals_present:rib_arch.glb",
+          "ok": true,
+          "detail": "attributes=['NORMAL', 'POSITION']"
+        },
+        {
+          "name": "triangle_budget:rib_arch.glb",
+          "ok": true,
+          "detail": "19264 tris (budget 12000-40000)"
+        },
+        {
+          "name": "yup_orientation:rib_arch.glb",
+          "ok": true,
+          "detail": "glTF bbox min=[-27.0, -8.0, -5.0] max=[27.0, 32.0, 5.0] -> Blender X[-27.000, 27.000] Y[-5.000, 5.000] Z[-8.000, 32.000]"
+        },
+        {
+          "name": "bbox:rib_arch.glb",
+          "ok": true,
+          "detail": "x[-27.000, 27.000] y[-5.000, 5.000] z[-8.000, 32.000]"
+        },
+        {
+          "name": "file_exists:rib_arch_col.glb",
+          "ok": true,
+          "detail": "2488 bytes"
+        },
+        {
+          "name": "node_name:rib_arch_col.glb",
+          "ok": true,
+          "detail": "nodes=['rib_arch_col'] expected=[rib_arch_col]"
+        },
+        {
+          "name": "single_mesh:rib_arch_col.glb",
+          "ok": true,
+          "detail": "meshes=1 primitives=1"
+        },
+        {
+          "name": "canonical_materials:rib_arch_col.glb",
+          "ok": true,
+          "detail": "materials=['City_Ceramic']"
+        },
+        {
+          "name": "allowed_materials:rib_arch_col.glb",
+          "ok": true,
+          "detail": "disallowed=[]"
+        },
+        {
+          "name": "required_materials:rib_arch_col.glb",
+          "ok": true,
+          "detail": "required=['City_Ceramic'] missing=[]"
+        },
+        {
+          "name": "clean_export:rib_arch_col.glb",
+          "ok": true,
+          "detail": "cameras=0 lights=0 animations=0 skins=0 images=0 textures=0"
+        },
+        {
+          "name": "normals_present:rib_arch_col.glb",
+          "ok": true,
+          "detail": "attributes=['NORMAL', 'POSITION']"
+        },
+        {
+          "name": "triangle_budget:rib_arch_col.glb",
+          "ok": true,
+          "detail": "24 tris (budget 12-24)"
+        },
+        {
+          "name": "yup_orientation:rib_arch_col.glb",
+          "ok": true,
+          "detail": "glTF bbox min=[-27.0, -8.0, -5.0] max=[27.0, 26.0, 5.0] -> Blender X[-27.000, 27.000] Y[-5.000, 5.000] Z[-8.000, 26.000]"
+        },
+        {
+          "name": "bbox:rib_arch_col.glb",
+          "ok": true,
+          "detail": "x[-27.000, 27.000] y[-5.000, 5.000] z[-8.000, 26.000]"
+        },
+        {
+          "name": "clear_opening_36x26_visual",
+          "ok": true,
+          "detail": "triangles inside 36x26 m clear box: 0"
+        },
+        {
+          "name": "clear_opening_36x26_collision",
+          "ok": true,
+          "detail": "triangles inside 36x26 m clear box: 0"
+        },
+        {
+          "name": "boat_30m_corridor_free",
+          "ok": true,
+          "detail": "triangles inside |x|<=15, z in [0,26]: 0"
+        },
+        {
+          "name": "clear_width_exact_36",
+          "ok": true,
+          "detail": "min |x| of inner surfaces at mid-depth/waterline = 18.0000 m -> clear width 36.000 m"
+        },
+        {
+          "name": "clear_height_min_26",
+          "ok": true,
+          "detail": "inner rim z at |x|=18: 26.0000 m; inner crown at x=0: 28.4472 m (>= 26.0)"
+        },
+        {
+          "name": "collision_only_flanks",
+          "ok": true,
+          "detail": "min |x| of collision geometry = 18.000 m (no collision inside |x| < 18)"
+        },
+        {
+          "name": "collision_covers_legs",
+          "ok": true,
+          "detail": "collision legs z from -8.00 to 26.00"
+        },
+        {
+          "name": "outer_span_54",
+          "ok": true,
+          "detail": "outer span = 54.000 m"
+        },
+        {
+          "name": "outer_depth_10",
+          "ok": true,
+          "detail": "outer depth (Y) = 10.000 m"
+        },
+        {
+          "name": "outer_height_32",
+          "ok": true,
+          "detail": "top z = 32.000 m; legs reach z = -8.00 m"
+        }
+      ],
+      "measurements": {
+        "bbox": {
+          "rib_arch.glb": {
+            "min": [
+              -27.0,
+              -5.0,
+              -8.0
+            ],
+            "max": [
+              27.0,
+              5.0,
+              32.0
+            ],
+            "size": [
+              54.0,
+              10.0,
+              40.0
+            ]
+          },
+          "rib_arch_col.glb": {
+            "min": [
+              -27.0,
+              -5.0,
+              -8.0
+            ],
+            "max": [
+              27.0,
+              5.0,
+              26.0
+            ],
+            "size": [
+              54.0,
+              10.0,
+              34.0
+            ]
+          }
+        },
+        "triangles": {
+          "rib_arch.glb": 19264,
+          "rib_arch_col.glb": 24
+        },
+        "materials": {
+          "rib_arch.glb": [
+            "City_Ceramic",
+            "City_Glass",
+            "City_Emit"
+          ],
+          "rib_arch_col.glb": [
+            "City_Ceramic"
+          ]
+        },
+        "bytes": {
+          "rib_arch.glb": 459440,
+          "rib_arch_col.glb": 2488
+        },
+        "clear_width_m": 36.0,
+        "clear_height_min_m": 26.0,
+        "crown_clearance_m": 28.447,
+        "outer_span_m": 54.0,
+        "depth_m": 10.0,
+        "height_m": 32.0,
+        "free_box": "36.0 x 26.0 m, full depth y in [-5, 5]",
+        "clearance": {
+          "36x26_visual": {
+            "label": "visual 36x26",
+            "box": {
+              "x_half": 17.998,
+              "y_half": null,
+              "z_min": 0.002,
+              "z_max": 25.998
+            },
+            "intersecting_triangles": 0,
+            "clear": true
+          },
+          "36x26_col": {
+            "label": "col 36x26",
+            "box": {
+              "x_half": 17.998,
+              "y_half": null,
+              "z_min": 0.002,
+              "z_max": 25.998
+            },
+            "intersecting_triangles": 0,
+            "clear": true
+          },
+          "30m_boat": {
+            "label": "30 m boat",
+            "box": {
+              "x_half": 15.0,
+              "y_half": null,
+              "z_min": 0.0,
+              "z_max": 26.0
+            },
+            "intersecting_triangles": 0,
+            "clear": true
+          }
+        }
+      }
+    },
+    "dive_barrier": {
+      "asset": "dive_barrier",
+      "ok": true,
+      "checks": [
+        {
+          "name": "file_exists:dive_barrier.glb",
+          "ok": true,
+          "detail": "1030812 bytes"
+        },
+        {
+          "name": "node_name:dive_barrier.glb",
+          "ok": true,
+          "detail": "nodes=['dive_barrier'] expected=[dive_barrier]"
+        },
+        {
+          "name": "single_mesh:dive_barrier.glb",
+          "ok": true,
+          "detail": "meshes=1 primitives=2"
+        },
+        {
+          "name": "canonical_materials:dive_barrier.glb",
+          "ok": true,
+          "detail": "materials=['Rock_Strata', 'Rock_Glow']"
+        },
+        {
+          "name": "allowed_materials:dive_barrier.glb",
+          "ok": true,
+          "detail": "disallowed=[]"
+        },
+        {
+          "name": "required_materials:dive_barrier.glb",
+          "ok": true,
+          "detail": "required=['Rock_Strata', 'Rock_Glow'] missing=[]"
+        },
+        {
+          "name": "clean_export:dive_barrier.glb",
+          "ok": true,
+          "detail": "cameras=0 lights=0 animations=0 skins=0 images=0 textures=0"
+        },
+        {
+          "name": "normals_present:dive_barrier.glb",
+          "ok": true,
+          "detail": "attributes=['NORMAL', 'POSITION']"
+        },
+        {
+          "name": "triangle_budget:dive_barrier.glb",
+          "ok": true,
+          "detail": "41568 tris (budget 12000-45000)"
+        },
+        {
+          "name": "yup_orientation:dive_barrier.glb",
+          "ok": true,
+          "detail": "glTF bbox min=[-34.0, -38.0, -11.99] max=[34.0, 22.0, 12.0153] -> Blender X[-34.000, 34.000] Y[-12.015, 11.990] Z[-38.000, 22.000]"
+        },
+        {
+          "name": "bbox:dive_barrier.glb",
+          "ok": true,
+          "detail": "x[-34.000, 34.000] y[-12.015, 11.990] z[-38.000, 22.000]"
+        },
+        {
+          "name": "file_exists:dive_barrier_col.glb",
+          "ok": true,
+          "detail": "6988 bytes"
+        },
+        {
+          "name": "node_name:dive_barrier_col.glb",
+          "ok": true,
+          "detail": "nodes=['dive_barrier_col'] expected=[dive_barrier_col]"
+        },
+        {
+          "name": "single_mesh:dive_barrier_col.glb",
+          "ok": true,
+          "detail": "meshes=1 primitives=1"
+        },
+        {
+          "name": "canonical_materials:dive_barrier_col.glb",
+          "ok": true,
+          "detail": "materials=['Rock_Strata']"
+        },
+        {
+          "name": "allowed_materials:dive_barrier_col.glb",
+          "ok": true,
+          "detail": "disallowed=[]"
+        },
+        {
+          "name": "required_materials:dive_barrier_col.glb",
+          "ok": true,
+          "detail": "required=['Rock_Strata'] missing=[]"
+        },
+        {
+          "name": "clean_export:dive_barrier_col.glb",
+          "ok": true,
+          "detail": "cameras=0 lights=0 animations=0 skins=0 images=0 textures=0"
+        },
+        {
+          "name": "normals_present:dive_barrier_col.glb",
+          "ok": true,
+          "detail": "attributes=['NORMAL', 'POSITION']"
+        },
+        {
+          "name": "triangle_budget:dive_barrier_col.glb",
+          "ok": true,
+          "detail": "108 tris (budget 12-200)"
+        },
+        {
+          "name": "yup_orientation:dive_barrier_col.glb",
+          "ok": true,
+          "detail": "glTF bbox min=[-34.0, -38.0, -12.0] max=[34.0, 19.0, 12.0] -> Blender X[-34.000, 34.000] Y[-12.000, 12.000] Z[-38.000, 19.000]"
+        },
+        {
+          "name": "bbox:dive_barrier_col.glb",
+          "ok": true,
+          "detail": "x[-34.000, 34.000] y[-12.000, 12.000] z[-38.000, 19.000]"
+        },
+        {
+          "name": "tunnel_clear_below_-10_visual",
+          "ok": true,
+          "detail": "tris with |x|<28 and z<-10: 0"
+        },
+        {
+          "name": "tunnel_clear_below_-10_col",
+          "ok": true,
+          "detail": "tris with |x|<28 and z<-10: 0"
+        },
+        {
+          "name": "tunnel_clear_below_-9_visual",
+          "ok": true,
+          "detail": "tris with |x|<28 and z<-9.0: 0"
+        },
+        {
+          "name": "tunnel_clear_below_-9_col",
+          "ok": true,
+          "detail": "tris with |x|<28 and z<-9.0: 0"
+        },
+        {
+          "name": "underwater_gate_volume_free",
+          "ok": true,
+          "detail": "tris inside |x|<=8, z in [-22.5,-13.5]: 0"
+        },
+        {
+          "name": "supports_only_at_absx_ge_28_visual",
+          "ok": true,
+          "detail": "min |x| below z=-9 in visual = 28.070 m (z min -38.00)"
+        },
+        {
+          "name": "supports_only_at_absx_ge_28_col",
+          "ok": true,
+          "detail": "min |x| below z=-9 in col = 28.000 m"
+        },
+        {
+          "name": "underside_min_z_ge_-9.1",
+          "ok": true,
+          "detail": "lowest rock under the span (|x|<27.9) = -9.000 m (collision deck at -9.0)"
+        },
+        {
+          "name": "visual_top_22",
+          "ok": true,
+          "detail": "visual top z = 22.0000 m"
+        },
+        {
+          "name": "col_top_conservative",
+          "ok": true,
+          "detail": "col top z = 19.00 m (visual top 22.0 m)"
+        },
+        {
+          "name": "col_underside_-9",
+          "ok": true,
+          "detail": "col deck underside z = -9.00 m; col top z = 19.00 m"
+        },
+        {
+          "name": "pillars_reach_seabed",
+          "ok": true,
+          "detail": "visual zmin = -38.00 m, col zmin = -38.00 m"
+        },
+        {
+          "name": "width_68_depth_24",
+          "ok": true,
+          "detail": "visual X -34.00..34.00 (68.00 m), Y -12.02..11.99 (24.01 m)"
+        }
+      ],
+      "measurements": {
+        "bbox": {
+          "dive_barrier.glb": {
+            "min": [
+              -34.0,
+              -12.0153,
+              -38.0
+            ],
+            "max": [
+              34.0,
+              11.99,
+              22.0
+            ],
+            "size": [
+              68.0,
+              24.0053,
+              60.0
+            ]
+          },
+          "dive_barrier_col.glb": {
+            "min": [
+              -34.0,
+              -12.0,
+              -38.0
+            ],
+            "max": [
+              34.0,
+              12.0,
+              19.0
+            ],
+            "size": [
+              68.0,
+              24.0,
+              57.0
+            ]
+          }
+        },
+        "triangles": {
+          "dive_barrier.glb": 41568,
+          "dive_barrier_col.glb": 108
+        },
+        "materials": {
+          "dive_barrier.glb": [
+            "Rock_Strata",
+            "Rock_Glow"
+          ],
+          "dive_barrier_col.glb": [
+            "Rock_Strata"
+          ]
+        },
+        "bytes": {
+          "dive_barrier.glb": 1030812,
+          "dive_barrier_col.glb": 6988
+        },
+        "tunnel_width_m": 56.0,
+        "underside_z_m": -9.0,
+        "top_z_m": 22.0,
+        "pillars": "two abutments at |x| in [28.07, 34.0], z down to -38.0",
+        "clearance": {
+          "below_-10_visual": {
+            "label": "visual z<-10",
+            "box": {
+              "x_half": 27.99,
+              "y_half": 12.0,
+              "z_min": -60.0,
+              "z_max": -10.0
+            },
+            "intersecting_triangles": 0,
+            "clear": true
+          },
+          "below_-10_col": {
+            "label": "col z<-10",
+            "box": {
+              "x_half": 27.99,
+              "y_half": 12.0,
+              "z_min": -60.0,
+              "z_max": -10.0
+            },
+            "intersecting_triangles": 0,
+            "clear": true
+          },
+          "below_-9_visual": {
+            "label": "visual z<-9",
+            "box": {
+              "x_half": 27.99,
+              "y_half": 12.0,
+              "z_min": -60.0,
+              "z_max": -9.001
+            },
+            "intersecting_triangles": 0,
+            "clear": true
+          },
+          "below_-9_col": {
+            "label": "col z<-9",
+            "box": {
+              "x_half": 27.99,
+              "y_half": 12.0,
+              "z_min": -60.0,
+              "z_max": -9.001
+            },
+            "intersecting_triangles": 0,
+            "clear": true
+          },
+          "gate_G4": {
+            "label": "gate G4",
+            "box": {
+              "x_half": 8.0,
+              "y_half": 12.0,
+              "z_min": -22.5,
+              "z_max": -13.5
+            },
+            "intersecting_triangles": 0,
+            "clear": true
+          }
+        }
+      }
+    },
+    "jump_wall_a": {
+      "asset": "jump_wall_a",
+      "ok": true,
+      "checks": [
+        {
+          "name": "file_exists:jump_wall_a.glb",
+          "ok": true,
+          "detail": "487148 bytes"
+        },
+        {
+          "name": "node_name:jump_wall_a.glb",
+          "ok": true,
+          "detail": "nodes=['jump_wall_a'] expected=[jump_wall_a]"
+        },
+        {
+          "name": "single_mesh:jump_wall_a.glb",
+          "ok": true,
+          "detail": "meshes=1 primitives=2"
+        },
+        {
+          "name": "canonical_materials:jump_wall_a.glb",
+          "ok": true,
+          "detail": "materials=['Rock_Strata', 'Rock_Glow']"
+        },
+        {
+          "name": "allowed_materials:jump_wall_a.glb",
+          "ok": true,
+          "detail": "disallowed=[]"
+        },
+        {
+          "name": "required_materials:jump_wall_a.glb",
+          "ok": true,
+          "detail": "required=['Rock_Strata', 'Rock_Glow'] missing=[]"
+        },
+        {
+          "name": "clean_export:jump_wall_a.glb",
+          "ok": true,
+          "detail": "cameras=0 lights=0 animations=0 skins=0 images=0 textures=0"
+        },
+        {
+          "name": "normals_present:jump_wall_a.glb",
+          "ok": true,
+          "detail": "attributes=['NORMAL', 'POSITION']"
+        },
+        {
+          "name": "triangle_budget:jump_wall_a.glb",
+          "ok": true,
+          "detail": "18968 tris (budget 3000-23000)"
+        },
+        {
+          "name": "yup_orientation:jump_wall_a.glb",
+          "ok": true,
+          "detail": "glTF bbox min=[-13.0, -6.0, -5.45] max=[13.0, 5.0, 5.49] -> Blender X[-13.000, 13.000] Y[-5.490, 5.450] Z[-6.000, 5.000]"
+        },
+        {
+          "name": "bbox:jump_wall_a.glb",
+          "ok": true,
+          "detail": "x[-13.000, 13.000] y[-5.490, 5.450] z[-6.000, 5.000]"
+        },
+        {
+          "name": "file_exists:jump_wall_a_col.glb",
+          "ok": true,
+          "detail": "1792 bytes"
+        },
+        {
+          "name": "node_name:jump_wall_a_col.glb",
+          "ok": true,
+          "detail": "nodes=['jump_wall_a_col'] expected=[jump_wall_a_col]"
+        },
+        {
+          "name": "single_mesh:jump_wall_a_col.glb",
+          "ok": true,
+          "detail": "meshes=1 primitives=1"
+        },
+        {
+          "name": "canonical_materials:jump_wall_a_col.glb",
+          "ok": true,
+          "detail": "materials=['Rock_Strata']"
+        },
+        {
+          "name": "allowed_materials:jump_wall_a_col.glb",
+          "ok": true,
+          "detail": "disallowed=[]"
+        },
+        {
+          "name": "required_materials:jump_wall_a_col.glb",
+          "ok": true,
+          "detail": "required=['Rock_Strata'] missing=[]"
+        },
+        {
+          "name": "clean_export:jump_wall_a_col.glb",
+          "ok": true,
+          "detail": "cameras=0 lights=0 animations=0 skins=0 images=0 textures=0"
+        },
+        {
+          "name": "normals_present:jump_wall_a_col.glb",
+          "ok": true,
+          "detail": "attributes=['NORMAL', 'POSITION']"
+        },
+        {
+          "name": "triangle_budget:jump_wall_a_col.glb",
+          "ok": true,
+          "detail": "12 tris (budget 12-12)"
+        },
+        {
+          "name": "yup_orientation:jump_wall_a_col.glb",
+          "ok": true,
+          "detail": "glTF bbox min=[-13.0, -6.0, -5.5] max=[13.0, 5.0, 5.5] -> Blender X[-13.000, 13.000] Y[-5.500, 5.500] Z[-6.000, 5.000]"
+        },
+        {
+          "name": "bbox:jump_wall_a_col.glb",
+          "ok": true,
+          "detail": "x[-13.000, 13.000] y[-5.500, 5.500] z[-6.000, 5.000]"
+        },
+        {
+          "name": "visual_top_exact",
+          "ok": true,
+          "detail": "visual crest zmax = 5.0000 m (target 5.00 m)"
+        },
+        {
+          "name": "col_top_exact",
+          "ok": true,
+          "detail": "col zmax = 5.0000 m"
+        },
+        {
+          "name": "visual_width_26",
+          "ok": true,
+          "detail": "visual width = 26.0000 m"
+        },
+        {
+          "name": "col_width_26",
+          "ok": true,
+          "detail": "col width = 26.0000 m"
+        },
+        {
+          "name": "col_box_exact",
+          "ok": true,
+          "detail": "col bbox X[-13.00,13.00] Y[-5.50,5.50] Z[-6.00,5.00]"
+        },
+        {
+          "name": "visual_inside_collision_box",
+          "ok": true,
+          "detail": "visual X[-13.000,13.000] Y[-5.490,5.450] Z[-6.000,5.000]"
+        },
+        {
+          "name": "visual_depth_approx_11",
+          "ok": true,
+          "detail": "visual depth Y = 10.940 m within collision box [-5.5, 5.5]"
+        },
+        {
+          "name": "even_crest_center",
+          "ok": true,
+          "detail": "crest zmax for |x|<=8: 5.0000 m; min crest ridge >= 4.40"
+        },
+        {
+          "name": "tile_seam_height",
+          "ok": true,
+          "detail": "end cap crest zmax = 2.3495 m (shared seam notch target ~2.35 m)"
+        }
+      ],
+      "measurements": {
+        "bbox": {
+          "jump_wall_a.glb": {
+            "min": [
+              -13.0,
+              -5.49,
+              -6.0
+            ],
+            "max": [
+              13.0,
+              5.45,
+              5.0
+            ],
+            "size": [
+              26.0,
+              10.94,
+              11.0
+            ]
+          },
+          "jump_wall_a_col.glb": {
+            "min": [
+              -13.0,
+              -5.5,
+              -6.0
+            ],
+            "max": [
+              13.0,
+              5.5,
+              5.0
+            ],
+            "size": [
+              26.0,
+              11.0,
+              11.0
+            ]
+          }
+        },
+        "triangles": {
+          "jump_wall_a.glb": 18968,
+          "jump_wall_a_col.glb": 12
+        },
+        "materials": {
+          "jump_wall_a.glb": [
+            "Rock_Strata",
+            "Rock_Glow"
+          ],
+          "jump_wall_a_col.glb": [
+            "Rock_Strata"
+          ]
+        },
+        "bytes": {
+          "jump_wall_a.glb": 487148,
+          "jump_wall_a_col.glb": 1792
+        },
+        "top_m": 5.0,
+        "width_m": 26.0,
+        "depth_visual_m": 10.9399995803833,
+        "depth_col_m": 11.0,
+        "base_z_m": -6.0,
+        "seam_crest_z_m": 2.3494575023651123
+      }
+    },
+    "jump_wall_b": {
+      "asset": "jump_wall_b",
+      "ok": true,
+      "checks": [
+        {
+          "name": "file_exists:jump_wall_b.glb",
+          "ok": true,
+          "detail": "482224 bytes"
+        },
+        {
+          "name": "node_name:jump_wall_b.glb",
+          "ok": true,
+          "detail": "nodes=['jump_wall_b'] expected=[jump_wall_b]"
+        },
+        {
+          "name": "single_mesh:jump_wall_b.glb",
+          "ok": true,
+          "detail": "meshes=1 primitives=2"
+        },
+        {
+          "name": "canonical_materials:jump_wall_b.glb",
+          "ok": true,
+          "detail": "materials=['Rock_Strata', 'Rock_Glow']"
+        },
+        {
+          "name": "allowed_materials:jump_wall_b.glb",
+          "ok": true,
+          "detail": "disallowed=[]"
+        },
+        {
+          "name": "required_materials:jump_wall_b.glb",
+          "ok": true,
+          "detail": "required=['Rock_Strata', 'Rock_Glow'] missing=[]"
+        },
+        {
+          "name": "clean_export:jump_wall_b.glb",
+          "ok": true,
+          "detail": "cameras=0 lights=0 animations=0 skins=0 images=0 textures=0"
+        },
+        {
+          "name": "normals_present:jump_wall_b.glb",
+          "ok": true,
+          "detail": "attributes=['NORMAL', 'POSITION']"
+        },
+        {
+          "name": "triangle_budget:jump_wall_b.glb",
+          "ok": true,
+          "detail": "18944 tris (budget 3000-23000)"
+        },
+        {
+          "name": "yup_orientation:jump_wall_b.glb",
+          "ok": true,
+          "detail": "glTF bbox min=[-13.0, -6.0, -5.45] max=[13.0, 5.6, 5.49] -> Blender X[-13.000, 13.000] Y[-5.490, 5.450] Z[-6.000, 5.600]"
+        },
+        {
+          "name": "bbox:jump_wall_b.glb",
+          "ok": true,
+          "detail": "x[-13.000, 13.000] y[-5.490, 5.450] z[-6.000, 5.600]"
+        },
+        {
+          "name": "file_exists:jump_wall_b_col.glb",
+          "ok": true,
+          "detail": "1808 bytes"
+        },
+        {
+          "name": "node_name:jump_wall_b_col.glb",
+          "ok": true,
+          "detail": "nodes=['jump_wall_b_col'] expected=[jump_wall_b_col]"
+        },
+        {
+          "name": "single_mesh:jump_wall_b_col.glb",
+          "ok": true,
+          "detail": "meshes=1 primitives=1"
+        },
+        {
+          "name": "canonical_materials:jump_wall_b_col.glb",
+          "ok": true,
+          "detail": "materials=['Rock_Strata']"
+        },
+        {
+          "name": "allowed_materials:jump_wall_b_col.glb",
+          "ok": true,
+          "detail": "disallowed=[]"
+        },
+        {
+          "name": "required_materials:jump_wall_b_col.glb",
+          "ok": true,
+          "detail": "required=['Rock_Strata'] missing=[]"
+        },
+        {
+          "name": "clean_export:jump_wall_b_col.glb",
+          "ok": true,
+          "detail": "cameras=0 lights=0 animations=0 skins=0 images=0 textures=0"
+        },
+        {
+          "name": "normals_present:jump_wall_b_col.glb",
+          "ok": true,
+          "detail": "attributes=['NORMAL', 'POSITION']"
+        },
+        {
+          "name": "triangle_budget:jump_wall_b_col.glb",
+          "ok": true,
+          "detail": "12 tris (budget 12-12)"
+        },
+        {
+          "name": "yup_orientation:jump_wall_b_col.glb",
+          "ok": true,
+          "detail": "glTF bbox min=[-13.0, -6.0, -5.5] max=[13.0, 5.6, 5.5] -> Blender X[-13.000, 13.000] Y[-5.500, 5.500] Z[-6.000, 5.600]"
+        },
+        {
+          "name": "bbox:jump_wall_b_col.glb",
+          "ok": true,
+          "detail": "x[-13.000, 13.000] y[-5.500, 5.500] z[-6.000, 5.600]"
+        },
+        {
+          "name": "visual_top_exact",
+          "ok": true,
+          "detail": "visual crest zmax = 5.6000 m (target 5.60 m)"
+        },
+        {
+          "name": "col_top_exact",
+          "ok": true,
+          "detail": "col zmax = 5.6000 m"
+        },
+        {
+          "name": "visual_width_26",
+          "ok": true,
+          "detail": "visual width = 26.0000 m"
+        },
+        {
+          "name": "col_width_26",
+          "ok": true,
+          "detail": "col width = 26.0000 m"
+        },
+        {
+          "name": "col_box_exact",
+          "ok": true,
+          "detail": "col bbox X[-13.00,13.00] Y[-5.50,5.50] Z[-6.00,5.60]"
+        },
+        {
+          "name": "visual_inside_collision_box",
+          "ok": true,
+          "detail": "visual X[-13.000,13.000] Y[-5.490,5.450] Z[-6.000,5.600]"
+        },
+        {
+          "name": "visual_depth_approx_11",
+          "ok": true,
+          "detail": "visual depth Y = 10.940 m within collision box [-5.5, 5.5]"
+        },
+        {
+          "name": "even_crest_center",
+          "ok": true,
+          "detail": "crest zmax for |x|<=8: 5.6000 m; min crest ridge >= 5.00"
+        },
+        {
+          "name": "tile_seam_height",
+          "ok": true,
+          "detail": "end cap crest zmax = 2.3495 m (shared seam notch target ~2.35 m)"
+        }
+      ],
+      "measurements": {
+        "bbox": {
+          "jump_wall_b.glb": {
+            "min": [
+              -13.0,
+              -5.49,
+              -6.0
+            ],
+            "max": [
+              13.0,
+              5.45,
+              5.6
+            ],
+            "size": [
+              26.0,
+              10.94,
+              11.6
+            ]
+          },
+          "jump_wall_b_col.glb": {
+            "min": [
+              -13.0,
+              -5.5,
+              -6.0
+            ],
+            "max": [
+              13.0,
+              5.5,
+              5.6
+            ],
+            "size": [
+              26.0,
+              11.0,
+              11.6
+            ]
+          }
+        },
+        "triangles": {
+          "jump_wall_b.glb": 18944,
+          "jump_wall_b_col.glb": 12
+        },
+        "materials": {
+          "jump_wall_b.glb": [
+            "Rock_Strata",
+            "Rock_Glow"
+          ],
+          "jump_wall_b_col.glb": [
+            "Rock_Strata"
+          ]
+        },
+        "bytes": {
+          "jump_wall_b.glb": 482224,
+          "jump_wall_b_col.glb": 1808
+        },
+        "top_m": 5.6,
+        "width_m": 26.0,
+        "depth_visual_m": 10.9399995803833,
+        "depth_col_m": 11.0,
+        "base_z_m": -6.0,
+        "seam_crest_z_m": 2.3494575023651123
+      }
+    },
+    "gate_pylon": {
+      "asset": "gate_pylon",
+      "ok": true,
+      "checks": [
+        {
+          "name": "file_exists:gate_pylon.glb",
+          "ok": true,
+          "detail": "103108 bytes"
+        },
+        {
+          "name": "node_name:gate_pylon.glb",
+          "ok": true,
+          "detail": "nodes=['gate_pylon'] expected=[gate_pylon]"
+        },
+        {
+          "name": "single_mesh:gate_pylon.glb",
+          "ok": true,
+          "detail": "meshes=1 primitives=3"
+        },
+        {
+          "name": "canonical_materials:gate_pylon.glb",
+          "ok": true,
+          "detail": "materials=['City_Ceramic', 'Gate_Metal', 'Gate_Energy']"
+        },
+        {
+          "name": "allowed_materials:gate_pylon.glb",
+          "ok": true,
+          "detail": "disallowed=[]"
+        },
+        {
+          "name": "required_materials:gate_pylon.glb",
+          "ok": true,
+          "detail": "required=['Gate_Metal', 'Gate_Energy', 'City_Ceramic'] missing=[]"
+        },
+        {
+          "name": "clean_export:gate_pylon.glb",
+          "ok": true,
+          "detail": "cameras=0 lights=0 animations=0 skins=0 images=0 textures=0"
+        },
+        {
+          "name": "normals_present:gate_pylon.glb",
+          "ok": true,
+          "detail": "attributes=['NORMAL', 'POSITION']"
+        },
+        {
+          "name": "triangle_budget:gate_pylon.glb",
+          "ok": true,
+          "detail": "4088 tris (budget 2000-5000)"
+        },
+        {
+          "name": "yup_orientation:gate_pylon.glb",
+          "ok": true,
+          "detail": "glTF bbox min=[-1.2, -1.6, -0.7676] max=[1.2, 7.0, 0.7676] -> Blender X[-1.200, 1.200] Y[-0.768, 0.768] Z[-1.600, 7.000]"
+        },
+        {
+          "name": "bbox:gate_pylon.glb",
+          "ok": true,
+          "detail": "x[-1.200, 1.200] y[-0.768, 0.768] z[-1.600, 7.000]"
+        },
+        {
+          "name": "width_2_4",
+          "ok": true,
+          "detail": "width X = 2.400 m (target 2.4 m)"
+        },
+        {
+          "name": "height_7_above_water",
+          "ok": true,
+          "detail": "top z = 7.000 m above waterline; base z = -1.60 m"
+        },
+        {
+          "name": "centred_x",
+          "ok": true,
+          "detail": "X bbox -1.200..1.200"
+        },
+        {
+          "name": "slender",
+          "ok": true,
+          "detail": "depth Y = 1.54 m"
+        }
+      ],
+      "measurements": {
+        "bbox": {
+          "gate_pylon.glb": {
+            "min": [
+              -1.2,
+              -0.7676,
+              -1.6
+            ],
+            "max": [
+              1.2,
+              0.7676,
+              7.0
+            ],
+            "size": [
+              2.4,
+              1.5353,
+              8.6
+            ]
+          }
+        },
+        "triangles": {
+          "gate_pylon.glb": 4088
+        },
+        "materials": {
+          "gate_pylon.glb": [
+            "City_Ceramic",
+            "Gate_Metal",
+            "Gate_Energy"
+          ]
+        },
+        "bytes": {
+          "gate_pylon.glb": 103108
+        },
+        "height_above_water_m": 7.0,
+        "width_m": 2.4,
+        "submerged_base_m": -1.6
+      }
+    },
+    "start_gate": {
+      "asset": "start_gate",
+      "ok": true,
+      "checks": [
+        {
+          "name": "file_exists:start_gate.glb",
+          "ok": true,
+          "detail": "435668 bytes"
+        },
+        {
+          "name": "node_name:start_gate.glb",
+          "ok": true,
+          "detail": "nodes=['start_gate'] expected=[start_gate]"
+        },
+        {
+          "name": "single_mesh:start_gate.glb",
+          "ok": true,
+          "detail": "meshes=1 primitives=3"
+        },
+        {
+          "name": "canonical_materials:start_gate.glb",
+          "ok": true,
+          "detail": "materials=['City_Ceramic', 'Gate_Metal', 'Gate_Energy']"
+        },
+        {
+          "name": "allowed_materials:start_gate.glb",
+          "ok": true,
+          "detail": "disallowed=[]"
+        },
+        {
+          "name": "required_materials:start_gate.glb",
+          "ok": true,
+          "detail": "required=['Gate_Metal', 'City_Ceramic', 'Gate_Energy'] missing=[]"
+        },
+        {
+          "name": "clean_export:start_gate.glb",
+          "ok": true,
+          "detail": "cameras=0 lights=0 animations=0 skins=0 images=0 textures=0"
+        },
+        {
+          "name": "normals_present:start_gate.glb",
+          "ok": true,
+          "detail": "attributes=['NORMAL', 'POSITION']"
+        },
+        {
+          "name": "triangle_budget:start_gate.glb",
+          "ok": true,
+          "detail": "17612 tris (budget 6000-22000)"
+        },
+        {
+          "name": "yup_orientation:start_gate.glb",
+          "ok": true,
+          "detail": "glTF bbox min=[-14.0, -1.6, -2.5] max=[14.0, 12.0, 2.5] -> Blender X[-14.000, 14.000] Y[-2.500, 2.500] Z[-1.600, 12.000]"
+        },
+        {
+          "name": "bbox:start_gate.glb",
+          "ok": true,
+          "detail": "x[-14.000, 14.000] y[-2.500, 2.500] z[-1.600, 12.000]"
+        },
+        {
+          "name": "clear_opening_22x8",
+          "ok": true,
+          "detail": "triangles inside free box |x|<=11, |y|<=2.5, z in [0,8]: 0"
+        },
+        {
+          "name": "opening_width_22",
+          "ok": true,
+          "detail": "min |x| of inner tower surfaces above waterline = 11.0003 m -> clear width 22.001 m"
+        },
+        {
+          "name": "opening_height_min_8",
+          "ok": true,
+          "detail": "arch underside at |x|=11: 8.0000 m; centre clearance: 9.100 m (>= 8.0)"
+        },
+        {
+          "name": "outer_28x5x12",
+          "ok": true,
+          "detail": "X -14.00..14.00, Y -2.50..2.50, Z -1.60..12.00"
+        }
+      ],
+      "measurements": {
+        "bbox": {
+          "start_gate.glb": {
+            "min": [
+              -14.0,
+              -2.5,
+              -1.6
+            ],
+            "max": [
+              14.0,
+              2.5,
+              12.0
+            ],
+            "size": [
+              28.0,
+              5.0,
+              13.6
+            ]
+          }
+        },
+        "triangles": {
+          "start_gate.glb": 17612
+        },
+        "materials": {
+          "start_gate.glb": [
+            "City_Ceramic",
+            "Gate_Metal",
+            "Gate_Energy"
+          ]
+        },
+        "bytes": {
+          "start_gate.glb": 435668
+        },
+        "clear_width_m": 22.001,
+        "clear_height_min_m": 8.0,
+        "centre_clearance_m": 9.1,
+        "free_box": "22.0 x 8.0 m, full depth y in [-2.5, 2.5]",
+        "clearance": {
+          "22x8": {
+            "label": "start_gate 22x8",
+            "box": {
+              "x_half": 10.998,
+              "y_half": 2.5,
+              "z_min": 0.002,
+              "z_max": 7.998
+            },
+            "intersecting_triangles": 0,
+            "clear": true
+          }
+        }
+      }
+    },
+    "city_tower_a": {
+      "asset": "city_tower_a",
+      "ok": true,
+      "checks": [
+        {
+          "name": "file_exists:city_tower_a.glb",
+          "ok": true,
+          "detail": "552340 bytes"
+        },
+        {
+          "name": "node_name:city_tower_a.glb",
+          "ok": true,
+          "detail": "nodes=['city_tower_a'] expected=[city_tower_a]"
+        },
+        {
+          "name": "single_mesh:city_tower_a.glb",
+          "ok": true,
+          "detail": "meshes=1 primitives=3"
+        },
+        {
+          "name": "canonical_materials:city_tower_a.glb",
+          "ok": true,
+          "detail": "materials=['City_Ceramic', 'City_Glass', 'City_Emit']"
+        },
+        {
+          "name": "allowed_materials:city_tower_a.glb",
+          "ok": true,
+          "detail": "disallowed=[]"
+        },
+        {
+          "name": "required_materials:city_tower_a.glb",
+          "ok": true,
+          "detail": "required=['City_Ceramic', 'City_Glass', 'City_Emit'] missing=[]"
+        },
+        {
+          "name": "clean_export:city_tower_a.glb",
+          "ok": true,
+          "detail": "cameras=0 lights=0 animations=0 skins=0 images=0 textures=0"
+        },
+        {
+          "name": "normals_present:city_tower_a.glb",
+          "ok": true,
+          "detail": "attributes=['NORMAL', 'POSITION']"
+        },
+        {
+          "name": "triangle_budget:city_tower_a.glb",
+          "ok": true,
+          "detail": "22236 tris (budget 15000-35000)"
+        },
+        {
+          "name": "yup_orientation:city_tower_a.glb",
+          "ok": true,
+          "detail": "glTF bbox min=[-12.0, 0.0, -12.0] max=[12.0, 130.0, 12.0] -> Blender X[-12.000, 12.000] Y[-12.000, 12.000] Z[0.000, 130.000]"
+        },
+        {
+          "name": "bbox:city_tower_a.glb",
+          "ok": true,
+          "detail": "x[-12.000, 12.000] y[-12.000, 12.000] z[0.000, 130.000]"
+        },
+        {
+          "name": "height_exact",
+          "ok": true,
+          "detail": "top z = 130.000 m (target 130.0 m)"
+        },
+        {
+          "name": "footprint",
+          "ok": true,
+          "detail": "footprint X -12.00..12.00, Y -12.00..12.00 (target 24.0 x 24.0)"
+        },
+        {
+          "name": "origin_at_base",
+          "ok": true,
+          "detail": "base z = 0.000 m (origin at base)"
+        },
+        {
+          "name": "centred",
+          "ok": true,
+          "detail": "bbox centre (0.00, 0.00)"
+        }
+      ],
+      "measurements": {
+        "bbox": {
+          "city_tower_a.glb": {
+            "min": [
+              -12.0,
+              -12.0,
+              0.0
+            ],
+            "max": [
+              12.0,
+              12.0,
+              130.0
+            ],
+            "size": [
+              24.0,
+              24.0,
+              130.0
+            ]
+          }
+        },
+        "triangles": {
+          "city_tower_a.glb": 22236
+        },
+        "materials": {
+          "city_tower_a.glb": [
+            "City_Ceramic",
+            "City_Glass",
+            "City_Emit"
+          ]
+        },
+        "bytes": {
+          "city_tower_a.glb": 552340
+        },
+        "height_m": 130.0,
+        "footprint_m": [
+          24.0,
+          24.0
+        ]
+      }
+    },
+    "city_tower_b": {
+      "asset": "city_tower_b",
+      "ok": true,
+      "checks": [
+        {
+          "name": "file_exists:city_tower_b.glb",
+          "ok": true,
+          "detail": "528460 bytes"
+        },
+        {
+          "name": "node_name:city_tower_b.glb",
+          "ok": true,
+          "detail": "nodes=['city_tower_b'] expected=[city_tower_b]"
+        },
+        {
+          "name": "single_mesh:city_tower_b.glb",
+          "ok": true,
+          "detail": "meshes=1 primitives=3"
+        },
+        {
+          "name": "canonical_materials:city_tower_b.glb",
+          "ok": true,
+          "detail": "materials=['City_Ceramic', 'City_Glass', 'City_Emit']"
+        },
+        {
+          "name": "allowed_materials:city_tower_b.glb",
+          "ok": true,
+          "detail": "disallowed=[]"
+        },
+        {
+          "name": "required_materials:city_tower_b.glb",
+          "ok": true,
+          "detail": "required=['City_Ceramic', 'City_Glass', 'City_Emit'] missing=[]"
+        },
+        {
+          "name": "clean_export:city_tower_b.glb",
+          "ok": true,
+          "detail": "cameras=0 lights=0 animations=0 skins=0 images=0 textures=0"
+        },
+        {
+          "name": "normals_present:city_tower_b.glb",
+          "ok": true,
+          "detail": "attributes=['NORMAL', 'POSITION']"
+        },
+        {
+          "name": "triangle_budget:city_tower_b.glb",
+          "ok": true,
+          "detail": "20592 tris (budget 15000-35000)"
+        },
+        {
+          "name": "yup_orientation:city_tower_b.glb",
+          "ok": true,
+          "detail": "glTF bbox min=[-13.0, 0.0, -11.0] max=[13.0, 95.0, 10.9975] -> Blender X[-13.000, 13.000] Y[-10.998, 11.000] Z[0.000, 95.000]"
+        },
+        {
+          "name": "bbox:city_tower_b.glb",
+          "ok": true,
+          "detail": "x[-13.000, 13.000] y[-10.998, 11.000] z[0.000, 95.000]"
+        },
+        {
+          "name": "height_exact",
+          "ok": true,
+          "detail": "top z = 95.000 m (target 95.0 m)"
+        },
+        {
+          "name": "footprint",
+          "ok": true,
+          "detail": "footprint X -13.00..13.00, Y -11.00..11.00 (target 26.0 x 22.0)"
+        },
+        {
+          "name": "origin_at_base",
+          "ok": true,
+          "detail": "base z = 0.000 m (origin at base)"
+        },
+        {
+          "name": "centred",
+          "ok": true,
+          "detail": "bbox centre (0.00, 0.00)"
+        }
+      ],
+      "measurements": {
+        "bbox": {
+          "city_tower_b.glb": {
+            "min": [
+              -13.0,
+              -10.9975,
+              0.0
+            ],
+            "max": [
+              13.0,
+              11.0,
+              95.0
+            ],
+            "size": [
+              26.0,
+              21.9975,
+              95.0
+            ]
+          }
+        },
+        "triangles": {
+          "city_tower_b.glb": 20592
+        },
+        "materials": {
+          "city_tower_b.glb": [
+            "City_Ceramic",
+            "City_Glass",
+            "City_Emit"
+          ]
+        },
+        "bytes": {
+          "city_tower_b.glb": 528460
+        },
+        "height_m": 95.0,
+        "footprint_m": [
+          26.0,
+          22.0
+        ]
+      }
+    },
+    "city_tower_c": {
+      "asset": "city_tower_c",
+      "ok": true,
+      "checks": [
+        {
+          "name": "file_exists:city_tower_c.glb",
+          "ok": true,
+          "detail": "856556 bytes"
+        },
+        {
+          "name": "node_name:city_tower_c.glb",
+          "ok": true,
+          "detail": "nodes=['city_tower_c'] expected=[city_tower_c]"
+        },
+        {
+          "name": "single_mesh:city_tower_c.glb",
+          "ok": true,
+          "detail": "meshes=1 primitives=3"
+        },
+        {
+          "name": "canonical_materials:city_tower_c.glb",
+          "ok": true,
+          "detail": "materials=['City_Ceramic', 'City_Glass', 'City_Emit']"
+        },
+        {
+          "name": "allowed_materials:city_tower_c.glb",
+          "ok": true,
+          "detail": "disallowed=[]"
+        },
+        {
+          "name": "required_materials:city_tower_c.glb",
+          "ok": true,
+          "detail": "required=['City_Ceramic', 'City_Glass', 'City_Emit'] missing=[]"
+        },
+        {
+          "name": "clean_export:city_tower_c.glb",
+          "ok": true,
+          "detail": "cameras=0 lights=0 animations=0 skins=0 images=0 textures=0"
+        },
+        {
+          "name": "normals_present:city_tower_c.glb",
+          "ok": true,
+          "detail": "attributes=['NORMAL', 'POSITION']"
+        },
+        {
+          "name": "triangle_budget:city_tower_c.glb",
+          "ok": true,
+          "detail": "32062 tris (budget 15000-35000)"
+        },
+        {
+          "name": "yup_orientation:city_tower_c.glb",
+          "ok": true,
+          "detail": "glTF bbox min=[-17.0, 0.0, -13.986] max=[17.0, 75.0, 14.0] -> Blender X[-17.000, 17.000] Y[-14.000, 13.986] Z[0.000, 75.000]"
+        },
+        {
+          "name": "bbox:city_tower_c.glb",
+          "ok": true,
+          "detail": "x[-17.000, 17.000] y[-14.000, 13.986] z[0.000, 75.000]"
+        },
+        {
+          "name": "height_exact",
+          "ok": true,
+          "detail": "top z = 75.000 m (target 75.0 m)"
+        },
+        {
+          "name": "footprint",
+          "ok": true,
+          "detail": "footprint X -17.00..17.00, Y -14.00..13.99 (target 34.0 x 28.0)"
+        },
+        {
+          "name": "origin_at_base",
+          "ok": true,
+          "detail": "base z = 0.000 m (origin at base)"
+        },
+        {
+          "name": "centred",
+          "ok": true,
+          "detail": "bbox centre (0.00, -0.01)"
+        }
+      ],
+      "measurements": {
+        "bbox": {
+          "city_tower_c.glb": {
+            "min": [
+              -17.0,
+              -14.0,
+              0.0
+            ],
+            "max": [
+              17.0,
+              13.986,
+              75.0
+            ],
+            "size": [
+              34.0,
+              27.986,
+              75.0
+            ]
+          }
+        },
+        "triangles": {
+          "city_tower_c.glb": 32062
+        },
+        "materials": {
+          "city_tower_c.glb": [
+            "City_Ceramic",
+            "City_Glass",
+            "City_Emit"
+          ]
+        },
+        "bytes": {
+          "city_tower_c.glb": 856556
+        },
+        "height_m": 75.0,
+        "footprint_m": [
+          34.0,
+          27.99
+        ]
+      }
+    },
+    "city_arch": {
+      "asset": "city_arch",
+      "ok": true,
+      "checks": [
+        {
+          "name": "file_exists:city_arch.glb",
+          "ok": true,
+          "detail": "430736 bytes"
+        },
+        {
+          "name": "node_name:city_arch.glb",
+          "ok": true,
+          "detail": "nodes=['city_arch'] expected=[city_arch]"
+        },
+        {
+          "name": "single_mesh:city_arch.glb",
+          "ok": true,
+          "detail": "meshes=1 primitives=3"
+        },
+        {
+          "name": "canonical_materials:city_arch.glb",
+          "ok": true,
+          "detail": "materials=['City_Ceramic', 'City_Glass', 'City_Emit']"
+        },
+        {
+          "name": "allowed_materials:city_arch.glb",
+          "ok": true,
+          "detail": "disallowed=[]"
+        },
+        {
+          "name": "required_materials:city_arch.glb",
+          "ok": true,
+          "detail": "required=['City_Ceramic', 'City_Glass', 'City_Emit'] missing=[]"
+        },
+        {
+          "name": "clean_export:city_arch.glb",
+          "ok": true,
+          "detail": "cameras=0 lights=0 animations=0 skins=0 images=0 textures=0"
+        },
+        {
+          "name": "normals_present:city_arch.glb",
+          "ok": true,
+          "detail": "attributes=['NORMAL', 'POSITION']"
+        },
+        {
+          "name": "triangle_budget:city_arch.glb",
+          "ok": true,
+          "detail": "17360 tris (budget 15000-35000)"
+        },
+        {
+          "name": "yup_orientation:city_arch.glb",
+          "ok": true,
+          "detail": "glTF bbox min=[-21.0, 0.0, -7.0] max=[21.0, 45.0, 7.0] -> Blender X[-21.000, 21.000] Y[-7.000, 7.000] Z[0.000, 45.000]"
+        },
+        {
+          "name": "bbox:city_arch.glb",
+          "ok": true,
+          "detail": "x[-21.000, 21.000] y[-7.000, 7.000] z[0.000, 45.000]"
+        },
+        {
+          "name": "clear_opening_26x26",
+          "ok": true,
+          "detail": "triangles inside 26x26 m free box: 0"
+        },
+        {
+          "name": "opening_width_26",
+          "ok": true,
+          "detail": "min |x| of inner pier faces = 13.000 m -> opening width 26.00 m"
+        },
+        {
+          "name": "opening_height_26",
+          "ok": true,
+          "detail": "inner rim z at |x|=13: 26.000 m; apex z = 32.00 m"
+        },
+        {
+          "name": "outer_42x14x45",
+          "ok": true,
+          "detail": "X -21.00..21.00, Y -7.00..7.00, Z 0.00..45.00"
+        }
+      ],
+      "measurements": {
+        "bbox": {
+          "city_arch.glb": {
+            "min": [
+              -21.0,
+              -7.0,
+              0.0
+            ],
+            "max": [
+              21.0,
+              7.0,
+              45.0
+            ],
+            "size": [
+              42.0,
+              14.0,
+              45.0
+            ]
+          }
+        },
+        "triangles": {
+          "city_arch.glb": 17360
+        },
+        "materials": {
+          "city_arch.glb": [
+            "City_Ceramic",
+            "City_Glass",
+            "City_Emit"
+          ]
+        },
+        "bytes": {
+          "city_arch.glb": 430736
+        },
+        "opening_width_m": 26.0,
+        "opening_height_min_m": 26.0,
+        "free_box": "26.0 x 26.0 m, full depth y in [-7, 7]",
+        "clearance": {
+          "26x26": {
+            "label": "city_arch 26x26",
+            "box": {
+              "x_half": 12.998,
+              "y_half": null,
+              "z_min": 0.002,
+              "z_max": 25.998
+            },
+            "intersecting_triangles": 0,
+            "clear": true
+          }
+        }
+      }
+    }
+  },
+  "previews": {
+    "jump_walls": 6.0,
+    "rib_arch": 2.0,
+    "dive_barrier": 1.8,
+    "dive_barrier_underwater": 2.9,
+    "gate_pylon": 3.0,
+    "start_gate": 1.4,
+    "citadel": 2.3,
+    "city_tower_a": 2.2,
+    "city_tower_b": 2.2,
+    "city_tower_c": 2.5,
+    "city_arch": 2.6,
+    "rib_arch_ortho": 0.7,
+    "start_gate_ortho": 0.5
+  },
+  "preview_errors": [],
+  "totals": {
+    "visual_triangles": 212694,
+    "collision_triangles": 156,
+    "all_checks_pass": true
+  }
+}

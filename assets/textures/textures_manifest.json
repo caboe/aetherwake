@@ -1,0 +1,542 @@
+{
+  "asset_set": "AETHERWAKE tileable textures (Arbeitspaket 6.4)",
+  "generator": "tools/textures/generate_textures.py (numpy/PIL, procedural, no external inputs)",
+  "generated_at_utc": "2026-12-16T11:39:34Z",
+  "tiling": "repeat / seamless in both U and V; all fields synthesised on a periodic domain",
+  "normal_convention": "OpenGL (+Y up, G>0.5 = surface faces image top); tangent space; flat = (128,128,255); Godot 4 default",
+  "import_hints": {
+    "basecolor": "Import as sRGB colour; RGB8; enable mipmaps + repeat + anisotropic filtering",
+    "normal": "Import as Normal Map (compress normal map, RGBA8/BC5); mipmaps + repeat",
+    "grayscale": "Import as Non-Color / linear; use .r channel; mipmaps + repeat",
+    "lens_drops": "Import as sRGB RGBA (straight alpha); mipmaps + repeat; blend over screen",
+    "note": "Auto-generated .import files may still use Godot defaults (sRGB, normal_map=0, mipmaps off). For shader use: import normal maps as Normal Map (OpenGL +Y; compress/normal_map=1) or sample raw with Non-Color; import rock_roughness / foam_noise / caustics as Non-Color; enable mipmaps + repeat + anisotropic filtering."
+  },
+  "seam_validation_method": "For each map: mean |edge column 0 - edge column W-1| (wrapped seam) divided by the mean |interior adjacent column| difference; same for rows. A ratio near 1.0 means the seam is statistically indistinguishable from interior pixel steps. Pass threshold < 1.35 (both U and V).",
+  "textures": {
+    "rock_basecolor": {
+      "file": "rock_basecolor.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "channels": 3,
+      "colorspace": "sRGB",
+      "kind": "rgb",
+      "stats": {
+        "min": [
+          14,
+          9,
+          8
+        ],
+        "max": [
+          255,
+          255,
+          239
+        ],
+        "mean": [
+          145.63,
+          95.37,
+          90.22
+        ]
+      },
+      "seam": {
+        "u_wrap_delta": 4.3464,
+        "u_inner_ref": 4.6978,
+        "u_wrap_ratio": 0.9252,
+        "v_wrap_delta": 4.1025,
+        "v_inner_ref": 4.1675,
+        "v_wrap_ratio": 0.9844,
+        "pass": true
+      },
+      "seam_pass": true,
+      "path": "assets/textures/rock_basecolor.png",
+      "size_bytes": 1341371,
+      "sha256": "3e287760edb0350961416e70bf2947ff9dccba220a0b362f546e4d80de9626a5",
+      "use": "Rock_Strata albedo (rose-quartz strata, quartz veins, fractures); triplanar or UV, ~6-10 m tile"
+    },
+    "rock_normal": {
+      "file": "rock_normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "channels": 3,
+      "colorspace": "Non-Color",
+      "kind": "normal",
+      "stats": {
+        "min": [
+          5,
+          10,
+          154
+        ],
+        "max": [
+          249,
+          250,
+          255
+        ],
+        "mean": [
+          127.49,
+          126.73,
+          247.63
+        ]
+      },
+      "seam": {
+        "u_wrap_delta": 7.9401,
+        "u_inner_ref": 7.6711,
+        "u_wrap_ratio": 1.0351,
+        "v_wrap_delta": 9.1133,
+        "v_inner_ref": 8.4033,
+        "v_wrap_ratio": 1.0845,
+        "pass": true
+      },
+      "normal": {
+        "unit_length_mean": 1.00007,
+        "unit_length_min": 0.9936,
+        "unit_length_max": 1.00639,
+        "mean_xy": [
+          -0.0001,
+          -0.006
+        ],
+        "mean_z": 0.9422,
+        "mean_tilt_deg": 19.58,
+        "rms_slope": 0.3418,
+        "convention": "OpenGL (+Y up): G > 0.5 faces image top"
+      },
+      "seam_pass": true,
+      "path": "assets/textures/rock_normal.png",
+      "size_bytes": 1952001,
+      "sha256": "f39ba7cdbe75d91e2b5ca1b64dba9ad17e84f91889be6422bb8111341d362968",
+      "use": "Rock_Strata tangent-space normal (OpenGL +Y up); strength 1.0"
+    },
+    "rock_roughness": {
+      "file": "rock_roughness.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "channels": 1,
+      "colorspace": "Non-Color",
+      "kind": "gray",
+      "stats": {
+        "min": 71,
+        "max": 250,
+        "mean": 175.98,
+        "std": 39.91
+      },
+      "seam": {
+        "u_wrap_delta": 4.6709,
+        "u_inner_ref": 4.7666,
+        "u_wrap_ratio": 0.9799,
+        "v_wrap_delta": 5.1953,
+        "v_inner_ref": 5.1797,
+        "v_wrap_ratio": 1.003,
+        "pass": true
+      },
+      "seam_pass": true,
+      "path": "assets/textures/rock_roughness.png",
+      "size_bytes": 533134,
+      "sha256": "f349bcdb719e2d2f71102e26f31f50fcb849f27414ecb05e564889d9cc1b59c8",
+      "use": "Rock_Strata roughness (grayscale, white = rough 0.3-0.98); feed into roughness channel"
+    },
+    "sand_basecolor": {
+      "file": "sand_basecolor.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "channels": 3,
+      "colorspace": "sRGB",
+      "kind": "rgb",
+      "stats": {
+        "min": [
+          98,
+          83,
+          67
+        ],
+        "max": [
+          255,
+          255,
+          251
+        ],
+        "mean": [
+          220.82,
+          197.48,
+          168.14
+        ]
+      },
+      "seam": {
+        "u_wrap_delta": 3.82,
+        "u_inner_ref": 3.7176,
+        "u_wrap_ratio": 1.0275,
+        "v_wrap_delta": 3.8952,
+        "v_inner_ref": 3.6855,
+        "v_wrap_ratio": 1.0569,
+        "pass": true
+      },
+      "seam_pass": true,
+      "path": "assets/textures/sand_basecolor.png",
+      "size_bytes": 1409878,
+      "sha256": "c817534af82014025ac191871396bcb22dc4952054ff40e39ca09244d324264d",
+      "use": "Seabed_Sand albedo (light coral sand, ripples, coral/shell grains); UV/triplanar, ~4-8 m tile"
+    },
+    "sand_normal": {
+      "file": "sand_normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "channels": 3,
+      "colorspace": "Non-Color",
+      "kind": "normal",
+      "stats": {
+        "min": [
+          10,
+          12,
+          172
+        ],
+        "max": [
+          237,
+          242,
+          255
+        ],
+        "mean": [
+          128.23,
+          127.28,
+          246.97
+        ]
+      },
+      "seam": {
+        "u_wrap_delta": 8.2201,
+        "u_inner_ref": 8.495,
+        "u_wrap_ratio": 0.9676,
+        "v_wrap_delta": 8.3721,
+        "v_inner_ref": 8.4707,
+        "v_wrap_ratio": 0.9884,
+        "pass": true
+      },
+      "normal": {
+        "unit_length_mean": 1.00005,
+        "unit_length_min": 0.99391,
+        "unit_length_max": 1.00645,
+        "mean_xy": [
+          0.0057,
+          -0.0017
+        ],
+        "mean_z": 0.9371,
+        "mean_tilt_deg": 20.44,
+        "rms_slope": 0.3641,
+        "convention": "OpenGL (+Y up): G > 0.5 faces image top"
+      },
+      "seam_pass": true,
+      "path": "assets/textures/sand_normal.png",
+      "size_bytes": 2049729,
+      "sha256": "fb280d8c011595b65e05aae76c2a66547d9e706e14bc7fc3710086c6fab2e102",
+      "use": "Seabed_Sand tangent-space normal (OpenGL +Y up); ripples + grain"
+    },
+    "water_normal_a": {
+      "file": "water_normal_a.png",
+      "size": [
+        512,
+        512
+      ],
+      "channels": 3,
+      "colorspace": "Non-Color",
+      "kind": "normal",
+      "stats": {
+        "min": [
+          59,
+          69,
+          232
+        ],
+        "max": [
+          196,
+          186,
+          255
+        ],
+        "mean": [
+          127.5,
+          127.5,
+          252.62
+        ]
+      },
+      "seam": {
+        "u_wrap_delta": 1.9557,
+        "u_inner_ref": 1.9518,
+        "u_wrap_ratio": 1.002,
+        "v_wrap_delta": 1.737,
+        "v_inner_ref": 1.75,
+        "v_wrap_ratio": 0.9926,
+        "pass": true
+      },
+      "normal": {
+        "unit_length_mean": 1.00015,
+        "unit_length_min": 0.99428,
+        "unit_length_max": 1.00572,
+        "mean_xy": [
+          -0.0,
+          0.0
+        ],
+        "mean_z": 0.9813,
+        "mean_tilt_deg": 11.09,
+        "rms_slope": 0.1956,
+        "convention": "OpenGL (+Y up): G > 0.5 faces image top"
+      },
+      "seam_pass": true,
+      "path": "assets/textures/water_normal_a.png",
+      "size_bytes": 241728,
+      "sha256": "82472a2b1b743738c86357147d55c5a6f07877894544e8ff69daf986cbfd15f9",
+      "use": "Water fine wavelets / capillary ripples; scroll at ~0.06-0.12 UV/s with second layer at other scale/direction"
+    },
+    "water_normal_b": {
+      "file": "water_normal_b.png",
+      "size": [
+        512,
+        512
+      ],
+      "channels": 3,
+      "colorspace": "Non-Color",
+      "kind": "normal",
+      "stats": {
+        "min": [
+          56,
+          65,
+          224
+        ],
+        "max": [
+          205,
+          189,
+          255
+        ],
+        "mean": [
+          127.4,
+          127.55,
+          251.55
+        ]
+      },
+      "seam": {
+        "u_wrap_delta": 0.6165,
+        "u_inner_ref": 0.6042,
+        "u_wrap_ratio": 1.0205,
+        "v_wrap_delta": 0.8398,
+        "v_inner_ref": 0.8493,
+        "v_wrap_ratio": 0.9889,
+        "pass": true
+      },
+      "normal": {
+        "unit_length_mean": 1.00012,
+        "unit_length_min": 0.99422,
+        "unit_length_max": 1.00621,
+        "mean_xy": [
+          -0.0008,
+          0.0004
+        ],
+        "mean_z": 0.973,
+        "mean_tilt_deg": 13.35,
+        "rms_slope": 0.2357,
+        "convention": "OpenGL (+Y up): G > 0.5 faces image top"
+      },
+      "seam_pass": true,
+      "path": "assets/textures/water_normal_b.png",
+      "size_bytes": 139127,
+      "sha256": "b328f7d39084725ac2cc1a230dd486f8050c7927b54a4fc4bf2412ef23b5ab46",
+      "use": "Water broad swell / choppy groups; scroll slower (~0.02-0.04 UV/s), combine with water_normal_a"
+    },
+    "foam_noise": {
+      "file": "foam_noise.png",
+      "size": [
+        512,
+        512
+      ],
+      "channels": 1,
+      "colorspace": "Non-Color",
+      "kind": "gray",
+      "stats": {
+        "min": 13,
+        "max": 250,
+        "mean": 115.48,
+        "std": 84.22
+      },
+      "seam": {
+        "u_wrap_delta": 2.5,
+        "u_inner_ref": 2.5117,
+        "u_wrap_ratio": 0.9953,
+        "v_wrap_delta": 3.3789,
+        "v_inner_ref": 3.541,
+        "v_wrap_ratio": 0.9542,
+        "pass": true
+      },
+      "seam_pass": true,
+      "path": "assets/textures/foam_noise.png",
+      "size_bytes": 83185,
+      "sha256": "d4df5c081c4a8fc8741e8814f9f986a63343bff45731837aab07371f80039a7a",
+      "use": "Foam mask noise (soft foam clumps built from overlapping bubbles, tileable); threshold/smoothstep against wake/shore foam amount; optional scroll"
+    },
+    "caustics": {
+      "file": "caustics.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "channels": 1,
+      "colorspace": "Non-Color",
+      "kind": "gray",
+      "stats": {
+        "min": 0,
+        "max": 255,
+        "mean": 96.0,
+        "std": 63.02
+      },
+      "seam": {
+        "u_wrap_delta": 3.5488,
+        "u_inner_ref": 3.7324,
+        "u_wrap_ratio": 0.9508,
+        "v_wrap_delta": 4.6953,
+        "v_inner_ref": 4.7212,
+        "v_wrap_ratio": 0.9945,
+        "pass": true
+      },
+      "seam_pass": true,
+      "path": "assets/textures/caustics.png",
+      "size_bytes": 372937,
+      "sha256": "30b437daacdc57107ec3cdcd48598888f4cacb23543bc1aed94cfbb8553c19cd",
+      "use": "Underwater caustic light net (grayscale: dark cells, bright filaments); additive/multiplicative, scroll two layers at different scales, fade with depth"
+    },
+    "panel_normal": {
+      "file": "panel_normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "channels": 3,
+      "colorspace": "Non-Color",
+      "kind": "normal",
+      "stats": {
+        "min": [
+          27,
+          27,
+          205
+        ],
+        "max": [
+          228,
+          228,
+          255
+        ],
+        "mean": [
+          127.5,
+          127.5,
+          252.36
+        ]
+      },
+      "seam": {
+        "u_wrap_delta": 1.8415,
+        "u_inner_ref": 2.1307,
+        "u_wrap_ratio": 0.8643,
+        "v_wrap_delta": 12.3711,
+        "v_inner_ref": 10.1245,
+        "v_wrap_ratio": 1.2219,
+        "pass": true
+      },
+      "normal": {
+        "unit_length_mean": 1.00059,
+        "unit_length_min": 0.99446,
+        "unit_length_max": 1.00609,
+        "mean_xy": [
+          -0.0,
+          0.0
+        ],
+        "mean_z": 0.9793,
+        "mean_tilt_deg": 11.69,
+        "rms_slope": 0.1967,
+        "convention": "OpenGL (+Y up): G > 0.5 faces image top"
+      },
+      "seam_pass": true,
+      "path": "assets/textures/panel_normal.png",
+      "size_bytes": 953422,
+      "sha256": "e6116c20340fe48de6fc1b798698a6bd85d562dfcc24c0fadb5b63df46710445",
+      "use": "City_Ceramic fine plate seams + bevels + soft cushion (OpenGL +Y up); triplanar or UV, ~2-4 m tile"
+    },
+    "lens_drops": {
+      "file": "lens_drops.png",
+      "size": [
+        512,
+        512
+      ],
+      "channels": 4,
+      "colorspace": "sRGB",
+      "kind": "rgba",
+      "stats": {
+        "min": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "max": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "mean": [
+          35.14,
+          42.04,
+          46.51,
+          33.74
+        ]
+      },
+      "seam": {
+        "u_wrap_delta": 2.7168,
+        "u_inner_ref": 2.8789,
+        "u_wrap_ratio": 0.9437,
+        "v_wrap_delta": 1.6582,
+        "v_inner_ref": 1.666,
+        "v_wrap_ratio": 0.9953,
+        "pass": true
+      },
+      "seam_rgb": {
+        "u_wrap_delta": 3.8138,
+        "u_inner_ref": 5.0046,
+        "u_wrap_ratio": 0.7621,
+        "v_wrap_delta": 2.1562,
+        "v_inner_ref": 2.5215,
+        "v_wrap_ratio": 0.8552,
+        "pass": true
+      },
+      "alpha_coverage": 0.1856,
+      "seam_pass": true,
+      "path": "assets/textures/lens_drops.png",
+      "size_bytes": 136611,
+      "sha256": "68576a903b421ee37e8b651b25379e6d1653fe56d12432419e3cc908f8025c39",
+      "use": "Camera water droplets overlay (RGBA, straight alpha, tileable); alpha = droplet coverage, RGB = refraction/highlight colour; blend over screen, optional scroll/UV wobble"
+    }
+  },
+  "previews": [
+    "artifacts/asset_previews/textures_rock_basecolor_2x2.png",
+    "artifacts/asset_previews/textures_rock_normal_2x2.png",
+    "artifacts/asset_previews/textures_rock_roughness_2x2.png",
+    "artifacts/asset_previews/textures_sand_basecolor_2x2.png",
+    "artifacts/asset_previews/textures_sand_normal_2x2.png",
+    "artifacts/asset_previews/textures_water_normal_a_2x2.png",
+    "artifacts/asset_previews/textures_water_normal_b_2x2.png",
+    "artifacts/asset_previews/textures_foam_noise_2x2.png",
+    "artifacts/asset_previews/textures_caustics_2x2.png",
+    "artifacts/asset_previews/textures_panel_normal_2x2.png",
+    "artifacts/asset_previews/textures_lens_drops_2x2.png",
+    "artifacts/asset_previews/textures_contact_sheet.png"
+  ],
+  "generation_seconds": {
+    "rock": 1.57,
+    "sand": 1.02,
+    "water": 0.93,
+    "foam": 0.34,
+    "caustics": 0.81,
+    "panel": 0.78,
+    "lens": 0.74
+  },
+  "elapsed_seconds": 13.56,
+  "all_seams_pass": true,
+  "godot_runtime_check": {
+    "engine": "Godot 4.7.2.stable headless",
+    "result": "all 11 PNGs load via Image.load(): basecolor/normal maps RGB8, lens_drops RGBA8, grayscale maps L8"
+  }
+}

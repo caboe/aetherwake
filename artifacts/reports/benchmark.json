@@ -1,0 +1,46 @@
+{
+  "api": "forward_plus",
+  "buffer_mem_mb_max": 53.52,
+  "draw_calls_avg": 532.56,
+  "draw_calls_max": 686.0,
+  "duration_s": 38.02,
+  "engine": "4.7.2-stable (official)",
+  "fps_avg": 59.97,
+  "frame_ms_max": 24.24,
+  "frame_ms_median": 16.665,
+  "frame_ms_p95": 17.09,
+  "frame_ms_p99": 17.879,
+  "frames": 2280,
+  "max_altitude_m": 8.83,
+  "max_depth_m": 20.97,
+  "max_speed_kmh": 139.0,
+  "metric_samples": 153,
+  "mode_time_s": {
+    "air": 5.12136,
+    "submerged": 5.351187,
+    "surface": 27.543813
+  },
+  "objects_avg": 905.98,
+  "observed": {
+    "breach_air": true,
+    "sun_jump": true,
+    "underwater": true
+  },
+  "primitives_avg": 818378.28,
+  "primitives_max": 1222919.0,
+  "quality": "high",
+  "race_elapsed_end_s": 40.53,
+  "race_elapsed_start_s": 2.52,
+  "renderer": "Apple M5 (Apple9)",
+  "resolution": {
+    "height": 1080,
+    "width": 1920
+  },
+  "stutter_frames_gt_33ms": 0,
+  "stutter_frames_gt_50ms": 0,
+  "texture_mem_mb_max": 386.16,
+  "timestamp": "2026-12-16T12:06:44",
+  "video_mem_mb_max": 575.22,
+  "vsync": "disabled",
+  "warmup_s": 2.5
+}
