@@ -17,4 +17,3 @@ WARNING: 14 ObjectDB instances were leaked at exit (run with `--verbose` for det
 ERROR: 7 resources still in use at exit (run with --verbose for details).
    at: clear (core/io/resource.cpp:822)
 Test exit: 0
-EXIT=0

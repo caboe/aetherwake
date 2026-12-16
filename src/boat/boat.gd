@@ -139,6 +139,30 @@ func yaw_from_transform(transform_in: Transform3D) -> float:
 func get_speed_kmh() -> float:
 	return speed_ms * 3.6
 
+# Interpolated render-time transform helpers. The physics state only advances at
+# 60 Hz; on 100/120/144 Hz displays camera, FX and minimap must consume the
+# interpolated transform (the same one Godot renders the boat with) or they step
+# at the physics rate and the boat visibly jerks back and forth in the view.
+func render_transform() -> Transform3D:
+	return get_global_transform_interpolated()
+
+func render_position() -> Vector3:
+	return get_global_transform_interpolated().origin
+
+func render_forward() -> Vector3:
+	var f: Vector3 = -get_global_transform_interpolated().basis.z
+	f.y = 0.0
+	if f.length_squared() < 0.0001:
+		return forward_dir()
+	return f.normalized()
+
+func render_right() -> Vector3:
+	var r: Vector3 = get_global_transform_interpolated().basis.x
+	r.y = 0.0
+	if r.length_squared() < 0.0001:
+		return right_dir()
+	return r.normalized()
+
 # ---------------------------------------------------------------------------
 # Integrator
 # ---------------------------------------------------------------------------
@@ -496,6 +520,8 @@ func _apply_placement(state: PhysicsDirectBodyState3D, data: Dictionary) -> void
 	state.transform = Transform3D(_make_basis(yaw, 0.0, 0.0), origin)
 	state.linear_velocity = Vector3.ZERO
 	state.angular_velocity = Vector3.ZERO
+	# Respawn/initial placement is a teleport: do not interpolate across the map.
+	reset_physics_interpolation.call_deferred()
 	_update_telemetry(state, wave_field.height(origin.x, origin.z, water_time))
 	flow_changed.emit(flow)
 	if mode != old_mode:

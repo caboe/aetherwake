@@ -16,7 +16,8 @@ AETHERWAKE ist ein Third-Person-Arcade-Rennspiel für **Godot 4.7.2** mit einer 
 - **Welt:** 41 GLB-Modelle, 11 Textursätze, 4096×2048-HDR-Himmel mit Sonne und zwei Monden, planarer Wasserspiegel, Unterwasser-Environment, Partikel, Kielwasser
 - **Audio:** 34 WAV-Dateien (~301 s): Titel- und Rennmusik, zwei Ambiences, fünf Engine-/Wasser-Loops, 24 SFX; Busse, Crossfades, Unterwasser-Lowpass
 - **UI:** Titel, HUD (Timer, Runde, Zieltor, Minimap, Tiefenmesser, Flow, Lageanzeige, Hinweise), Countdown, Pause, Einstellungen, Ergebnisse, Medaillen – vollständig auf Deutsch
-- **Automation:** 252 Headless-Prüfungen, 16-stufiger Menü-/Ablauftest, Autopilot-Renner, 1080p-Benchmark, Capture-Runner für 12 Kernmotive und Randformat-Aufnahmen
+- **Flüssige Darstellung:** 3D-Physikinterpolation entkoppelt die 60-Hz-Physik von der Bildwiederholrate (100/120/144 Hz); Kamera, FX und Minimap folgen dem interpolierten Render-Transform des Boots
+- **Automation:** 252 Headless-Prüfungen, 16-stufiger Menü-/Ablauftest, Autopilot-Renner, 1080p-Benchmark, Jitter-Probe, Capture-Runner für 12 Kernmotive und Randformat-Aufnahmen
 
 ## Schnellstart
 
@@ -92,7 +93,8 @@ Weitere Motive: `title.png`, `tauchschwelle.png`, `hud_rennen.png`, `pause.png`,
 | Headless-Testsuite | **252/252 Prüfungen bestanden** in 9 Gruppen | `artifacts/reports/tests_output.txt` |
 | Menü- und Ablauf-Test (echter Renderer) | **16/16 Schritte**: Titel → Intro → Countdown → Rennen → Pause → Einstellungen → Titel → Freie Fahrt → Titel (echte Buttons/Input-Aktionen) | `artifacts/reports/flow_test_output.txt` |
 | Autopilot, 3 Runden, Zeitmaßstab 1 | **3 gültige Runden in 2:57,567** (59,817 / 59,467 / 58,283 s), Silber, 21,36 m Tiefe, Exit 0 | `artifacts/reports/autopilot_race_output.txt` |
-| Renderer-Benchmark 1920×1080, Hoch | **59,97 fps** Durchschnitt, p95 17,09 ms, p99 17,88 ms, max 24,24 ms, **0** Frames > 33 ms | `artifacts/reports/benchmark.json` |
+| Renderer-Benchmark 1920×1080, Hoch | **60,68 fps** Durchschnitt, p95 21,40 ms, p99 23,20 ms, max 30,19 ms, **0** Frames > 33 ms | `artifacts/reports/benchmark.json` |
+| Jitter-Probe (30 Physik-TPS, 60 Renderfps, 34 m/s) | Projektion schwankt **6,23 px → 0,31 px** (Std.), Kameraabstand **0,53 m → 0,006 m** | `artifacts/reports/jitter_report.md` |
 | Audio-Validierung | 34/34 WAVs, 48 kHz/16 Bit, alle Loopnähte klickfrei, Peak ≤ −1,5 dBFS | `artifacts/reports/audio_report.json` |
 | Asset-Vorschauen | Boot, Terrain, Strukturen, Audio und Texturen | `artifacts/asset_previews/` |
 
@@ -108,7 +110,7 @@ Weitere Motive: `title.png`, `tauchschwelle.png`, `hud_rennen.png`, `pause.png`,
 ./tools/capture.sh flow 1920x1080    # Klick-/Ablauftest der Menüs (16 Schritte, echte Buttons & Input-Aktionen)
 ```
 
-**Benchmark-Details.** Apple M5 (Apple9), macOS 26.5.1, Metal 4.0, Forward+, 1920×1080, Qualität „Hoch“; 38,02 s gemessen nach 2,5 s Aufwärmphase; 2280 Frames. Mean 532,6 Draw Calls (max 686), 818.378 Dreiecke im Schnitt (max 1.222.919), Video-Speicher max 575 MB, Textur-Speicher max 386 MB. In der Messung waren Oberfläche, Unterwasserpassage (max. 20,97 m Tiefe) und der Sprung über Riffkamm I (max. 8,83 m Höhe) enthalten. Vsync war ausgeschaltet; unter macOS hält der Window-Server die Darstellung dennoch nahe 60 Hz – der Test belegt stabile 60 fps, nicht die Reserve darüber hinaus. Andere Hardware wurde nicht vermessen.
+**Benchmark-Details.** Apple M5 (Apple9), macOS 26.5.1, Metal 4.0, Forward+, 1920×1080, Qualität „Hoch“; die zitierte Messung lief 38,0 s nach 2,5 s Aufwärmphase über 2306 Frames. Mean 533,1 Draw Calls (max 690), 819.708 Dreiecke im Schnitt (max 1.222.919), Video-Speicher max 575 MB, Textur-Speicher max 386 MB. Enthalten waren Oberfläche, Unterwasserpassage (max. 20,97 m Tiefe) und der Sprung über Riffkamm I (max. 8,83 m Höhe). Vsync war ausgeschaltet; unter macOS schwankten Wiederholungsläufe desselben Stands zwischen ~60 und ~71 fps Ø (p99 19–24 ms, einzelne externe Ausreißer bis 0,9 s). Der zitierte Lauf hat 0 Frames über 33 ms; die Messung belegt stabile 60 fps, nicht die Reserve darüber hinaus. Andere Hardware wurde nicht vermessen.
 
 ## Projektstruktur
 
@@ -164,7 +166,7 @@ Alle Flags werden nach `--` an Godot übergeben, z. B. `godot --path . -- --auto
 - **Kein menschlicher Spieltest.** Balance, Schwierigkeit und „Game Feel“ sind über Autopilot, Physik-Tests und Renderaufnahmen abgesichert, aber nicht von einem Menschen am Controller/Keyboard gespielt. Insbesondere die Gold-Zeit (2:45) erfordert Boost- und Flow-Optimierung; der Autopilot (ohne Boost) fährt 2:57,567 und erhält Silber.
 - **Gamepad** ist vollständig in der InputMap hinterlegt und getestet, aber es stand kein physisches Gamepad zur Verfügung.
 - **Audio** wurde offline messtechnisch geprüft (Pegel, Loops, Clicks, Mix-Simulation) und im Godot-Projekt verdrahtet; eine Abhörprüfung auf einer echten Anlage fand nicht statt. Die Endlautstärke kann im Einstellungsmenü angepasst werden.
-- **Benchmark** nur auf Apple M5, 1080p, Qualität Hoch. Die ~60 fps sind stabil, aber nicht mit einer Reserve-Angabe für andere GPUs gleichzusetzen.
+- **Benchmark** nur auf Apple M5, 1080p, Qualität Hoch. Die ~60 fps sind stabil, aber nicht mit einer Reserve-Angabe für andere GPUs gleichzusetzen; Wiederholungsläufe streuten durch die Umgebung sichtbar.
 - **Stil**: Das Spiel ist bewusst stilisierte Science-Fantasy. `boat.png` diente nur als Stilreferenz, es wurden keine Bild- oder Audioinhalte daraus extrahiert. Alle Assets sind für dieses Projekt erzeugt (Blender, Python/NumPy/OpenCV, Godot-Shader).
 - Die Tiefenringe sind ein optionaler Freiwilligen-Pfad; die reguläre Runde benötigt nur das Unterwassertor bei −18 m.
 - Lokale Bestenliste (eine Strecke) pro Benutzerprofil; keine Online-Ranglisten.

@@ -30,6 +30,9 @@ var _tex_caustic: Texture2D
 
 func _ready() -> void:
 	process_priority = 20
+	# The surface follows the camera in _process by snapping to a 4 m grid.
+	# Physics interpolation would smear those snap jumps; disable it for this node.
+	physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_OFF
 	_build_fallbacks()
 	_load_textures()
 	_top_mat = ShaderMaterial.new()

@@ -117,9 +117,11 @@ func _draw() -> void:
 
 	# Boat marker.
 	if boat != null:
-		var bp: Vector2 = _map_point(boat.global_position.x, boat.global_position.z)
-		var fx: float = -sin(boat.yaw)
-		var fz: float = -cos(boat.yaw)
+		var render_pos: Vector3 = boat.render_position()
+		var bp: Vector2 = _map_point(render_pos.x, render_pos.z)
+		var render_fwd: Vector3 = boat.render_forward()
+		var fx: float = render_fwd.x
+		var fz: float = render_fwd.z
 		# Convert world direction into map direction.
 		var scale_x: float = 1.0
 		var d_map := Vector2(fx * scale_x, fz).normalized()

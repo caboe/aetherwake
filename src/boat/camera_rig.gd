@@ -38,6 +38,10 @@ func _ready() -> void:
 	camera.fov = 64.0
 	camera.near = 0.12
 	camera.far = 1600.0
+	# The rig positions the camera every rendered frame from the boat's
+	# interpolated transform. Letting Camera3D also interpolate its own local
+	# transform would double-smooth (and lag) the view.
+	camera.physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_OFF
 	add_child(camera)
 	_fill_light = OmniLight3D.new()
 	_fill_light.name = "UnderwaterFill"
@@ -144,7 +148,12 @@ func _follow_fov() -> float:
 func _follow_desired_position(look_target: Vector3) -> Vector3:
 	if boat == null:
 		return Vector3.ZERO
-	var fwd: Vector3 = boat.forward_dir()
+	# Use the transform at which the boat is actually rendered this frame, not
+	# its last fixed physics tick. On displays above 60 Hz the raw tick values
+	# would make the view stutter (and the boat appear to jerk forward/back).
+	var xf: Transform3D = boat.get_global_transform_interpolated()
+	var fwd: Vector3 = _flat_forward(xf.basis)
+	var right: Vector3 = _flat_right(xf.basis)
 	var speed_ratio: float = clampf(boat.speed_ms / 34.0, 0.0, 1.6)
 	var dist: float = 9.8 + speed_ratio * 0.8 + _boost_smooth * 1.2
 	var height: float = 3.45 + speed_ratio * 0.2
@@ -158,8 +167,8 @@ func _follow_desired_position(look_target: Vector3) -> Vector3:
 	# A slight lateral shift opposite to steering makes the turn readable.
 	if boat.mode != Boat.Mode.AIR:
 		side = -boat.input_state.steer * 0.9
-	var base: Vector3 = boat.global_position
-	var p: Vector3 = base - fwd * dist + Vector3.UP * height + boat.right_dir() * side
+	var base: Vector3 = xf.origin
+	var p: Vector3 = base - fwd * dist + Vector3.UP * height + right * side
 	# Do not let the camera dive under the surface rendering while following a boat on the surface.
 	var wave_h: float = wave_field.height(p.x, p.z, boat.water_time)
 	if boat.mode == Boat.Mode.SURFACE:
@@ -169,11 +178,26 @@ func _follow_desired_position(look_target: Vector3) -> Vector3:
 		p.y = minf(p.y, wave_h - 0.35)
 	return p
 
+func _flat_forward(basis_in: Basis) -> Vector3:
+	var f: Vector3 = -basis_in.z
+	f.y = 0.0
+	if f.length_squared() < 0.0001:
+		return boat.forward_dir()
+	return f.normalized()
+
+func _flat_right(basis_in: Basis) -> Vector3:
+	var r: Vector3 = basis_in.x
+	r.y = 0.0
+	if r.length_squared() < 0.0001:
+		return boat.right_dir()
+	return r.normalized()
+
 func _follow_look_target() -> Vector3:
 	if boat == null:
 		return Vector3.ZERO
-	var fwd: Vector3 = boat.forward_dir()
-	var base: Vector3 = boat.global_position
+	var xf: Transform3D = boat.get_global_transform_interpolated()
+	var fwd: Vector3 = _flat_forward(xf.basis)
+	var base: Vector3 = xf.origin
 	match boat.mode:
 		Boat.Mode.AIR:
 			return base + fwd * 2.5 + Vector3.UP * 1.8
@@ -225,7 +249,7 @@ func _update_follow(delta: float, shake_on: bool) -> void:
 		_cam_pos = desired
 		_look_pos = look_target
 		_has_snap = true
-	var anchor: Vector3 = boat.global_position + Vector3.UP * 1.6
+	var anchor: Vector3 = boat.get_global_transform_interpolated().origin + Vector3.UP * 1.6
 	# Collision-safe desired position: pull the camera in when scenery is in the way.
 	var safe_desired: Vector3 = _camera_collision(anchor, desired)
 	var pos_alpha: float = 1.0 - exp(-7.5 * delta)
@@ -282,7 +306,7 @@ func _update_intro(delta: float, _shake_on: bool) -> void:
 
 func _update_results(delta: float) -> void:
 	_results_angle += delta * 0.16
-	var base: Vector3 = boat.global_position
+	var base: Vector3 = boat.get_global_transform_interpolated().origin
 	var radius: float = 13.5
 	var pos: Vector3 = base + Vector3(sin(_results_angle) * radius, 4.4, cos(_results_angle) * radius)
 	var wave_h: float = wave_field.height(pos.x, pos.z, boat.water_time)

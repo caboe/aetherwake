@@ -35,6 +35,8 @@ func _ready() -> void:
 	mirror_camera.far = 1600.0
 	mirror_camera.fov = 65.0
 	mirror_camera.environment = null
+	# Its global transform is mirrored from the main camera every rendered frame.
+	mirror_camera.physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_OFF
 	viewport.add_child(mirror_camera)
 
 func get_texture() -> Texture2D:

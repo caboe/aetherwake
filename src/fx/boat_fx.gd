@@ -75,6 +75,7 @@ func _build_particles() -> void:
 		p.color = Color(0.86, 0.96, 1.0, 0.8)
 		p.layers = Layers.MAIN_ONLY
 		p.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		p.physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_OFF
 		add_child(p)
 		_splash_pool.append(p)
 
@@ -98,6 +99,7 @@ func _build_particles() -> void:
 	_spray.color = Color(0.86, 0.96, 1.0, 0.6)
 	_spray.layers = Layers.MAIN_ONLY
 	_spray.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	_spray.physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_OFF
 	add_child(_spray)
 
 	var bubble_quad := QuadMesh.new()
@@ -121,6 +123,7 @@ func _build_particles() -> void:
 	_bubbles.color = Color(0.62, 0.90, 1.0, 0.6)
 	_bubbles.layers = Layers.MAIN_ONLY
 	_bubbles.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	_bubbles.physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_OFF
 	add_child(_bubbles)
 
 func _build_wake() -> void:
@@ -202,8 +205,8 @@ func _process(delta: float) -> void:
 	_emit_timer -= delta
 	if surface_moving and _emit_timer <= 0.0:
 		_emit_timer = WAKE_INTERVAL
-		var fwd: Vector3 = boat.forward_dir()
-		var stern: Vector3 = boat.global_position - fwd * 3.2
+		var fwd: Vector3 = boat.render_forward()
+		var stern: Vector3 = boat.render_position() - fwd * 3.2
 		if _last_emit_pos != Vector3.ZERO and stern.distance_to(_last_emit_pos) > 28.0:
 			_wake_points.clear()
 		_last_emit_pos = stern
@@ -222,8 +225,8 @@ func _process(delta: float) -> void:
 		var want_spray: bool = surface_moving and speed_ratio > 0.18
 		_spray.emitting = want_spray
 		if want_spray:
-			var fwd2: Vector3 = boat.forward_dir()
-			var p: Vector3 = boat.global_position - fwd2 * 3.6 + Vector3.UP * 0.15
+			var fwd2: Vector3 = boat.render_forward()
+			var p: Vector3 = boat.render_position() - fwd2 * 3.6 + Vector3.UP * 0.15
 			var wh2: float = wave_field.height(p.x, p.z, boat.water_time)
 			_spray.global_position = Vector3(p.x, wh2 + 0.1, p.z)
 	# Bubbles while submerged.
@@ -231,8 +234,8 @@ func _process(delta: float) -> void:
 		var want_bubbles: bool = boat.mode == Boat.Mode.SUBMERGED and not boat.is_frozen
 		_bubbles.emitting = want_bubbles
 		if want_bubbles:
-			var fwd3: Vector3 = boat.forward_dir()
-			_bubbles.global_position = boat.global_position - fwd3 * 3.4 + Vector3.UP * 0.2
+			var fwd3: Vector3 = boat.render_forward()
+			_bubbles.global_position = boat.render_position() - fwd3 * 3.4 + Vector3.UP * 0.2
 
 func _rebuild_wake() -> void:
 	if _wake_mesh == null:

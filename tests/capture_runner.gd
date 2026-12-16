@@ -20,6 +20,11 @@ func run(director_ref: GameDirector, suite: String) -> void:
 		await _wait(0.25)
 		get_tree().quit(1 if _flow_fail > 0 else 0)
 		return
+	if suite == "jitter":
+		await _run_jitter()
+		await _wait(0.25)
+		get_tree().quit(0)
+		return
 	d._transitioning = true
 	if d.fx != null and d.fx.has_method("clear"):
 		d.fx.clear()
@@ -411,6 +416,63 @@ func _run_flow() -> void:
 	d.ui.settings_menu._request_close()
 	await _wait(0.3)
 	_flow_check(not d.ui.is_settings_open() and d.ui.title_screen.visible and d.state == GameDirector.State.TITLE, "closing title settings restores title")
+
+# ---------------------------------------------------------------------------
+# Jitter probe: records per-frame boat/camera positions during a real autopilot
+# straight at full cruise speed. Used to diagnose high-frequency view jitter.
+# ---------------------------------------------------------------------------
+
+func _run_jitter() -> void:
+	# Diagnostic: remove presentation caps to emulate high-refresh displays.
+	DisplayServer.window_set_vsync_mode(DisplayServer.VSYNC_DISABLED)
+	Engine.max_fps = 0
+	# Optional override to amplify interpolation problems (e.g. AETHER_JITTER_TPS=30).
+	var tps_env: String = OS.get_environment("AETHER_JITTER_TPS")
+	if tps_env != "":
+		Engine.physics_ticks_per_second = maxi(10, int(tps_env))
+	d.debug_flags["quick_start"] = true
+	d.debug_flags["no_pause"] = true
+	d.autopilot_enabled = true
+	d._do_start_race(true)
+	var started: int = Time.get_ticks_msec()
+	while (d.state != GameDirector.State.RACING or d._transitioning) and Time.get_ticks_msec() - started < 10000:
+		await get_tree().process_frame
+	await _wait(4.5)
+	var rows: Array[String] = ["frame,time,dt,phys_frame,boat_x,boat_y,boat_z,interp_x,interp_y,interp_z,cam_x,cam_y,cam_z,screen_x,screen_y,gap_fwd,fwd_speed,speed_ms,yaw,pitch,roll"]
+	var last_usec: int = Time.get_ticks_usec()
+	var t0: float = Time.get_ticks_usec() / 1e6
+	var n: int = 0
+	var last_phys: int = Engine.get_physics_frames()
+	while n < 300:
+		# Sample after the frame has been rendered, so both the camera transform
+		# (set in CameraRig._process) and get_global_transform_interpolated()
+		# belong to the same rendered frame.
+		await RenderingServer.frame_post_draw
+		var now_usec: int = Time.get_ticks_usec()
+		var dt: float = float(now_usec - last_usec) / 1e6
+		last_usec = now_usec
+		var b: Boat = d.boat
+		var bp: Vector3 = b.global_position
+		var itf: Transform3D = b.get_global_transform_interpolated()
+		var ip: Vector3 = itf.origin
+		var cp: Vector3 = d.camera_rig.camera.global_position
+		var fwd: Vector3 = -itf.basis.z
+		fwd.y = 0.0
+		fwd = fwd.normalized()
+		var rel: Vector3 = ip - cp
+		var gap: float = rel.x * fwd.x + rel.z * fwd.z
+		var scr: Vector2 = d.camera_rig.camera.unproject_position(ip + Vector3.UP * 0.5)
+		var phys: int = Engine.get_physics_frames()
+		rows.append("%d,%.6f,%.6f,%d,%.5f,%.5f,%.5f,%.5f,%.5f,%.5f,%.5f,%.5f,%.5f,%.2f,%.2f,%.5f,%.4f,%.4f,%.5f,%.5f,%.5f" % [n, now_usec / 1e6 - t0, dt, phys - last_phys, bp.x, bp.y, bp.z, ip.x, ip.y, ip.z, cp.x, cp.y, cp.z, scr.x, scr.y, gap, b.forward_speed, b.speed_ms, b.yaw, b.pitch, b.roll])
+		last_phys = phys
+		n += 1
+	var abs_dir: String = ProjectSettings.globalize_path("res://artifacts/reports/")
+	DirAccess.make_dir_recursive_absolute(abs_dir)
+	var f := FileAccess.open(abs_dir.path_join("jitter_probe.csv"), FileAccess.WRITE)
+	if f != null:
+		f.store_string("\n".join(rows) + "\n")
+		f.close()
+	print("[JITTER] wrote %d frames; physics interpolation setting = %s; tps = %d" % [rows.size() - 1, str(ProjectSettings.get_setting("physics/common/physics_interpolation", false)), Engine.physics_ticks_per_second])
 
 func _run_aspect() -> void:
 	var prefix: String = "aspect_" + _window_prefix()

@@ -15,5 +15,8 @@ Metal 4.0 - Forward+ - Using Device #0: Apple - Apple M5 (Apple9)
 [CAPTURE] saved einstellungen.png (1920, 1080) err=0
 [CAPTURE] saved ergebnis.png (1920, 1080) err=0
 [CAPTURE] done suite=core shots=["title.png", "race_start.png", "knochenbogen.png", "rosenstacheln.png", "sprung_riffkamm.png", "tauchschwelle_unterwasser.png", "tauchschwelle.png", "tiefenauge.png", "hud_rennen.png", "pause.png", "einstellungen.png", "ergebnis.png"]
+WARNING: 16 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2536)
+ERROR: 8 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)
 Screenshots written to /Users/caboe/project/future_boat/artifacts/screenshots/
-FINAL_CAPTURES_DONE

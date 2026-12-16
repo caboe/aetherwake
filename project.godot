@@ -28,7 +28,7 @@ mouse_cursor/custom_image=""
 [physics]
 
 common/physics_ticks_per_second=60
-common/physics_interpolation=false
+common/physics_interpolation=true
 3d/default_gravity=9.81
 3d/default_gravity_vector=Vector3(0, -1, 0)
 

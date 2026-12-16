@@ -114,6 +114,9 @@ func _collect_foils(root: Node, sign_dir: float) -> void:
 		var nm := str(child.name)
 		if child is Node3D and (nm == "Foil_Front_L" or nm == "Foil_Front_R" or nm == "Foil_Rear" or nm.begins_with("Foil_")):
 			var n3 := child as Node3D
+			# Foil deflection is animated in _process from input state; keep it
+			# immediate instead of letting 3D interpolation lag the control input.
+			n3.physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_OFF
 			_foil_defs.append({"node": n3, "base_rot": n3.rotation, "sign": sign_dir, "name": nm})
 		_collect_foils(child, sign_dir)
 

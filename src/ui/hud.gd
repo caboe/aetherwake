@@ -465,7 +465,7 @@ func _update_hint() -> void:
 		text = "DRIFT  ·  FLOW +"
 		color = UIKit.CYAN
 	elif not _free_mode and race.next_gate() != null and not race.finished:
-		var s: float = course.nearest_s(boat.global_position)
+		var s: float = course.nearest_s(boat.render_position())
 		var gate4: GateSpec = course.gates[4]
 		var d_gate: float = course.delta_s(s, gate4.s)
 		if race.next_gate_index == 4 and d_gate > 4.0 and d_gate < 140.0 and boat.mode == Boat.Mode.SURFACE:
