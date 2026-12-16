@@ -65,7 +65,11 @@ void fragment() {
 	float crest_foam = smoothstep(0.34, 0.45, v_wave_h) * smoothstep(0.55, 0.9, foam_field) * 0.30;
 	float foam = clamp((shore_foam * 0.95 + crest_foam) * foam_amount, 0.0, 1.0);
 
-	vec2 refl_uv = SCREEN_UV + world_n.xz * vec2(0.030, 0.050) * (1.0 - ndv);
+	// The reflected camera is a proper-handed mirror of the main camera rolled by
+	// 180°, so its render ends up vertically flipped compared with the actual
+	// planar mirror image. Flip the screen Y when sampling; without this the
+	// water would show upright towers/rocks and a boat reflection in the sky.
+	vec2 refl_uv = vec2(SCREEN_UV.x, 1.0 - SCREEN_UV.y) + vec2(world_n.x * 0.030, -world_n.z * 0.050) * (1.0 - ndv);
 	refl_uv = clamp(refl_uv, vec2(0.002), vec2(0.998));
 	vec3 refl_col = sky_tint;
 	if (refl_enabled > 0.5) {

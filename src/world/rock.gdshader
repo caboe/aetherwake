@@ -1,4 +1,5 @@
 shader_type spatial;
+global uniform float aether_reflection_clip;
 render_mode diffuse_burley, specular_schlick_ggx;
 
 uniform sampler2D base_tex : source_color, filter_linear_mipmap, repeat_enable;
@@ -25,6 +26,9 @@ void vertex() {
 }
 
 void fragment() {
+	if (aether_reflection_clip > 0.5 && CAMERA_POSITION_WORLD.y < 0.0 && v_world_pos.y < 0.0) {
+		discard;
+	}
 	vec3 wn = normalize(v_world_normal);
 	vec3 bw = pow(abs(wn), vec3(4.0));
 	bw /= (bw.x + bw.y + bw.z + 0.0001);

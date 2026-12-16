@@ -1,4 +1,5 @@
 shader_type spatial;
+global uniform float aether_reflection_clip;
 render_mode cull_disabled, diffuse_burley, specular_schlick_ggx;
 
 uniform vec3 tint_a : source_color = vec3(0.09, 0.24, 0.18);
@@ -21,6 +22,9 @@ void vertex() {
 }
 
 void fragment() {
+	if (aether_reflection_clip > 0.5 && CAMERA_POSITION_WORLD.y < 0.0 && v_world_pos.y < 0.0) {
+		discard;
+	}
 	float blend = clamp(v_height_factor, 0.0, 1.0);
 	vec3 col = mix(tint_a, tint_b, blend);
 	float veins = 0.5 + 0.5 * sin(v_world_pos.y * 2.1 + v_world_pos.x * 0.5);

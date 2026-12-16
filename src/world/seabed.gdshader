@@ -1,4 +1,5 @@
 shader_type spatial;
+global uniform float aether_reflection_clip;
 render_mode diffuse_burley, specular_schlick_ggx;
 
 uniform sampler2D sand_base : source_color, filter_linear_mipmap, repeat_enable;
@@ -19,6 +20,9 @@ void vertex() {
 }
 
 void fragment() {
+	if (aether_reflection_clip > 0.5 && CAMERA_POSITION_WORLD.y < 0.0 && v_world_pos.y < 0.0) {
+		discard;
+	}
 	vec3 wn = normalize(v_world_normal);
 	float slope = 1.0 - clamp(wn.y, 0.0, 1.0);
 	vec2 uv = v_world_pos.xz * sand_scale;

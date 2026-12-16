@@ -1,4 +1,5 @@
 shader_type spatial;
+global uniform float aether_reflection_clip;
 render_mode unshaded, cull_disabled;
 
 uniform float energy = 1.5;
@@ -11,6 +12,9 @@ void vertex() {
 }
 
 void fragment() {
+	if (aether_reflection_clip > 0.5 && CAMERA_POSITION_WORLD.y < 0.0 && v_world_pos.y < 0.0) {
+		discard;
+	}
 	vec3 cell = floor(v_world_pos * 0.085);
 	float h = fract(sin(dot(cell.xz + cell.y * 0.37, vec2(12.9898, 78.233))) * 43758.5453);
 	vec3 col;

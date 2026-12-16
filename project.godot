@@ -25,6 +25,13 @@ window/stretch/aspect="expand"
 window/vsync/vsync_mode=1
 mouse_cursor/custom_image=""
 
+[shader_globals]
+
+aether_reflection_clip={
+"type": "float",
+"value": 1.0
+}
+
 [physics]
 
 common/physics_ticks_per_second=60

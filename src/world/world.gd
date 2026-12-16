@@ -269,6 +269,12 @@ func _process(delta: float) -> void:
 		reflection.reflection_scale = _reflection_scale
 		var active: bool = reflection.is_active()
 		water.set_reflection_active(active, clampf(_reflection_scale * 2.0, 0.6, 1.0) if active else 0.0)
+	# Planar-reflection clipping: floor geometry hidden below the water plane is
+	# only clipped while the main camera is above water (the only time the mirrored
+	# camera renders). Underwater gameplay therefore sees the full seabed/flora.
+	var cam_now: Camera3D = get_camera()
+	if cam_now != null:
+		RenderingServer.global_shader_parameter_set(&"aether_reflection_clip", 1.0 if cam_now.global_position.y > 0.25 else 0.0)
 	if builder != null:
 		for mat in builder.current_mats:
 			mat.set_shader_parameter("wave_time", water.wave_time if water != null else env_time)

@@ -13,7 +13,8 @@ AETHERWAKE ist ein Third-Person-Arcade-Rennspiel für **Godot 4.7.2** mit einer 
 - **Rennmodus „Zeitfahren“:** 3 Runden · 10 Tore · ca. 1,88 km pro Runde · optionaler Tieftauchpfad mit 3 Ringen bis −96 m
 - **Boot NACRE-7:** 53.000 Dreiecke (Hero), 16.686 Dreiecke (LOD1), riggesteuerte Hydrofoils, Glasblase mit Cockpit, Leuchtlinien, Scheinwerfer
 - **Fahren & Physik:** Waveloaded-Oberfläche, Drift, Boost mit Flow, drei Strömungen, Tauchen bis exakt 100 m, Breach-Sprünge über 5,0 m und 5,6 m hohe Riffkämme
-- **Welt:** 41 GLB-Modelle, 11 Textursätze, 4096×2048-HDR-Himmel mit Sonne und zwei Monden, planarer Wasserspiegel, Unterwasser-Environment, Partikel, Kielwasser
+- **Welt:** 41 GLB-Modelle, 11 Textursätze, 4096×2048-HDR-Himmel mit Sonne und zwei Monden, Unterwasser-Environment, Partikel, Kielwasser
+- **Wasserspiegelung:** planarer Spiegelpass, vertikal korrekt invertiert; Wellen verzerren das Spiegelbild, Unterwasser-Geometrie wird im Spiegelpass geclippt, damit nur echte oben sichtbare Objekte (Boot, Tor, Kämme, Stadt) gespiegelt werden
 - **Audio:** 34 WAV-Dateien (~301 s): Titel- und Rennmusik, zwei Ambiences, fünf Engine-/Wasser-Loops, 24 SFX; Busse, Crossfades, Unterwasser-Lowpass
 - **UI:** Titel, HUD (Timer, Runde, Zieltor, Minimap, Tiefenmesser, Flow, Lageanzeige, Hinweise), Countdown, Pause, Einstellungen, Ergebnisse, Medaillen – vollständig auf Deutsch
 - **Flüssige Darstellung:** 3D-Physikinterpolation entkoppelt die 60-Hz-Physik von der Bildwiederholrate (100/120/144 Hz); Kamera, FX und Minimap folgen dem interpolierten Render-Transform des Boots

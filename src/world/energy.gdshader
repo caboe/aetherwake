@@ -1,4 +1,5 @@
 shader_type spatial;
+global uniform float aether_reflection_clip;
 render_mode blend_add, depth_draw_never, cull_disabled, unshaded, shadows_disabled, fog_disabled;
 
 uniform vec3 color : source_color = vec3(0.10, 0.86, 1.0);
@@ -16,6 +17,9 @@ void vertex() {
 }
 
 void fragment() {
+	if (aether_reflection_clip > 0.5 && CAMERA_POSITION_WORLD.y < 0.0 && v_world_pos.y < 0.0) {
+		discard;
+	}
 	float wave = 0.5 + 0.5 * sin((v_world_pos.x + v_world_pos.z) * band_scale * 6.28318 + v_world_pos.y * 0.8 - TIME * band_speed * 2.0);
 	float scan = 0.72 + 0.28 * sin(TIME * scan_speed + v_world_pos.y * 3.0);
 	float pulse = mix(1.0, 0.82 + 0.18 * sin(TIME * 2.2), pulse_with_time);
