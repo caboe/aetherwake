@@ -1,12 +1,13 @@
 extends BoatInput
 class_name AutopilotInput
 ## Debug/test autopilot. Follows the course centerline with pure-pursuit steering
-## and performs the scripted vertical maneuvers: dive under the Tauchschwelle,
-## then dive/pull up to breach-jump over both Riffkämme.
+## and performs the scripted vertical maneuvers for the buoyant boat: hold Q to
+## dive under the Tauchschwelle / stay down, release Q to rise and breach-jump
+## over both Riffkämme. There is no separate climb key.
 
-enum Action { NONE, GATE_DIVE, GATE_HOLD, GATE_CLIMB, GATE_RECOVER_AIR, JUMP_DIVE, JUMP_PULL, JUMP_RECOVER_AIR }
+enum Action { NONE, GATE_DIVE, GATE_RISE, GATE_RECOVER_AIR, JUMP_DIVE, JUMP_RISE, JUMP_RECOVER_AIR }
 
-const ACTION_NAMES := ["NONE", "GATE_DIVE", "GATE_HOLD", "GATE_CLIMB", "GATE_RECOVER_AIR", "JUMP_DIVE", "JUMP_PULL", "JUMP_RECOVER_AIR"]
+const ACTION_NAMES := ["NONE", "GATE_DIVE", "GATE_RISE", "GATE_RECOVER_AIR", "JUMP_DIVE", "JUMP_RISE", "JUMP_RECOVER_AIR"]
 
 var course: CourseLayout
 var enabled: bool = true
@@ -69,7 +70,7 @@ func action_name() -> String:
 func sample(boat: Boat, delta: float) -> BoatInputState:
 	_state.throttle = 0.0
 	_state.steer = 0.0
-	_state.elevator = 0.0
+	_state.dive = false
 	_state.drift = false
 	_state.boost = false
 	if course == null or boat == null or not enabled:
@@ -117,39 +118,35 @@ func sample(boat: Boat, delta: float) -> BoatInputState:
 	# --- Advance the maneuver ------------------------------------------------
 	match action:
 		Action.GATE_DIVE:
-			_state.elevator = -1.0
+			_state.dive = true
 			if boat.mode == Boat.Mode.SUBMERGED and boat.depth_m >= gate_target_depth:
-				_set_action(Action.GATE_HOLD)
-		Action.GATE_HOLD:
-			_state.elevator = 0.0
-			if s_rel_gate > 1.5:
-				_set_action(Action.GATE_CLIMB)
-			elif boat.mode == Boat.Mode.SURFACE:
-				# Unexpectedly surfaced before the gate: dive again.
-				_set_action(Action.GATE_DIVE)
-		Action.GATE_CLIMB:
+				# Release Q shortly before the gate. The boat still carries downward
+				# momentum, crosses the opening while buoyancy turns it around, and
+				# rises out on the far side. (Holding Q right up to the gate made the
+				# boat overshoot the -22.5 m bottom of the opening on some laps.)
+				_set_action(Action.GATE_RISE)
+		Action.GATE_RISE:
+			# Released Q: buoyancy turns the boat and carries it through the surface.
 			if boat.mode == Boat.Mode.AIR:
 				_set_action(Action.GATE_RECOVER_AIR)
-			else:
-				_state.elevator = 1.0
+			elif boat.mode == Boat.Mode.SURFACE and action_time > 0.3:
+				_set_action(Action.NONE)
 		Action.GATE_RECOVER_AIR:
-			_state.elevator = 0.0
 			if boat.mode != Boat.Mode.AIR:
 				_set_action(Action.NONE)
 		Action.JUMP_DIVE:
 			var s_rel_wall: float = wrapf(s - target_wall_s, -total * 0.5, total * 0.35)
-			_state.elevator = -1.0
+			_state.dive = true
 			if boat.mode == Boat.Mode.SUBMERGED and (boat.depth_m >= jump_depth_target or s_rel_wall > -24.0):
-				_set_action(Action.JUMP_PULL, target_wall_s)
-		Action.JUMP_PULL:
-			_state.elevator = 1.0
+				_set_action(Action.JUMP_RISE, target_wall_s)
+		Action.JUMP_RISE:
+			# Released Q at depth: automatic buoyant rise becomes the breach jump.
 			if boat.mode == Boat.Mode.AIR:
 				_set_action(Action.JUMP_RECOVER_AIR, target_wall_s)
 			elif boat.mode == Boat.Mode.SURFACE and action_time > 0.25:
 				# Surfaced without enough vertical speed: dive again for another attempt.
 				_set_action(Action.JUMP_DIVE, target_wall_s)
 		Action.JUMP_RECOVER_AIR:
-			_state.elevator = 0.0
 			if boat.mode != Boat.Mode.AIR:
 				# Touched down (or clipped the ridge): always end the recovery phase.
 				# If the ridge is still ahead, the regular trigger will start a fresh attempt.

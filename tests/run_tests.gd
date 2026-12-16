@@ -5,14 +5,14 @@ extends SceneTree
 class ScriptedInput extends BoatInput:
 	var throttle := 0.0
 	var steer := 0.0
-	var elevator := 0.0
+	var dive := false
 	var drift := false
 	var boost := false
 	func sample(_boat: Boat, _delta: float) -> BoatInputState:
 		var st := BoatInputState.new()
 		st.throttle = throttle
 		st.steer = steer
-		st.elevator = elevator
+		st.dive = dive
 		st.drift = drift
 		st.boost = boost
 		return st
@@ -77,34 +77,36 @@ func _setup_settings() -> void:
 	_settings_node.name = "Settings"
 	_settings_node.set("config_path", _settings_path)
 	get_root().add_child(_settings_node)
-	for action in ["accelerate", "reverse", "steer_left", "steer_right", "elevator_down", "elevator_up", "drift", "boost", "reset_course", "pause"]:
+	for action in ["accelerate", "reverse", "steer_left", "steer_right", "dive", "drift", "boost", "reset_course", "pause"]:
 		_check(InputMap.has_action(action), "Input action missing: " + action)
 	_check(_key_bound("accelerate", KEY_W), "accelerate bound to physical W")
 	_check(_key_bound("reverse", KEY_S), "reverse bound to physical S")
 	_check(_key_bound("steer_left", KEY_A), "steer_left bound to physical A")
 	_check(_key_bound("steer_right", KEY_D), "steer_right bound to physical D")
-	_check(_key_bound("elevator_down", KEY_Q), "elevator_down bound to physical Q")
-	_check(_key_bound("elevator_up", KEY_E), "elevator_up bound to physical E")
+	_check(_key_bound("dive", KEY_Q), "dive bound to physical Q")
+	_check(not InputMap.has_action("elevator_down") and not InputMap.has_action("elevator_up"), "legacy elevator actions removed")
+	_check(not _key_bound("dive", KEY_E), "E is not a dive/jump binding")
 	_check(_key_bound("drift", KEY_SPACE), "drift bound to Space")
 	_check(_key_bound("boost", KEY_SHIFT), "boost bound to Shift")
 	_check(_key_bound("reset_course", KEY_R), "reset_course bound to R")
-	_check(_joy_button_bound("elevator_down", JOY_BUTTON_LEFT_SHOULDER), "elevator_down bound to LB")
-	_check(_joy_button_bound("elevator_up", JOY_BUTTON_RIGHT_SHOULDER), "elevator_up bound to RB")
+	_check(_joy_button_bound("dive", JOY_BUTTON_LEFT_SHOULDER), "dive bound to gamepad LB")
+	for action in ["dive", "drift", "boost", "reset_course", "pause", "accelerate", "reverse"]:
+		_check(not _joy_button_bound(action, JOY_BUTTON_RIGHT_SHOULDER), "RB has no jump binding on " + action)
 	_check(_joy_button_bound("drift", JOY_BUTTON_A), "drift bound to gamepad A")
 	_check(_joy_button_bound("boost", JOY_BUTTON_X), "boost bound to gamepad X")
 	_check(_joy_button_bound("reset_course", JOY_BUTTON_Y), "reset bound to gamepad Y")
 	_check(_joy_button_bound("pause", JOY_BUTTON_START), "pause bound to gamepad Start")
 	# Fresh default settings round trip on an isolated config path.
 	_check(_settings_node.call("get_value", "video", "quality") == "high", "default quality is high")
-	_settings_node.call("set_value", "controls", "invert_elevator", true, true)
+	_settings_node.call("set_value", "controls", "shake", false, true)
 	_settings_node.call("set_value", "controls", "steering_sensitivity", 1.25, true)
 	_settings_node.call("set_value", "audio", "music", 0.4, true)
 	_settings_node.call("reload_from_disk")
-	_check(bool(_settings_node.call("get_value", "controls", "invert_elevator")) == true, "invert_elevator persisted")
+	_check(bool(_settings_node.call("get_value", "controls", "shake")) == false, "camera shake persisted")
 	_check(absf(float(_settings_node.call("get_value", "controls", "steering_sensitivity")) - 1.25) < 0.001, "steering sensitivity persisted")
 	_check(absf(float(_settings_node.call("get_value", "audio", "music")) - 0.4) < 0.001, "music volume persisted")
 	# Restore defaults for the remaining tests.
-	_settings_node.call("set_value", "controls", "invert_elevator", false, false)
+	_settings_node.call("set_value", "controls", "shake", true, false)
 	_settings_node.call("set_value", "controls", "steering_sensitivity", 1.0, false)
 	_settings_node.call("set_value", "audio", "music", 0.7, false)
 
@@ -323,12 +325,12 @@ func _test_boat_surface_boost_drift() -> void:
 	await _frames(2)
 
 func _test_boat_jump_air() -> void:
-	_group("Boat: dive, depth hold, breach jump, air")
+	_group("Boat: Q dive, buoyant ascent, breach jump, ballistic air")
 	var inp := ScriptedInput.new()
 	inp.throttle = 1.0
 	var boat: Boat = await _new_boat(inp)
 	await _frames(150)
-	inp.elevator = -1.0
+	inp.dive = true
 	var submerged := false
 	for i in 80:
 		await physics_frame
@@ -336,14 +338,20 @@ func _test_boat_jump_air() -> void:
 			submerged = true
 			break
 	_check(submerged, "holding Q at speed submerges the boat")
-	await _frames(40)
-	inp.elevator = 0.0
-	await _frames(15)
-	var depth_a: float = boat.depth_m
-	await _frames(30)
-	_check(absf(boat.depth_m - depth_a) < 0.9, "neutral elevator holds depth (%.1f -> %.1f m)" % [depth_a, boat.depth_m])
-	_check(boat.depth_m > 2.0, "boat is meaningfully below the surface")
-	inp.elevator = 1.0
+	await _frames(25)
+	var depth_held: float = boat.depth_m
+	await _frames(25)
+	_check(boat.depth_m > depth_held + 0.3, "holding Q keeps pushing the boat deeper (%.1f -> %.1f m)" % [depth_held, boat.depth_m])
+	_check(boat.vertical_speed < -0.5, "Q keeps downward speed while held")
+	var depth_at_release: float = boat.depth_m
+	inp.dive = false
+	var released_rise := false
+	for i in 65:
+		await physics_frame
+		if boat.vertical_speed > 1.0:
+			released_rise = true
+	_check(released_rise, "releasing Q starts the automatic buoyant ascent")
+	_check(boat.depth_m < depth_at_release, "after release the boat rises without any climb input")
 	var saw_air := false
 	var breach_vy := 0.0
 	var speed_at_breach := 0.0
@@ -353,7 +361,7 @@ func _test_boat_jump_air() -> void:
 	var flow_at_landing := 0.0
 	var boosted_in_air := false
 	var landed := false
-	for i in 360:
+	for i in 420:
 		await physics_frame
 		if boat.mode == Boat.Mode.AIR:
 			if not saw_air:
@@ -370,7 +378,7 @@ func _test_boat_jump_air() -> void:
 			landed = true
 			flow_at_landing = boat.flow
 			break
-	_check(saw_air, "holding E under water breaches into the air")
+	_check(saw_air, "releasing Q under water makes the boat breach out")
 	_check(breach_vy > 8.0, "breach has strong upward momentum (%.1f m/s)" % breach_vy)
 	_check(peak_altitude > 4.5, "breach jump reaches useful height (%.1f m)" % peak_altitude)
 	_check(landed, "boat lands back on the water")
@@ -379,11 +387,9 @@ func _test_boat_jump_air() -> void:
 	_check(flow_at_landing >= flow_at_breach - 21.0, "air time does not drain Flow")
 	inp.boost = false
 	inp.throttle = 0.0
-	_inp_elevator = inp
 	boat.queue_free()
 	await _frames(2)
 
-var _inp_elevator: ScriptedInput = null
 
 # ---------------------------------------------------------------------------
 # Race logic
@@ -524,7 +530,7 @@ func _test_world_and_deep_dive() -> void:
 	# Dive straight down through the Tiefenauge.
 	var deep: Vector2 = CourseLayout.DEEP_EYE_CENTER
 	var inp := ScriptedInput.new()
-	inp.elevator = -1.0
+	inp.dive = true
 	inp.throttle = 0.0
 	var boat := Boat.new()
 	boat.auto_visual = false
@@ -561,8 +567,8 @@ func _test_world_and_deep_dive() -> void:
 	_check(boat.max_depth_reached >= 99.4 and boat.max_depth_reached <= 100.4, "max depth reaches 100 m but not beyond (%.2f m)" % boat.max_depth_reached)
 	_check(deepest_y >= -100.7, "hard floor keeps the boat at or above -100 m (%.2f)" % deepest_y)
 	_check(boat.depth_m >= 99.0, "HUD depth reaches 100 m at the limit")
-	# Surface again with E.
-	inp.elevator = 1.0
+	# Release Q at the 100 m limit: buoyancy must carry the boat all the way out.
+	inp.dive = false
 	inp.throttle = 0.0
 	var surfaced := false
 	var breached := false
@@ -573,7 +579,8 @@ func _test_world_and_deep_dive() -> void:
 		if boat.mode == Boat.Mode.SURFACE or boat.mode == Boat.Mode.AIR:
 			surfaced = true
 			break
-	_check(surfaced, "boat can ascend from 100 m back to the surface")
+	_check(surfaced, "releasing Q lets the boat ascend from 100 m back to the surface")
+	_check(breached, "releasing Q at 100 m produces a breach jump")
 	_check(boat.max_depth_reached >= 99.4, "depth record retained during ascent")
 	race.stop()
 	race.queue_free()

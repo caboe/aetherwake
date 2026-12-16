@@ -183,7 +183,7 @@ func _build_gameplay() -> void:
 	_hint_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_hint_label.custom_minimum_size = Vector2(628, 0)
 	hint_box.add_child(_hint_label)
-	_controls_summary = UIKit.make_label("Q TAUCHEN · E STEIGEN / SPRUNG · LEER DRIFT · SHIFT BOOST · R RESET", 14, Color(0.84, 0.91, 0.93, 0.92), 1, 0.3, 2)
+	_controls_summary = UIKit.make_label("Q TAUCHEN / HALTEN · LEER DRIFT · SHIFT BOOST · R RESET", 14, Color(0.84, 0.91, 0.93, 0.92), 1, 0.3, 2)
 	_controls_summary.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
 	hint_box.add_child(_controls_summary)
 
@@ -464,23 +464,23 @@ func _update_hint() -> void:
 	elif boat.drifting:
 		text = "DRIFT  ·  FLOW +"
 		color = UIKit.CYAN
+	elif boat.mode == Boat.Mode.SUBMERGED:
+		text = "Q HALTEN: UNTEN BLEIBEN  ·  LOSLASSEN: SPRUNG"
+		color = UIKit.CYAN_SOFT
 	elif not _free_mode and race.next_gate() != null and not race.finished:
 		var s: float = course.nearest_s(boat.render_position())
 		var gate4: GateSpec = course.gates[4]
 		var d_gate: float = course.delta_s(s, gate4.s)
 		if race.next_gate_index == 4 and d_gate > 4.0 and d_gate < 140.0 and boat.mode == Boat.Mode.SURFACE:
-			text = "Q: ABTAUCHEN  ·  UNTER DER TAUCHSCHWELLE HINDURCH"
+			text = "Q HALTEN: ABTAUCHEN  ·  UNTER DER TAUCHSCHWELLE HINDURCH"
 			color = UIKit.GOLD
 		else:
 			for obs in course.obstacles:
 				var d_wall: float = course.delta_s(s, obs.s)
 				if d_wall > 4.0 and d_wall < 122.0 and boat.mode == Boat.Mode.SURFACE:
-					text = "Q: KURZ ABTAUCHEN  ·  E: ZIEHEN & SPRINGEN"
+					text = "Q HALTEN: ABTAUCHEN  ·  LOSLASSEN: SPRUNG"
 					color = UIKit.GOLD
 					break
-	elif _free_mode and boat.mode == Boat.Mode.SUBMERGED:
-		text = "E: AUFTAUCHEN  ·  R: ZURÜCKSETZEN"
-		color = UIKit.CYAN_SOFT
 	_hint_label.text = text
 	_hint_label.add_theme_color_override("font_color", color)
 	_hint_label.visible = text != ""

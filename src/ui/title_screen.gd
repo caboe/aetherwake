@@ -155,7 +155,7 @@ func _build() -> void:
 	footer.offset_right = 1400.0
 	footer.offset_bottom = -30.0
 	add_child(footer)
-	var hints := [["W / S", "Gas"], ["A / D", "Lenken"], ["Q", "Tauchen"], ["E", "Steigen / Sprung"], ["LEER", "Drift"], ["SHIFT", "Boost"]]
+	var hints := [["W / S", "Gas"], ["A / D", "Lenken"], ["Q", "Tauchen · halten"], ["LEER", "Drift"], ["SHIFT", "Boost"]]
 	for h in hints:
 		footer.add_child(UIKit.make_key_hint(h[0], h[1]))
 	var version := UIKit.make_label("AETHERWAKE  ·  VERTIKALSCHNITT 1.0", 14, Color(0.72, 0.82, 0.86, 0.65), 2, 0.25)

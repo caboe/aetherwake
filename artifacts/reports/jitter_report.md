@@ -37,7 +37,7 @@ Dateien: `jitter_probe_pre_tps30.csv`, `jitter_probe_tps30.csv`, `jitter_probe_t
 
 ## Regressionen
 
-- 252 Headless-Tests: 252 bestanden (Physik/Regellogik unverändert).
+- Headless-Testsuite: 261/261 bestanden (Physik/Regellogik unverändert).
 - Menü-/Ablauftest im echten Renderer: 16/16 Schritte bestanden.
 - Core-Screenshots 1920×1080 neu erzeugt; Benchmark erneut gelaufen (siehe `benchmark.json`).
 - Der Jitter-Fix ist rein renderseitig; keine Änderungen an Bootstuning, Rennlogik oder Kollisionen.

@@ -60,8 +60,8 @@ func _build() -> void:
 	var rows := [
 		["W / S", "Gas · Bremse / Rückwärts"],
 		["A / D", "Lenken"],
-		["Q", "Tauchen / Nase runter"],
-		["E", "Auftauchen / Sprung / Nase hoch"],
+		["Q", "Gedrückt halten: abtauchen / unten bleiben"],
+		["Q loslassen", "Auftauchen und automatisch aus dem Wasser springen"],
 		["LEERTASTE", "Drift halten (lädt Flow)"],
 		["SHIFT", "Boost (verbraucht Flow)"],
 		["R", "Auf Kurs zurücksetzen"],
@@ -75,7 +75,7 @@ func _build() -> void:
 		row.add_child(UIKit.make_label(r[1], 16, Color(0.84, 0.90, 0.92)))
 		_controls_panel.add_child(row)
 	_controls_panel.add_child(UIKit.make_spacer(0, 4))
-	var pad := UIKit.make_label("Gamepad: RT/LT Gas & Bremse · Linker Stick Lenken · LB/RB Höhenruder · A Drift · X Boost · Y Reset · Start Pause", 13, UIKit.MUTED, 0, 0.0)
+	var pad := UIKit.make_label("Gamepad: RT/LT Gas & Bremse · Linker Stick Lenken · LB gedrückt halten: Tauchen (loslassen: Auftrieb) · A Drift · X Boost · Y Reset · Start Pause", 13, UIKit.MUTED, 0, 0.0)
 	pad.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_controls_panel.add_child(pad)
 

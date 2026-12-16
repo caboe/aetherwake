@@ -49,8 +49,6 @@ var last_landing_big: bool = false
 var last_landing_quality: float = 0.0
 
 var _dive_time: float = 0.0
-var _hop_cooldown: float = 0.0
-var _ground_grace: float = 0.0
 var _collision_cooldown: float = 0.0
 var _collision_pending: bool = false
 var _collision_strength: float = 0.0
@@ -178,8 +176,6 @@ func _integrate_forces(state: PhysicsDirectBodyState3D) -> void:
 		_apply_placement(state, data)
 		return
 	mode_time += dt
-	_hop_cooldown = maxf(0.0, _hop_cooldown - dt)
-	_ground_grace = maxf(0.0, _ground_grace - dt)
 	_collision_cooldown = maxf(0.0, _collision_cooldown - dt)
 	var pos: Vector3 = state.transform.origin
 	var wave_h: float = wave_field.height(pos.x, pos.z, water_time)
@@ -260,45 +256,29 @@ func _step_surface(state: PhysicsDirectBodyState3D, dt: float, active: BoatInput
 	var new_fwd: float = move_toward(fwd_vel, target_fwd, rate * dt)
 	var horiz: Vector3 = fwd * new_fwd + right * new_lat
 
-	var pitch_target: float = 0.025 * clampf(active.throttle, 0.0, 1.0) + minf(active.elevator, 0.0) * 0.24 + maxf(active.elevator, 0.0) * 0.14
-	var roll_target: float = -active.steer * (tuning.drift_bank if drifting else tuning.bank_angle) * yaw_factor
-	pitch = move_toward(pitch, pitch_target, tuning.surface_pitch_rate * dt)
-	roll = move_toward(roll, roll_target, tuning.surface_roll_rate * dt)
-
-	var hop_requested: bool = active.elevator > 0.55 and fwd_pre > tuning.hop_min_speed and _hop_cooldown <= 0.0 and _ground_grace <= 0.0 and not is_frozen
-	var dive_requested: bool = active.elevator < -0.45 and fwd_pre > tuning.dive_min_speed and not is_frozen
+	# There is no surface jump button: the only way out of the water is the
+	# buoyant ascent after diving. Q (dive) is the sole vertical control.
+	var dive_requested: bool = active.dive and fwd_pre > tuning.dive_min_speed and not is_frozen
 	if dive_requested:
 		_dive_time += dt
 	else:
 		_dive_time = 0.0
+	var pitch_target: float = 0.025 * clampf(active.throttle, 0.0, 1.0) - (0.24 if dive_requested else 0.0)
+	var roll_target: float = -active.steer * (tuning.drift_bank if drifting else tuning.bank_angle) * yaw_factor
+	pitch = move_toward(pitch, pitch_target, tuning.surface_pitch_rate * dt)
+	roll = move_toward(roll, roll_target, tuning.surface_roll_rate * dt)
 
 	var origin: Vector3 = state.transform.origin
-	var target_vy: float
+	var target_vy: float = clampf((wave_h - origin.y) * tuning.wave_follow_gain, -tuning.wave_follow_max_vy, tuning.wave_follow_max_vy)
 	if dive_requested and _dive_time > tuning.dive_grace:
 		target_vy = -tuning.dive_sink_speed
-	elif hop_requested:
-		target_vy = tuning.hop_velocity
-	else:
-		target_vy = clampf((wave_h - origin.y) * tuning.wave_follow_gain, -tuning.wave_follow_max_vy, tuning.wave_follow_max_vy)
 	var new_vy: float = move_toward(vel.y, target_vy, tuning.wave_follow_rate * dt)
-	if hop_requested:
-		new_vy = maxf(new_vy, tuning.hop_velocity)
 	var est_y: float = origin.y + new_vy * dt
 
 	if dive_requested and _dive_time > tuning.dive_grace and (wave_h - est_y) > tuning.dive_submerge_margin:
 		_transition_mode(Mode.SUBMERGED)
 		state.transform = Transform3D(_make_basis(yaw, pitch, roll), origin)
 		state.linear_velocity = Vector3(horiz.x, new_vy, horiz.z)
-		return
-
-	if hop_requested:
-		_hop_cooldown = tuning.hop_cooldown
-		_ground_grace = tuning.landing_grace
-		pitch = tuning.hop_pitch
-		_begin_air()
-		_transition_mode(Mode.AIR)
-		state.transform = Transform3D(_make_basis(yaw, pitch, roll), origin)
-		state.linear_velocity = Vector3(horiz.x, tuning.hop_velocity, horiz.z)
 		return
 
 	state.transform = Transform3D(_make_basis(yaw, pitch, roll), origin)
@@ -338,11 +318,12 @@ func _step_submerged(state: PhysicsDirectBodyState3D, dt: float, active: BoatInp
 	var new_fwd: float = move_toward(fwd_vel, target_fwd, rate * dt)
 	var horiz: Vector3 = fwd * new_fwd + right * new_lat
 
-	var target_vy: float = 0.0
-	if active.elevator > 0.05:
-		target_vy = tuning.submerged_max_climb * active.elevator
-	elif active.elevator < -0.05:
-		target_vy = tuning.submerged_max_dive * active.elevator
+	# Like a ball held under water: while Q is held the boat is driven down;
+	# release Q and buoyancy carries it up and out in a breach jump. There is
+	# no neutral depth hold and no separate climb/jump key.
+	var target_vy: float = tuning.buoyant_rise_speed
+	if active.dive:
+		target_vy = -tuning.submerged_max_dive
 	var new_vy: float = move_toward(vel.y, target_vy, tuning.submerged_vertical_accel * dt)
 	var origin: Vector3 = state.transform.origin
 	var limit_y: float = wave_h - tuning.depth_limit
@@ -350,7 +331,7 @@ func _step_submerged(state: PhysicsDirectBodyState3D, dt: float, active: BoatInp
 		var closeness: float = clampf((limit_y + tuning.submerged_depth_soft_zone - origin.y) / maxf(tuning.submerged_depth_soft_zone, 0.01), 0.0, 1.0)
 		# Diving keeps a minimum sink rate so the 100 m limit is actually reachable;
 		# releasing Q lets the boat settle at its current depth instead.
-		var soft_target: float = -2.4 if active.elevator < -0.05 else new_vy
+		var soft_target: float = -2.4 if active.dive else new_vy
 		new_vy = lerpf(new_vy, soft_target, closeness * 0.80)
 	var est_y: float = origin.y + new_vy * dt
 	if est_y <= limit_y:
@@ -362,7 +343,7 @@ func _step_submerged(state: PhysicsDirectBodyState3D, dt: float, active: BoatInp
 	else:
 		_limit_hit = false
 
-	var pitch_target: float = active.elevator * 0.36
+	var pitch_target: float = -0.36 if active.dive else 0.22
 	var roll_target: float = -active.steer * 0.22 * yaw_factor
 	pitch = move_toward(pitch, pitch_target, tuning.surface_pitch_rate * dt)
 	roll = move_toward(roll, roll_target, tuning.surface_roll_rate * dt)
@@ -370,7 +351,6 @@ func _step_submerged(state: PhysicsDirectBodyState3D, dt: float, active: BoatInp
 	# Breach or gentle surfacing.
 	if est_y >= wave_h - 0.12:
 		if new_vy > tuning.breach_min_vertical_speed:
-			_ground_grace = tuning.landing_grace
 			pitch = maxf(pitch, 0.22)
 			_begin_air()
 			_transition_mode(Mode.AIR)
@@ -378,8 +358,6 @@ func _step_submerged(state: PhysicsDirectBodyState3D, dt: float, active: BoatInp
 			state.linear_velocity = Vector3(horiz.x, new_vy, horiz.z)
 			breached.emit(Vector3(origin.x, wave_h, origin.z), new_vy)
 		else:
-			_hop_cooldown = tuning.landing_hop_cooldown
-			_ground_grace = tuning.landing_grace
 			pitch = move_toward(pitch, 0.0, 0.3)
 			_transition_mode(Mode.SURFACE)
 			state.transform = Transform3D(_make_basis(yaw, pitch, roll), Vector3(origin.x, wave_h, origin.z))
@@ -400,15 +378,12 @@ func _step_air(state: PhysicsDirectBodyState3D, dt: float, active: BoatInputStat
 	_air_time += dt
 	_air_peak_altitude = maxf(_air_peak_altitude, origin.y - wave_h)
 	yaw -= active.steer * tuning.air_yaw_rate * dt
-	pitch = move_toward(pitch, active.elevator * tuning.air_pitch_max, tuning.air_pitch_rate * dt)
+	# Ballistic flight: no lift/vertical control in the air. Only a dive and
+	# buoyant rise can launch the boat; after that the arc is pure momentum.
+	pitch = move_toward(pitch, 0.0, tuning.air_pitch_rate * dt)
 	roll = move_toward(roll, -active.steer * tuning.air_roll_max, tuning.air_roll_rate * dt)
 
 	var new_vy: float = vel.y - tuning.air_gravity * dt
-	var speed_ratio: float = clampf(Vector2(vel.x, vel.z).length() / 30.0, 0.35, 1.0)
-	if active.elevator > 0.0:
-		new_vy += tuning.air_gravity * tuning.air_lift_factor * active.elevator * speed_ratio * dt
-	elif active.elevator < 0.0:
-		new_vy += tuning.air_gravity * tuning.air_lift_factor * 0.6 * active.elevator * speed_ratio * dt
 	var drag: float = exp(-tuning.air_drag_horizontal * dt)
 	var horiz := Vector3(vel.x * drag, 0.0, vel.z * drag)
 	var falling_y: float = origin.y + new_vy * dt
@@ -433,8 +408,6 @@ func _land_airborne(state: PhysicsDirectBodyState3D, wave_h: float, origin: Vect
 	last_landing_clean = clean
 	last_landing_big = big
 	last_landing_quality = quality
-	_hop_cooldown = tuning.landing_hop_cooldown
-	_ground_grace = tuning.landing_grace
 	_air_peak_altitude = 0.0
 	_air_time = 0.0
 	var land_pos := Vector3(origin.x, wave_h, origin.z)
@@ -508,8 +481,6 @@ func _apply_placement(state: PhysicsDirectBodyState3D, data: Dictionary) -> void
 	drifting = false
 	drift_intensity = 0.0
 	_dive_time = 0.0
-	_hop_cooldown = 0.0
-	_ground_grace = 0.0
 	_collision_cooldown = 0.0
 	_collision_pending = false
 	_air_peak_altitude = 0.0

@@ -23,3 +23,7 @@ Metal 4.0 - Forward+ - Using Device #0: Apple - Apple M5 (Apple9)
 [FLOW] ok   title settings opens
 [FLOW] ok   closing title settings restores title
 [CAPTURE] flow done failures=0 shots=["flow_intro.png", "flow_countdown.png"]
+WARNING: 16 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2536)
+ERROR: 8 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)

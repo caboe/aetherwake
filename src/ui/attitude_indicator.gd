@@ -1,6 +1,6 @@
 extends Control
 class_name AttitudeIndicator
-## Compact pitch + dive/elevator indicator for the HUD.
+## Compact pitch + dive/buoyancy indicator for the HUD.
 
 var boat: Boat
 var _time: float = 0.0
@@ -31,38 +31,22 @@ func _draw() -> void:
 
 	var font_title: Font = UIKit.display_font(2, 0.4)
 	var font_state: Font = UIKit.display_font(2, 0.6)
-	draw_string(font_title, Vector2(98, 16), "HÖHENRUDER", HORIZONTAL_ALIGNMENT_LEFT, -1, 12, UIKit.MUTED)
-	var elevator: float = boat.input_state.elevator
-	var state_text: String = "HÄLT"
+	draw_string(font_title, Vector2(98, 16), "TIEFENSTEUERUNG", HORIZONTAL_ALIGNMENT_LEFT, -1, 12, UIKit.MUTED)
+	var dive: bool = boat.input_state.dive
+	var state_text: String = "● WAAGERECHT"
 	var state_color: Color = UIKit.MUTED
 	if boat.mode == Boat.Mode.AIR:
-		if elevator > 0.15:
-			state_text = "▲ NASE HOCH"
-			state_color = UIKit.GOLD
-		elif elevator < -0.15:
-			state_text = "▼ NASE RUNTER"
-			state_color = UIKit.GOLD
-		else:
-			state_text = "● FLUGLAGE"
-			state_color = UIKit.GOLD
+		state_text = "● FLUGLAGE"
+		state_color = UIKit.GOLD
 	elif boat.mode == Boat.Mode.SUBMERGED:
-		if elevator > 0.15:
-			state_text = "▲ STEIGEN"
-			state_color = UIKit.CYAN
-		elif elevator < -0.15:
-			state_text = "▼ TAUCHEN"
+		if dive:
+			state_text = "▼ TAUCHEN · Q HALTEN"
 			state_color = UIKit.CYAN
 		else:
-			state_text = "● TIEFE HALTEN"
-			state_color = UIKit.CYAN_SOFT
-	else:
-		if elevator > 0.15:
-			state_text = "▲ SPRUNG / STEIGEN"
+			state_text = "▲ AUFTRIEB"
 			state_color = UIKit.CYAN
-		elif elevator < -0.15:
+	else:
+		if dive:
 			state_text = "▼ ABTAUCHEN"
 			state_color = UIKit.CYAN
-		else:
-			state_text = "● WAAGERECHT"
-			state_color = UIKit.MUTED
 	draw_string(font_state, Vector2(98, 35), state_text, HORIZONTAL_ALIGNMENT_LEFT, -1, 17, state_color)

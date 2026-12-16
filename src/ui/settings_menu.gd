@@ -102,9 +102,9 @@ func _build() -> void:
 	_sensitivity_value.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
 	sens_row.add_child(_sensitivity_value)
 	box.add_child(sens_row)
-	box.add_child(_make_toggle_row("Höhenruder invertieren (Q/E)", "controls", "invert_elevator", "invert"))
 	box.add_child(UIKit.make_spacer(0, 4))
-	var note := UIKit.make_label("Hinweis: Die Umkehr wirkt nur auf Tastatur Q/E und Gamepad LB/RB, nicht auf den Autopiloten.", 13, UIKit.DIM)
+	var note := UIKit.make_label("Q hält das Boot unter Wasser. Loslassen lässt es durch den Auftrieb aufsteigen und aus dem Wasser springen.", 13, UIKit.DIM)
+	note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	box.add_child(note)
 	box.add_child(UIKit.make_spacer(0, 10))
 	box.add_child(UIKit.make_hsep(Color(0.9, 0.95, 0.95, 0.16), 1))
@@ -216,11 +216,6 @@ func _refresh() -> void:
 		var v: bool = bool(_read("controls", "shake", true))
 		shake_toggle.button_pressed = v
 		shake_toggle.text = "AN" if v else "AUS"
-	var invert_toggle: Button = _toggles.get("invert")
-	if invert_toggle != null:
-		var v2: bool = bool(_read("controls", "invert_elevator", false))
-		invert_toggle.button_pressed = v2
-		invert_toggle.text = "AN" if v2 else "AUS"
 	var sens: float = float(_read("controls", "steering_sensitivity", 1.0)) * 100.0
 	if _sensitivity_slider != null:
 		_sensitivity_slider.value = sens

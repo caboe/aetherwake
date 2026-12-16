@@ -41,15 +41,11 @@ class_name BoatTuning
 @export var surface_pitch_rate: float = 5.0
 @export var surface_roll_rate: float = 5.5
 
-@export_group("Dive / Hop")
+@export_group("Dive")
 @export var dive_min_speed: float = 10.0
 @export var dive_sink_speed: float = 5.0
 @export var dive_submerge_margin: float = 0.9
 @export var dive_grace: float = 0.06
-@export var hop_min_speed: float = 22.0
-@export var hop_velocity: float = 6.4
-@export var hop_cooldown: float = 0.9
-@export var hop_pitch: float = 0.2
 
 @export_group("Submerged")
 @export var submerged_max_speed: float = 27.0
@@ -62,7 +58,7 @@ class_name BoatTuning
 @export var submerged_coast_decel: float = 4.5
 @export var submerged_lateral_grip: float = 4.0
 @export var submerged_yaw_rate: float = 1.35
-@export var submerged_max_climb: float = 13.5
+@export var buoyant_rise_speed: float = 13.5
 @export var submerged_max_dive: float = 11.0
 @export var submerged_vertical_accel: float = 28.0
 @export var submerged_depth_soft_zone: float = 8.0
@@ -72,11 +68,9 @@ class_name BoatTuning
 
 @export_group("Air")
 @export var air_gravity: float = 10.5
-@export var air_lift_factor: float = 0.10
 @export var air_drag_horizontal: float = 0.025
 @export var air_yaw_rate: float = 0.32
 @export var air_pitch_rate: float = 2.6
-@export var air_pitch_max: float = 0.42
 @export var air_roll_rate: float = 2.5
 @export var air_roll_max: float = 0.35
 @export var air_clean_pitch: float = 0.26
@@ -97,6 +91,4 @@ class_name BoatTuning
 @export var collision_speed_retention: float = 0.65
 @export var collision_cooldown: float = 0.35
 @export var collision_min_speed: float = 3.5
-@export var landing_grace: float = 0.3
-@export var landing_hop_cooldown: float = 0.65
 @export var max_altitude: float = 45.0

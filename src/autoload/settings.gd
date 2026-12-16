@@ -10,7 +10,7 @@ const QUALITY := Quality.PRESETS
 const DEFAULTS := {
 	"audio": {"master": 0.85, "music": 0.7, "sfx": 0.8},
 	"video": {"quality": "high", "fullscreen": false},
-	"controls": {"shake": true, "steering_sensitivity": 1.0, "invert_elevator": false},
+	"controls": {"shake": true, "steering_sensitivity": 1.0},
 }
 
 var config_path: String = DEFAULT_CONFIG_PATH
@@ -30,8 +30,7 @@ func _setup_input_map() -> void:
 	_action("reverse", [KEY_S], [], [KEY_DOWN])
 	_action("steer_left", [KEY_A], [], [KEY_LEFT])
 	_action("steer_right", [KEY_D], [], [KEY_RIGHT])
-	_action("elevator_down", [KEY_Q], [JOY_BUTTON_LEFT_SHOULDER])
-	_action("elevator_up", [KEY_E], [JOY_BUTTON_RIGHT_SHOULDER])
+	_action("dive", [KEY_Q], [JOY_BUTTON_LEFT_SHOULDER])
 	_action("drift", [KEY_SPACE], [JOY_BUTTON_A])
 	_action("boost", [KEY_SHIFT], [JOY_BUTTON_X])
 	_action("reset_course", [KEY_R], [JOY_BUTTON_Y])
@@ -99,7 +98,6 @@ func _sanitize_values() -> void:
 	values.video.fullscreen = bool(values.video.fullscreen)
 	values.controls.shake = bool(values.controls.shake)
 	values.controls.steering_sensitivity = clampf(float(values.controls.steering_sensitivity), 0.5, 1.5)
-	values.controls.invert_elevator = bool(values.controls.invert_elevator)
 
 func get_value(section: String, key: String):
 	return values[section][key]

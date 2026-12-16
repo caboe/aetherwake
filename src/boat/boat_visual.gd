@@ -1,7 +1,7 @@
 extends Node3D
 class_name BoatVisual
-## Visual presentation of NACRE-7: imported Blender model, animated elevator
-## foils, thruster glow, underwater floodlights and a mirror proxy for the
+## Visual presentation of NACRE-7: imported Blender model, animated hydrofoils,
+## thruster glow, underwater floodlights and a mirror proxy for the
 ## planar water reflection.
 
 const BOAT_MODEL := "res://assets/models/boat.glb"
@@ -172,7 +172,7 @@ func _process(delta: float) -> void:
 	if boat == null:
 		return
 	_time += delta
-	var elevator: float = boat.input_state.elevator
+	var dive: bool = boat.input_state.dive
 	var mode_factor: float = 1.0
 	if boat.mode == Boat.Mode.AIR:
 		mode_factor = 1.35
@@ -183,8 +183,8 @@ func _process(delta: float) -> void:
 		if not is_instance_valid(node):
 			continue
 		var base_rot: Vector3 = fd.base_rot
-		# A visible elevator deflection: positive elevator raises the trailing edge.
-		var deflect: float = -elevator * 0.30 * mode_factor + boat.pitch * 0.25
+		# Foils deflect down while Q pushes the boat under; otherwise they follow pitch.
+		var deflect: float = (0.30 * mode_factor if dive else 0.0) + boat.pitch * 0.25
 		node.rotation.x = base_rot.x + deflect * float(fd.sign)
 	# Underwater floodlights on/off.
 	var lights_wanted: bool = boat.mode == Boat.Mode.SUBMERGED
